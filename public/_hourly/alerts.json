@@ -1,8 +1,42 @@
 {
   "version": 1,
-  "generated": "2026-12-05T00:24:17.012Z",
+  "generated": "2026-12-05T08:11:11.127Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261205081111-bsky-app-profile-apnews-com-post-3n3v4chdnpj2p",
+      "timestamp": "2026-12-05T08:11:11.015Z",
+      "tracker": "pope-leo-health-crisis",
+      "title": "Jennifer Hudson broke into song at the Vatican press office. She’s headlining Saturday’s Concert with the Poor, with Pope Leo XIV in attendance.\n\n#JenniferHudson",
+      "url": "https://bsky.app/profile/apnews.com/post/3n3v4chdnpj2p",
+      "source": "bsky:apnews.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light"
+    },
+    {
+      "id": "20261205081110-news-google-com-rss-articles-CBMidEFVX3lxTE51QThXN1QtUzB2LVp",
+      "timestamp": "2026-12-05T08:11:10.979Z",
+      "tracker": "ice-history",
+      "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QThXN1QtUzB2LVpyakI3SDVmWG1lTzF3SEtSeE5UVU9pREpyYktoZXk4Uk4wNmIyN2dvRGU1bXdMcHB1YldYa25ZT1V4WG5Pb0doX1pTdG1qNmg0T3ZiM0U0Tmh1c0MwRGdzRmN3c1AxMGJE?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light",
+      "geo": {
+        "lat": 31.4,
+        "lon": -99.9,
+        "place": "Texas",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261204175529-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
       "timestamp": "2026-12-04T17:55:29.243Z",
