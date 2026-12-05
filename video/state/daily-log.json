@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-05",
+    "renderedAt": "2026-12-05T05:56:12.533Z",
+    "mode": "breaking",
+    "items": [
+      {
+        "slug": "sudan-conflict",
+        "name": "Sudan Conflict",
+        "icon": "⚔️",
+        "headline": "Britain Sanctions Sudanese Commanders Over Weaponised Rape as Drone Strikes Cut Power in the East",
+        "kpiLabel": "ESTIMATED DEATHS",
+        "kpiValue": 150000,
+        "kpiPrefix": "",
+        "kpiSuffix": "+",
+        "sourceTier": 2,
+        "sourceLabel": "US Special Envoy",
+        "thumbnailUrl": "https://www.radiotamazuj.org/wp-content/uploads/2026/11/execution.png"
+      },
+      {
+        "slug": "afghanistan-pakistan-war",
+        "name": "Afghanistan War",
+        "icon": "🏔️",
+        "headline": "TTP Ambush Kills 10 Police in Kohat as Border Clashes Persist",
+        "kpiLabel": "US TROOPS KILLED",
+        "kpiValue": 2461,
+        "kpiPrefix": "",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "DoD Casualty Report",
+        "thumbnailUrl": "https://media.fdd.org/wp-content/uploads/2026/10/29123729/27-October-Clashes-Along-Afghan-Pakistan-Border-510.jpg"
+      },
+      {
+        "slug": "ebola-outbreak",
+        "name": "Ebola",
+        "icon": "🦠",
+        "headline": "Ebola Toll in DRC Reaches 12,021 Confirmed Cases and 5,904 Deaths as Outbreak Remains Uncontained",
+        "kpiLabel": "CONFIRMED CASES (2026 DRC + UGANDA + FRANCE)",
+        "kpiValue": 12021,
+        "kpiPrefix": "",
+        "kpiSuffix": "confirmed in DRC (ECDC, data through 24 Nov) + 20 Uganda [outbreak closed] + 1 France",
+        "sourceTier": 2,
+        "sourceLabel": "ECDC, 26 November 2026",
+        "thumbnailUrl": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-26"
+      }
+    ],
+    "file": "video/output/watchboard-2026-12-05.mp4",
+    "fileSizeMb": 12.83,
+    "narratedFile": null,
+    "narratedSizeMb": null,
+    "runId": "47486114363"
+  },
+  {
     "date": "2026-12-04",
     "renderedAt": "2026-12-04T12:52:50.063Z",
     "mode": "breaking",
