@@ -1,8 +1,76 @@
 {
   "version": 1,
-  "generated": "2026-12-06T12:53:40.529Z",
+  "generated": "2026-12-06T21:01:49.843Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261206210149-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
+      "timestamp": "2026-12-06T21:01:49.759Z",
+      "tracker": "spacex-history",
+      "title": "Russian state TV anchor Solovyov called for Russia to conduct orbital nuclear strikes on SpaceX satellites, after Musk shut down Russian Starlink terminals.\n\nSolovyov seemed unbothered by the potential collateral damage to Russian satellites: \"We'll switch to carrier pigeons!\"",
+      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mduaw6luts25",
+      "source": "bsky:osinttechnical.bsky.social",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 61.5,
+        "lon": 105.3,
+        "place": "Russia",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261206210149-bsky-app-profile-osinttechnical-bsky-social-post-3mexs3z5s2s",
+      "timestamp": "2026-12-06T21:01:49.756Z",
+      "tracker": "nato-airspace-incursions",
+      "title": "Footage of a Ukrainian Air Force F-16AM Fighting Falcon shooting down a Russian Shahed attack drone with an AIM-9L Sidewinder.",
+      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mexs3z5s2s2e",
+      "source": "bsky:osinttechnical.bsky.social",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light"
+    },
+    {
+      "id": "20261206210149-bsky-app-profile-theintercept-com-post-3n3ze26ewhi26",
+      "timestamp": "2026-12-06T21:01:49.746Z",
+      "tracker": "europe-climate-crisis-2026",
+      "title": "Ahead of a supercycle of European elections over the coming year, far-right leaders in France, Italy, Poland, and beyond have their sights set on winning power. And they may well pull it off.",
+      "url": "https://bsky.app/profile/theintercept.com/post/3n3ze26ewhi26",
+      "source": "bsky:theintercept.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 41.9028,
+        "lon": 12.4964,
+        "place": "Italy",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261206210149-www-bbc-co-uk-news-articles-c69vw0vj8v13o-at-medium-RSS-at-c",
+      "timestamp": "2026-12-06T21:01:49.715Z",
+      "tracker": "ebola-outbreak",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light"
+    },
     {
       "id": "20261206125340-bsky-app-profile-aljazeera-com-post-3n3y6yqjlgz2h",
       "timestamp": "2026-12-06T12:53:40.421Z",
@@ -70,40 +138,6 @@
         "place": "Texas",
         "method": "gazetteer"
       }
-    },
-    {
-      "id": "20261204175529-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
-      "timestamp": "2026-12-04T17:55:29.243Z",
-      "tracker": "spacex-history",
-      "title": "Russian state TV anchor Solovyov called for Russia to conduct orbital nuclear strikes on SpaceX satellites, after Musk shut down Russian Starlink terminals.\n\nSolovyov seemed unbothered by the potential collateral damage to Russian satellites: \"We'll switch to carrier pigeons!\"",
-      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mduaw6luts25",
-      "source": "bsky:osinttechnical.bsky.social",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 61.5,
-        "lon": 105.3,
-        "place": "Russia",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261204175529-bsky-app-profile-osinttechnical-bsky-social-post-3mexs3z5s2s",
-      "timestamp": "2026-12-04T17:55:29.239Z",
-      "tracker": "nato-airspace-incursions",
-      "title": "Footage of a Ukrainian Air Force F-16AM Fighting Falcon shooting down a Russian Shahed attack drone with an AIM-9L Sidewinder.",
-      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mexs3z5s2s2e",
-      "source": "bsky:osinttechnical.bsky.social",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light"
     },
     {
       "id": "20261204090751-news-google-com-rss-articles-CBMikwFBVV95cUxOVUJDLU5GalhwZnN",
