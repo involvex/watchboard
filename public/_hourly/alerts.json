@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-07T02:30:25.809Z",
+  "generated": "2026-12-07T11:58:10.100Z",
   "windowHours": 72,
   "entries": [
     {
@@ -158,20 +158,6 @@
         "place": "Texas",
         "method": "gazetteer"
       }
-    },
-    {
-      "id": "20261204090751-news-google-com-rss-articles-CBMikwFBVV95cUxOVUJDLU5GalhwZnN",
-      "timestamp": "2026-12-04T09:07:51.997Z",
-      "tracker": "bad-bunny",
-      "title": "Spotify Wrapped 2026: Bad Bunny impone un récord al ser el artista más escuchado por quinta vez - CNN en Español",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVUJDLU5GalhwZnNzbG5yaGRndmhYNGxEUHZWVkVxYlZEbFNtbDVpSS1ja0ZsZ0VaNUxHYUoxMzllUGh0dVJZbGhiMVJpdmJlczY1V1Q1c21BQkNxSE0zZnVYN29IUEEtZmR4ajdqQUpuY0VPZGhMSld4dkVHUzd0OW92WjA1RU44RGJYRjJXbDhOQXM?oc=5",
-      "source": "google-news-mx",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
-      "scanType": "light"
     }
   ]
 }
