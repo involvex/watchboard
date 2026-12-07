@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2026-12-06T21:01:49.843Z",
+  "generated": "2026-12-07T02:30:25.809Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261207023025-bsky-app-profile-apnews-com-post-3n3zwdtgn3n2x",
+      "timestamp": "2026-12-07T02:30:25.687Z",
+      "tracker": "yemen-conflict",
+      "title": "Iran-backed Houthi rebels have attacked a skyscraper in Saudi Arabia's capital with a drone, escalating tensions in the latest front in the Iran war.",
+      "url": "https://bsky.app/profile/apnews.com/post/3n3zwdtgn3n2x",
+      "source": "bsky:apnews.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 23.9,
+        "lon": 45.1,
+        "place": "Saudi Arabia",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261206210149-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
       "timestamp": "2026-12-06T21:01:49.759Z",
