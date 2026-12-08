@@ -1,8 +1,42 @@
 {
   "version": 1,
-  "generated": "2026-12-07T11:58:10.100Z",
+  "generated": "2026-12-08T01:19:51.317Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261208011951-bsky-app-profile-reuters-com-post-3n44m3z6uoe26",
+      "timestamp": "2026-12-08T01:19:51.177Z",
+      "tracker": "us-measles-resurgence",
+      "title": "Toronto public health agency declares mpox outbreak, urges vaccination reut.rs/3XrSqES",
+      "url": "https://bsky.app/profile/reuters.com/post/3n44m3z6uoe26",
+      "source": "bsky:reuters.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 43.65,
+        "lon": -79.39,
+        "place": "Toronto",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261208011951-www-bbc-co-uk-news-articles-cmq5v9qpz638o-at-medium-RSS-at-c",
+      "timestamp": "2026-12-08T01:19:51.132Z",
+      "tracker": "spacex-history",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light"
+    },
     {
       "id": "20261207023025-bsky-app-profile-apnews-com-post-3n3zwdtgn3n2x",
       "timestamp": "2026-12-07T02:30:25.687Z",
