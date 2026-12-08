@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-08",
+    "renderedAt": "2026-12-08T09:44:26.254Z",
+    "mode": "breaking",
+    "items": [
+      {
+        "slug": "ukraine-war",
+        "name": "Ukraine War",
+        "icon": "🇺🇦",
+        "headline": "Russia Hammers Kyiv in Daylight Strikes, Killing at Least Four at a Shopping Centre",
+        "kpiLabel": "RUSSIAN MILITARY CASUALTIES",
+        "kpiValue": 1.526,
+        "kpiPrefix": "~",
+        "kpiSuffix": "M+",
+        "sourceTier": 2,
+        "sourceLabel": "Ukrainian General Staff",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26337383357528-1796295972.jpg?resize=1920%2C1440"
+      },
+      {
+        "slug": "yemen-conflict",
+        "name": "Yemen Conflict",
+        "icon": "🚀",
+        "headline": "Saudi Forces Down Missiles Over Riyadh After Strikes on Yemen's Hodeidah Port",
+        "kpiLabel": "YEMEN WAR TOTAL DEATHS (EST., CUMULATIVE SINCE 2015)",
+        "kpiValue": 377000,
+        "kpiPrefix": "",
+        "kpiSuffix": "+",
+        "sourceTier": 2,
+        "sourceLabel": "UN Development Programme",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c0e54-1795952212.jpg?resize=1920%2C1440"
+      },
+      {
+        "slug": "hormuz-food-security-crisis",
+        "name": "Hormuz Crisis",
+        "icon": "🛢️",
+        "headline": "Iran Claims More Tankers Hit Sea Mines in Hormuz Despite U.S. Protection",
+        "kpiLabel": "BRENT CRUDE",
+        "kpiValue": 100,
+        "kpiPrefix": "~$",
+        "kpiSuffix": "bbl on Nov 6 (intraday $100.04-$100.75), down ~12% on the week from ~$118; fell 8.7% to $94.62 on Nov 4",
+        "sourceTier": 2,
+        "sourceLabel": "Invezz"
+      }
+    ],
+    "file": "video/output/watchboard-2026-12-08.mp4",
+    "fileSizeMb": 13.58,
+    "narratedFile": null,
+    "narratedSizeMb": null,
+    "runId": "48032074146"
+  },
+  {
     "date": "2026-12-07",
     "renderedAt": "2026-12-07T06:02:11.635Z",
     "mode": "breaking",
