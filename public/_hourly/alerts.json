@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2026-12-08T23:21:40.689Z",
+  "generated": "2026-12-09T07:47:41.659Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261209074741-bsky-app-profile-apnews-com-post-3n47r5pylhe2v",
+      "timestamp": "2026-12-09T07:47:41.563Z",
+      "tracker": "yemen-conflict",
+      "title": "BREAKING: 13 people are injured in a Houthi rebel attack on one of Saudi Arabia’s best-known skyscrapers, officials say.",
+      "url": "https://bsky.app/profile/apnews.com/post/3n47r5pylhe2v",
+      "source": "bsky:apnews.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 23.9,
+        "lon": 45.1,
+        "place": "Saudi Arabia",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261208232140-t-me-disclosetv-22350",
       "timestamp": "2026-12-08T23:21:40.627Z",
@@ -178,20 +198,6 @@
         "place": "Israel",
         "method": "gazetteer"
       }
-    },
-    {
-      "id": "20261206035759-bsky-app-profile-apnews-com-post-3n3xrltn6ij2d",
-      "timestamp": "2026-12-06T03:57:59.082Z",
-      "tracker": "pope-leo-health-crisis",
-      "title": "Jennifer Hudson serenaded Pope Leo XIV with songs popularized by Aretha Franklin during a Christmas concert at the Vatican.",
-      "url": "https://bsky.app/profile/apnews.com/post/3n3xrltn6ij2d",
-      "source": "bsky:apnews.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light"
     }
   ]
 }
