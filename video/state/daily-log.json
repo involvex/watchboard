@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-09",
+    "renderedAt": "2026-12-09T09:30:47.993Z",
+    "mode": "breaking",
+    "items": [
+      {
+        "slug": "iran-conflict",
+        "name": "Iran Conflict",
+        "icon": "⚔️",
+        "headline": "Bahrain Accuses Iran of Attacking Its Territory to Settle Score With US; Saudi Arabia Joins Condemnation",
+        "kpiLabel": "DAYS OF CONFLICT",
+        "kpiValue": 210,
+        "kpiPrefix": "",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "Al Jazeera",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0ce611ecb4-1796007441.jpg?resize=1920%2C1440"
+      },
+      {
+        "slug": "ukraine",
+        "name": "Ukraine",
+        "icon": "🇺🇦",
+        "headline": "Ukraine Seeks €115 Billion in Foreign Aid for 2027, Zelensky Says",
+        "kpiLabel": "DAYS SINCE FULL-SCALE INVASION",
+        "kpiValue": 1716,
+        "kpiPrefix": "",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "Feb 24, 2022 invasion date",
+        "thumbnailUrl": "https://assets.kyivindependent.com/content/images/2026/11/GettyImages-2305351393_20261119-185956.jpg"
+      },
+      {
+        "slug": "ebola-outbreak",
+        "name": "Ebola",
+        "icon": "🦠",
+        "headline": "Ebola Toll in DRC Reaches 12,021 Confirmed Cases and 5,904 Deaths as Outbreak Remains Uncontained",
+        "kpiLabel": "CONFIRMED CASES (2026 DRC + UGANDA + FRANCE)",
+        "kpiValue": 12021,
+        "kpiPrefix": "",
+        "kpiSuffix": "confirmed in DRC (ECDC, data through 24 Nov) + 20 Uganda [outbreak closed] + 1 France",
+        "sourceTier": 2,
+        "sourceLabel": "ECDC, 26 November 2026",
+        "thumbnailUrl": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-26"
+      }
+    ],
+    "file": "video/output/watchboard-2026-12-09.mp4",
+    "fileSizeMb": 13.25,
+    "narratedFile": null,
+    "narratedSizeMb": null,
+    "runId": "48271076882"
+  },
+  {
     "date": "2026-12-08",
     "renderedAt": "2026-12-08T09:44:26.254Z",
     "mode": "breaking",
