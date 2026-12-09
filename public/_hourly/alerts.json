@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2026-12-09T07:47:41.659Z",
+  "generated": "2026-12-09T22:57:55.105Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261209225754-www-bbc-co-uk-news-articles-cw5y177rm3rlo-at-medium-RSS-at-c",
+      "timestamp": "2026-12-09T22:57:54.914Z",
+      "tracker": "germany",
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light",
+      "geo": {
+        "lat": 51.2,
+        "lon": 10.4,
+        "place": "Germany",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261209074741-bsky-app-profile-apnews-com-post-3n47r5pylhe2v",
       "timestamp": "2026-12-09T07:47:41.563Z",
@@ -142,60 +162,6 @@
         "lat": 23.9,
         "lon": 45.1,
         "place": "Saudi Arabia",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261206210149-bsky-app-profile-theintercept-com-post-3n3ze26ewhi26",
-      "timestamp": "2026-12-06T21:01:49.746Z",
-      "tracker": "europe-climate-crisis-2026",
-      "title": "Ahead of a supercycle of European elections over the coming year, far-right leaders in France, Italy, Poland, and beyond have their sights set on winning power. And they may well pull it off.",
-      "url": "https://bsky.app/profile/theintercept.com/post/3n3ze26ewhi26",
-      "source": "bsky:theintercept.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 41.9028,
-        "lon": 12.4964,
-        "place": "Italy",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261206210149-www-bbc-co-uk-news-articles-c69vw0vj8v13o-at-medium-RSS-at-c",
-      "timestamp": "2026-12-06T21:01:49.715Z",
-      "tracker": "ebola-outbreak",
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
-      "scanType": "light"
-    },
-    {
-      "id": "20261206125340-bsky-app-profile-aljazeera-com-post-3n3y6yqjlgz2h",
-      "timestamp": "2026-12-06T12:53:40.421Z",
-      "tracker": "october-7-attack",
-      "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack https://aje.news/elnv9d",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n3y6yqjlgz2h",
-      "source": "bsky:aljazeera.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 31,
-        "lon": 34.9,
-        "place": "Israel",
         "method": "gazetteer"
       }
     }
