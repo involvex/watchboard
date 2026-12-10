@@ -1,8 +1,48 @@
 {
   "version": 1,
-  "generated": "2026-12-09T22:57:55.105Z",
+  "generated": "2026-12-10T11:04:36.951Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261210110436-bsky-app-profile-apnews-com-post-3n4cmm2fztf25",
+      "timestamp": "2026-12-10T11:04:36.873Z",
+      "tracker": "lebanon-war-2026",
+      "title": "Lebanon’s government and Hezbollah are in their most intense power struggle in nearly two decades, with Hezbollah supporters blocking roads in Beirut and beyond. The Lebanese state is attempting to assert control over the militant group, whose leaders believe its very existence i",
+      "url": "https://bsky.app/profile/apnews.com/post/3n4cmm2fztf25",
+      "source": "bsky:apnews.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 33.9,
+        "lon": 35.9,
+        "place": "Lebanon",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261210110436-news-google-com-rss-articles-CBMivAFBVV95cUxNRWZyLUxuTXNlSUF",
+      "timestamp": "2026-12-10T11:04:36.855Z",
+      "tracker": "yemen-conflict",
+      "title": "Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWZyLUxuTXNlSUFjdXlxaXdPaDZ5Z0M5bm1IeGpGRkdXa2pBOUNaRmtOOTZXRE84N3BsaGlJNHhQYnloSnZ5NEFJWk5keVBxbG9SMVgyUXc1blVteGN3RlkwT2JRbEhJM2Zlc2c3RnZWSVZWRF9adWhtbm92RVE4TGFBcTVNZ1lpYklNakhfYjJmdlRteUMwa2FmNW55RENBSFJoSTFTSXhFNjhzLU1xMGhNVW0wREE2UEh4cQ?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light",
+      "geo": {
+        "lat": 23.9,
+        "lon": 45.1,
+        "place": "Saudi Arabia",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261209225754-www-bbc-co-uk-news-articles-cw5y177rm3rlo-at-medium-RSS-at-c",
       "timestamp": "2026-12-09T22:57:54.914Z",
@@ -144,26 +184,6 @@
       "decision": "update",
       "feedOrigin": "rss",
       "scanType": "light"
-    },
-    {
-      "id": "20261207023025-bsky-app-profile-apnews-com-post-3n3zwdtgn3n2x",
-      "timestamp": "2026-12-07T02:30:25.687Z",
-      "tracker": "yemen-conflict",
-      "title": "Iran-backed Houthi rebels have attacked a skyscraper in Saudi Arabia's capital with a drone, escalating tensions in the latest front in the Iran war.",
-      "url": "https://bsky.app/profile/apnews.com/post/3n3zwdtgn3n2x",
-      "source": "bsky:apnews.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 23.9,
-        "lon": 45.1,
-        "place": "Saudi Arabia",
-        "method": "gazetteer"
-      }
     }
   ]
 }
