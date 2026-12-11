@@ -1,8 +1,116 @@
 {
   "version": 1,
-  "generated": "2026-12-10T11:04:36.951Z",
+  "generated": "2026-12-11T04:22:49.991Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261211042249-www-gdacs-org-report-aspx-eventtype-DR-eventid-1018332-orang",
+      "timestamp": "2026-12-11T04:22:49.877Z",
+      "tracker": "europe-climate-crisis-2026",
+      "title": "GDACS Orange drought alert · Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,: Drought is on going in Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018332#orange",
+      "source": "gdacs",
+      "sourceTier": 1,
+      "score": 1,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "gdacs",
+      "scanType": "light",
+      "geo": {
+        "lat": 47.451,
+        "lon": 14.388,
+        "place": "Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
+        "method": "georss"
+      }
+    },
+    {
+      "id": "20261211042249-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027450-orang",
+      "timestamp": "2026-12-11T04:22:49.875Z",
+      "tracker": "horn-of-africa-drought",
+      "title": "GDACS Orange drought alert · Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda: Drought is on going in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450#orange",
+      "source": "gdacs",
+      "sourceTier": 1,
+      "score": 1,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "gdacs",
+      "scanType": "light",
+      "geo": {
+        "lat": 8.791,
+        "lon": 30.392,
+        "place": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+        "method": "georss"
+      }
+    },
+    {
+      "id": "20261211042249-t-me-disclosetv-22380",
+      "timestamp": "2026-12-11T04:22:49.873Z",
+      "tracker": "global-recession-risk",
+      "title": "JUST IN - Fed unanimously raises interest rates by 25 basis points to 4%-4.25%:  Inflation remains elevated.   Read here:  https://www.disclose.tv/id/ov1bh2p3ik/    @disclosetv",
+      "url": "https://t.me/disclosetv/22380",
+      "source": "tg:disclosetv",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "telegram",
+      "scanType": "light"
+    },
+    {
+      "id": "20261211042249-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
+      "timestamp": "2026-12-11T04:22:49.858Z",
+      "tracker": "spacex-history",
+      "title": "Russian state TV anchor Solovyov called for Russia to conduct orbital nuclear strikes on SpaceX satellites, after Musk shut down Russian Starlink terminals.\n\nSolovyov seemed unbothered by the potential collateral damage to Russian satellites: \"We'll switch to carrier pigeons!\"",
+      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mduaw6luts25",
+      "source": "bsky:osinttechnical.bsky.social",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 61.5,
+        "lon": 105.3,
+        "place": "Russia",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261211042249-bsky-app-profile-osinttechnical-bsky-social-post-3mexs3z5s2s",
+      "timestamp": "2026-12-11T04:22:49.855Z",
+      "tracker": "nato-airspace-incursions",
+      "title": "Footage of a Ukrainian Air Force F-16AM Fighting Falcon shooting down a Russian Shahed attack drone with an AIM-9L Sidewinder.",
+      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mexs3z5s2s2e",
+      "source": "bsky:osinttechnical.bsky.social",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light"
+    },
+    {
+      "id": "20261211042249-bsky-app-profile-apnews-com-post-3n4dzlfhdsn2q",
+      "timestamp": "2026-12-11T04:22:49.840Z",
+      "tracker": "saudi-arabia",
+      "title": "Saudi crown prince Mohammed bin Salman will skip next week’s G20 summit in Florida as Houthi attacks on the kingdom have escalated, a senior Saudi Arabia government official said.",
+      "url": "https://bsky.app/profile/apnews.com/post/3n4dzlfhdsn2q",
+      "source": "bsky:apnews.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 23.9,
+        "lon": 45.1,
+        "place": "Saudi Arabia",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261210110436-bsky-app-profile-apnews-com-post-3n4cmm2fztf25",
       "timestamp": "2026-12-10T11:04:36.873Z",
@@ -104,40 +212,6 @@
       }
     },
     {
-      "id": "20261208232140-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
-      "timestamp": "2026-12-08T23:21:40.600Z",
-      "tracker": "spacex-history",
-      "title": "Russian state TV anchor Solovyov called for Russia to conduct orbital nuclear strikes on SpaceX satellites, after Musk shut down Russian Starlink terminals.\n\nSolovyov seemed unbothered by the potential collateral damage to Russian satellites: \"We'll switch to carrier pigeons!\"",
-      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mduaw6luts25",
-      "source": "bsky:osinttechnical.bsky.social",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 61.5,
-        "lon": 105.3,
-        "place": "Russia",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261208232140-bsky-app-profile-osinttechnical-bsky-social-post-3mexs3z5s2s",
-      "timestamp": "2026-12-08T23:21:40.597Z",
-      "tracker": "nato-airspace-incursions",
-      "title": "Footage of a Ukrainian Air Force F-16AM Fighting Falcon shooting down a Russian Shahed attack drone with an AIM-9L Sidewinder.",
-      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mexs3z5s2s2e",
-      "source": "bsky:osinttechnical.bsky.social",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light"
-    },
-    {
       "id": "20261208232140-bsky-app-profile-aljazeera-com-post-3n46tvkj2pp24",
       "timestamp": "2026-12-08T23:21:40.591Z",
       "tracker": "ebola-outbreak",
@@ -149,40 +223,6 @@
       "severity": "critical",
       "decision": "update",
       "feedOrigin": "bluesky",
-      "scanType": "light"
-    },
-    {
-      "id": "20261208011951-bsky-app-profile-reuters-com-post-3n44m3z6uoe26",
-      "timestamp": "2026-12-08T01:19:51.177Z",
-      "tracker": "us-measles-resurgence",
-      "title": "Toronto public health agency declares mpox outbreak, urges vaccination reut.rs/3XrSqES",
-      "url": "https://bsky.app/profile/reuters.com/post/3n44m3z6uoe26",
-      "source": "bsky:reuters.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 43.65,
-        "lon": -79.39,
-        "place": "Toronto",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261208011951-www-bbc-co-uk-news-articles-cmq5v9qpz638o-at-medium-RSS-at-c",
-      "timestamp": "2026-12-08T01:19:51.132Z",
-      "tracker": "spacex-history",
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
       "scanType": "light"
     }
   ]
