@@ -1,8 +1,82 @@
 {
   "version": 1,
-  "generated": "2026-12-11T04:22:49.991Z",
+  "generated": "2026-12-11T21:11:25.386Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261211211125-bsky-app-profile-theintercept-com-post-3n4fub6oikc2r",
+      "timestamp": "2026-12-11T21:11:25.301Z",
+      "tracker": "israel-palestine",
+      "title": "Yesterday, @jonahmv.bsky.social spoke to Palestinians who were skeptical that Eisenkot's government would shift Israel’s policy toward Gaza and the West Bank. Looks like they were, unfortunately, correct.",
+      "url": "https://bsky.app/profile/theintercept.com/post/3n4fub6oikc2r",
+      "source": "bsky:theintercept.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 31,
+        "lon": 34.9,
+        "place": "Israel",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261211211125-bsky-app-profile-theintercept-com-post-3n4gagr6avb2k",
+      "timestamp": "2026-12-11T21:11:25.299Z",
+      "tracker": "species-recovery",
+      "title": "In Donald Trump’s second presidential term, many anti-Endangered Species Act and anti-federal regulation figures hold powerful positions in the agencies tasked with protecting wildlife and public lands.",
+      "url": "https://bsky.app/profile/theintercept.com/post/3n4gagr6avb2k",
+      "source": "bsky:theintercept.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light"
+    },
+    {
+      "id": "20261211211125-bsky-app-profile-apnews-com-post-3n4fxvdxzis2h",
+      "timestamp": "2026-12-11T21:11:25.294Z",
+      "tracker": "sheinbaum-presidency",
+      "title": "In December 2006, Mexican President Felipe Calderón launched a military offensive against drug cartels, marking the start of Mexico's \"war on drugs.\"\n\nTwenty years later, President Claudia Sheinbaum is taking on cartels, but faces a complex criminal web that seems increasingly im",
+      "url": "https://bsky.app/profile/apnews.com/post/3n4fxvdxzis2h",
+      "source": "bsky:apnews.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 23.6,
+        "lon": -102.6,
+        "place": "Mexico",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261211211125-bsky-app-profile-apnews-com-post-3n4g3angsn72q",
+      "timestamp": "2026-12-11T21:11:25.292Z",
+      "tracker": "israel-palestine",
+      "title": "Gadi Eisenkot has promised change in Israel. Here’s where he stands on Iran, Gaza and the West Bank.",
+      "url": "https://bsky.app/profile/apnews.com/post/3n4g3angsn72q",
+      "source": "bsky:apnews.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 31,
+        "lon": 34.9,
+        "place": "Israel",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261211042249-www-gdacs-org-report-aspx-eventtype-DR-eventid-1018332-orang",
       "timestamp": "2026-12-11T04:22:49.877Z",
