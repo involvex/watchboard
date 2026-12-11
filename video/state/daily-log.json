@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-11",
+    "renderedAt": "2026-12-11T13:35:18.102Z",
+    "mode": "breaking",
+    "items": [
+      {
+        "slug": "north-korea",
+        "name": "North Korea",
+        "icon": "🇰🇵",
+        "headline": "Kim Jong Un Arrives in Beijing for First State Visit to China",
+        "kpiLabel": "ESTIMATED NUCLEAR WARHEADS",
+        "kpiValue": 50,
+        "kpiPrefix": "~",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "SIPRI Yearbook 2025",
+        "thumbnailUrl": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576250.JPG?v=3.1"
+      },
+      {
+        "slug": "russian-fuel-crisis",
+        "name": "Russia Fuel Crisis",
+        "icon": "⛽",
+        "headline": "Russia Extends Producer Diesel Export Ban to Jan 31, 2027, With Quota Carve-Out for US Deal",
+        "kpiLabel": "REGIONS WITH FUEL SHORTAGES",
+        "kpiValue": 78,
+        "kpiPrefix": "",
+        "kpiSuffix": "of 83",
+        "sourceTier": 2,
+        "sourceLabel": "Novaya Gazeta",
+        "thumbnailUrl": "https://storage.united24media.com/thumbs/1014x676/7/fc/c6f1268b225eb45ca8666fc1f4fdbfc7.jpg"
+      },
+      {
+        "slug": "nicaragua-ortega-crisis",
+        "name": "Nicaragua Crisis",
+        "icon": "⛓️",
+        "headline": "OAS Foreign Ministers Demand Nicaragua Free Prisoners and Restore Liberties",
+        "kpiLabel": "DAYS SINCE ORTEGA DECLARED 'NO MORE ELECTIONS'",
+        "kpiValue": 137,
+        "kpiPrefix": "",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "CNN, Al Jazeera (Jul 19, 2026 speech)"
+      }
+    ],
+    "file": "video/output/watchboard-2026-12-11.mp4",
+    "fileSizeMb": 12.75,
+    "narratedFile": null,
+    "narratedSizeMb": null,
+    "runId": "48793155053"
+  },
+  {
     "date": "2026-12-10",
     "renderedAt": "2026-12-10T12:52:26.997Z",
     "mode": "breaking",
