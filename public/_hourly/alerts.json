@@ -1,8 +1,22 @@
 {
   "version": 1,
-  "generated": "2026-12-11T21:11:25.386Z",
+  "generated": "2026-12-12T11:02:39.852Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261212110239-news-google-com-rss-articles-CBMihAJBVV95cUxNUFBnRVB6QU9UWUh",
+      "timestamp": "2026-12-12T11:02:39.750Z",
+      "tracker": "spacex-history",
+      "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUFBnRVB6QU9UWUhoeXRxdjVjc2JIMTJlTVNQbEFFZkdkSnk1OFBKNDRUWkJYYXViMGhvakp6aV9vTTdEN2tXNUQ0dmZWOXppX3dudzJ3S3R0d2F3cDZ6Q1AzalIwTkdZWkwtX1RFeS1ZN2hDY0FaNEdGZGVqdFpia1Z1azA5d3o0RkgzTVZwNVk4RXAyQmV3THEyNlQ4QmVvME9zMGM5RTJmZkYtSVAteEljZjJXaU9OUVhjaUw4bjFjOWJuOVh3Tk41VndkQVd5TzdSUkdmdDFGblMtQlN2U0t4alVTZmRxM1liUFplWXVVSXBPdW5iMFU4VjFOUHhUeFIxVA?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light"
+    },
     {
       "id": "20261211211125-bsky-app-profile-theintercept-com-post-3n4fub6oikc2r",
       "timestamp": "2026-12-11T21:11:25.301Z",
@@ -244,60 +258,6 @@
         "place": "Germany",
         "method": "gazetteer"
       }
-    },
-    {
-      "id": "20261209074741-bsky-app-profile-apnews-com-post-3n47r5pylhe2v",
-      "timestamp": "2026-12-09T07:47:41.563Z",
-      "tracker": "yemen-conflict",
-      "title": "BREAKING: 13 people are injured in a Houthi rebel attack on one of Saudi Arabia’s best-known skyscrapers, officials say.",
-      "url": "https://bsky.app/profile/apnews.com/post/3n47r5pylhe2v",
-      "source": "bsky:apnews.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 23.9,
-        "lon": 45.1,
-        "place": "Saudi Arabia",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261208232140-t-me-disclosetv-22350",
-      "timestamp": "2026-12-08T23:21:40.627Z",
-      "tracker": "germany",
-      "title": "JUST IN - Ulrich Siegmund elected state premier of Saxony-Anhalt in second round of voting, becoming Germany’s first AfD premier in historic vote.  UPDATE - Mike Mohring has defected from the CDU and joined Ulrich Siegmund’s government as State Secretary in the Ministry of Financ",
-      "url": "https://t.me/disclosetv/22350",
-      "source": "tg:disclosetv",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "telegram",
-      "scanType": "light",
-      "geo": {
-        "lat": 51.2,
-        "lon": 10.4,
-        "place": "Germany",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261208232140-bsky-app-profile-aljazeera-com-post-3n46tvkj2pp24",
-      "timestamp": "2026-12-08T23:21:40.591Z",
-      "tracker": "ebola-outbreak",
-      "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns https://aje.news/w105de",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n46tvkj2pp24",
-      "source": "bsky:aljazeera.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light"
     }
   ]
 }
