@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-12",
+    "renderedAt": "2026-12-12T13:36:45.699Z",
+    "mode": "breaking",
+    "items": [
+      {
+        "slug": "sudan-conflict",
+        "name": "Sudan Conflict",
+        "icon": "⚔️",
+        "headline": "Britain Sanctions Sudanese Commanders Over Weaponised Rape as Drone Strikes Cut Power in the East",
+        "kpiLabel": "ESTIMATED DEATHS",
+        "kpiValue": 150000,
+        "kpiPrefix": "",
+        "kpiSuffix": "+",
+        "sourceTier": 2,
+        "sourceLabel": "US Special Envoy",
+        "thumbnailUrl": "https://www.radiotamazuj.org/wp-content/uploads/2026/11/execution.png"
+      },
+      {
+        "slug": "yemen-conflict",
+        "name": "Yemen Conflict",
+        "icon": "🚀",
+        "headline": "Saudi Forces Down Missiles Over Riyadh After Strikes on Yemen's Hodeidah Port",
+        "kpiLabel": "YEMEN WAR TOTAL DEATHS (EST., CUMULATIVE SINCE 2015)",
+        "kpiValue": 377000,
+        "kpiPrefix": "",
+        "kpiSuffix": "+",
+        "sourceTier": 2,
+        "sourceLabel": "UN Development Programme",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c0e54-1795952212.jpg?resize=1920%2C1440"
+      },
+      {
+        "slug": "global-recession-risk",
+        "name": "Recession Risk",
+        "icon": "📉",
+        "headline": "S&P 500 and Dow Enter Correction, Nasdaq Erases 2026 Gain as AI Selloff Hits Despite Hawkish Fed",
+        "kpiLabel": "US GDP Q3 2026 (ADVANCE ESTIMATE)",
+        "kpiValue": 3.4,
+        "kpiPrefix": "+",
+        "kpiSuffix": "%",
+        "sourceTier": 2,
+        "sourceLabel": "BEA GDP Advance Estimate, Q3 2026 (released October 29, 2026)",
+        "thumbnailUrl": "https://static.toiimg.com/thumb/msid-136088080,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
+      }
+    ],
+    "file": "video/output/watchboard-2026-12-12.mp4",
+    "fileSizeMb": 12.92,
+    "narratedFile": null,
+    "narratedSizeMb": null,
+    "runId": "48980452100"
+  },
+  {
     "date": "2026-12-11",
     "renderedAt": "2026-12-11T13:35:18.102Z",
     "mode": "breaking",
