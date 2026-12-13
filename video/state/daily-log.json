@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-13",
+    "renderedAt": "2026-12-13T11:34:31.011Z",
+    "mode": "breaking",
+    "items": [
+      {
+        "slug": "ukraine-war",
+        "name": "Ukraine War",
+        "icon": "🇺🇦",
+        "headline": "Russia Hammers Kyiv in Daylight Strikes, Killing at Least Four at a Shopping Centre",
+        "kpiLabel": "RUSSIAN MILITARY CASUALTIES",
+        "kpiValue": 1.526,
+        "kpiPrefix": "~",
+        "kpiSuffix": "M+",
+        "sourceTier": 2,
+        "sourceLabel": "Ukrainian General Staff",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26337383357528-1796295972.jpg?resize=1920%2C1440"
+      },
+      {
+        "slug": "iran-conflict",
+        "name": "Iran Conflict",
+        "icon": "⚔️",
+        "headline": "Bahrain Accuses Iran of Attacking Its Territory to Settle Score With US; Saudi Arabia Joins Condemnation",
+        "kpiLabel": "DAYS OF CONFLICT",
+        "kpiValue": 210,
+        "kpiPrefix": "",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "Al Jazeera",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0ce611ecb4-1796007441.jpg?resize=1920%2C1440"
+      },
+      {
+        "slug": "hormuz-food-security-crisis",
+        "name": "Hormuz Crisis",
+        "icon": "🛢️",
+        "headline": "Iran Claims More Tankers Hit Sea Mines in Hormuz Despite U.S. Protection",
+        "kpiLabel": "BRENT CRUDE",
+        "kpiValue": 100,
+        "kpiPrefix": "~$",
+        "kpiSuffix": "bbl on Nov 6 (intraday $100.04-$100.75), down ~12% on the week from ~$118; fell 8.7% to $94.62 on Nov 4",
+        "sourceTier": 2,
+        "sourceLabel": "Invezz"
+      }
+    ],
+    "file": "video/output/watchboard-2026-12-13.mp4",
+    "fileSizeMb": 13.48,
+    "narratedFile": null,
+    "narratedSizeMb": null,
+    "runId": "49104289451"
+  },
+  {
     "date": "2026-12-12",
     "renderedAt": "2026-12-12T13:36:45.699Z",
     "mode": "breaking",
