@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-12T11:02:39.852Z",
+  "generated": "2026-12-13T02:50:13.942Z",
   "windowHours": 72,
   "entries": [
     {
@@ -236,26 +236,6 @@
         "lat": 23.9,
         "lon": 45.1,
         "place": "Saudi Arabia",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261209225754-www-bbc-co-uk-news-articles-cw5y177rm3rlo-at-medium-RSS-at-c",
-      "timestamp": "2026-12-09T22:57:54.914Z",
-      "tracker": "germany",
-      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
-      "scanType": "light",
-      "geo": {
-        "lat": 51.2,
-        "lon": 10.4,
-        "place": "Germany",
         "method": "gazetteer"
       }
     }
