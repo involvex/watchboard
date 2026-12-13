@@ -1,8 +1,102 @@
 {
   "version": 1,
-  "generated": "2026-12-13T02:50:13.942Z",
+  "generated": "2026-12-13T16:53:30.171Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261213165330-www-gdacs-org-report-aspx-eventtype-DR-eventid-1018332-orang",
+      "timestamp": "2026-12-13T16:53:30.099Z",
+      "tracker": "europe-climate-crisis-2026",
+      "title": "GDACS Orange drought alert · Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,: Drought is on going in Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018332#orange",
+      "source": "gdacs",
+      "sourceTier": 1,
+      "score": 1,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "gdacs",
+      "scanType": "light",
+      "geo": {
+        "lat": 47.451,
+        "lon": 14.388,
+        "place": "Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
+        "method": "georss"
+      }
+    },
+    {
+      "id": "20261213165330-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027450-orang",
+      "timestamp": "2026-12-13T16:53:30.097Z",
+      "tracker": "horn-of-africa-drought",
+      "title": "GDACS Orange drought alert · Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda: Drought is on going in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450#orange",
+      "source": "gdacs",
+      "sourceTier": 1,
+      "score": 1,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "gdacs",
+      "scanType": "light",
+      "geo": {
+        "lat": 8.791,
+        "lon": 30.392,
+        "place": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+        "method": "georss"
+      }
+    },
+    {
+      "id": "20261213165330-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
+      "timestamp": "2026-12-13T16:53:30.091Z",
+      "tracker": "spacex-history",
+      "title": "Russian state TV anchor Solovyov called for Russia to conduct orbital nuclear strikes on SpaceX satellites, after Musk shut down Russian Starlink terminals.\n\nSolovyov seemed unbothered by the potential collateral damage to Russian satellites: \"We'll switch to carrier pigeons!\"",
+      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mduaw6luts25",
+      "source": "bsky:osinttechnical.bsky.social",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 61.5,
+        "lon": 105.3,
+        "place": "Russia",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261213165330-bsky-app-profile-osinttechnical-bsky-social-post-3mexs3z5s2s",
+      "timestamp": "2026-12-13T16:53:30.088Z",
+      "tracker": "nato-airspace-incursions",
+      "title": "Footage of a Ukrainian Air Force F-16AM Fighting Falcon shooting down a Russian Shahed attack drone with an AIM-9L Sidewinder.",
+      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mexs3z5s2s2e",
+      "source": "bsky:osinttechnical.bsky.social",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light"
+    },
+    {
+      "id": "20261213165330-bsky-app-profile-apnews-com-post-3n4ki2wi65r2q",
+      "timestamp": "2026-12-13T16:53:30.076Z",
+      "tracker": "pope-leo-health-crisis",
+      "title": "Pope Leo XIV announces his first new cardinals, adding seven “princes” of the church, including the New York City archbishop.",
+      "url": "https://bsky.app/profile/apnews.com/post/3n4ki2wi65r2q",
+      "source": "bsky:apnews.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 40.71,
+        "lon": -74,
+        "place": "New York City",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261212110239-news-google-com-rss-articles-CBMihAJBVV95cUxNUFBnRVB6QU9UWUh",
       "timestamp": "2026-12-12T11:02:39.750Z",
@@ -92,46 +186,6 @@
       }
     },
     {
-      "id": "20261211042249-www-gdacs-org-report-aspx-eventtype-DR-eventid-1018332-orang",
-      "timestamp": "2026-12-11T04:22:49.877Z",
-      "tracker": "europe-climate-crisis-2026",
-      "title": "GDACS Orange drought alert · Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,: Drought is on going in Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
-      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018332#orange",
-      "source": "gdacs",
-      "sourceTier": 1,
-      "score": 1,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "gdacs",
-      "scanType": "light",
-      "geo": {
-        "lat": 47.451,
-        "lon": 14.388,
-        "place": "Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
-        "method": "georss"
-      }
-    },
-    {
-      "id": "20261211042249-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027450-orang",
-      "timestamp": "2026-12-11T04:22:49.875Z",
-      "tracker": "horn-of-africa-drought",
-      "title": "GDACS Orange drought alert · Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda: Drought is on going in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450#orange",
-      "source": "gdacs",
-      "sourceTier": 1,
-      "score": 1,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "gdacs",
-      "scanType": "light",
-      "geo": {
-        "lat": 8.791,
-        "lon": 30.392,
-        "place": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-        "method": "georss"
-      }
-    },
-    {
       "id": "20261211042249-t-me-disclosetv-22380",
       "timestamp": "2026-12-11T04:22:49.873Z",
       "tracker": "global-recession-risk",
@@ -146,40 +200,6 @@
       "scanType": "light"
     },
     {
-      "id": "20261211042249-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
-      "timestamp": "2026-12-11T04:22:49.858Z",
-      "tracker": "spacex-history",
-      "title": "Russian state TV anchor Solovyov called for Russia to conduct orbital nuclear strikes on SpaceX satellites, after Musk shut down Russian Starlink terminals.\n\nSolovyov seemed unbothered by the potential collateral damage to Russian satellites: \"We'll switch to carrier pigeons!\"",
-      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mduaw6luts25",
-      "source": "bsky:osinttechnical.bsky.social",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 61.5,
-        "lon": 105.3,
-        "place": "Russia",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261211042249-bsky-app-profile-osinttechnical-bsky-social-post-3mexs3z5s2s",
-      "timestamp": "2026-12-11T04:22:49.855Z",
-      "tracker": "nato-airspace-incursions",
-      "title": "Footage of a Ukrainian Air Force F-16AM Fighting Falcon shooting down a Russian Shahed attack drone with an AIM-9L Sidewinder.",
-      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mexs3z5s2s2e",
-      "source": "bsky:osinttechnical.bsky.social",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light"
-    },
-    {
       "id": "20261211042249-bsky-app-profile-apnews-com-post-3n4dzlfhdsn2q",
       "timestamp": "2026-12-11T04:22:49.840Z",
       "tracker": "saudi-arabia",
@@ -191,46 +211,6 @@
       "severity": "critical",
       "decision": "update",
       "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 23.9,
-        "lon": 45.1,
-        "place": "Saudi Arabia",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261210110436-bsky-app-profile-apnews-com-post-3n4cmm2fztf25",
-      "timestamp": "2026-12-10T11:04:36.873Z",
-      "tracker": "lebanon-war-2026",
-      "title": "Lebanon’s government and Hezbollah are in their most intense power struggle in nearly two decades, with Hezbollah supporters blocking roads in Beirut and beyond. The Lebanese state is attempting to assert control over the militant group, whose leaders believe its very existence i",
-      "url": "https://bsky.app/profile/apnews.com/post/3n4cmm2fztf25",
-      "source": "bsky:apnews.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 33.9,
-        "lon": 35.9,
-        "place": "Lebanon",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261210110436-news-google-com-rss-articles-CBMivAFBVV95cUxNRWZyLUxuTXNlSUF",
-      "timestamp": "2026-12-10T11:04:36.855Z",
-      "tracker": "yemen-conflict",
-      "title": "Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWZyLUxuTXNlSUFjdXlxaXdPaDZ5Z0M5bm1IeGpGRkdXa2pBOUNaRmtOOTZXRE84N3BsaGlJNHhQYnloSnZ5NEFJWk5keVBxbG9SMVgyUXc1blVteGN3RlkwT2JRbEhJM2Zlc2c3RnZWSVZWRF9adWhtbm92RVE4TGFBcTVNZ1lpYklNakhfYjJmdlRteUMwa2FmNW55RENBSFJoSTFTSXhFNjhzLU1xMGhNVW0wREE2UEh4cQ?oc=5",
-      "source": "google-news-en",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
       "scanType": "light",
       "geo": {
         "lat": 23.9,
