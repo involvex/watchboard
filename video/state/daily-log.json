@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-14",
+    "renderedAt": "2026-12-14T12:20:07.854Z",
+    "mode": "breaking",
+    "items": [
+      {
+        "slug": "gaza-war",
+        "name": "Gaza War",
+        "icon": "🕊️",
+        "headline": "Israel Ends Central Gaza Ground Operation, First Since Ceasefire; 3 Killed Near Bureij and Nuseirat",
+        "kpiLabel": "PALESTINIANS KILLED (GAZA)",
+        "kpiValue": 74000,
+        "kpiPrefix": "",
+        "kpiSuffix": "+",
+        "sourceTier": 2,
+        "sourceLabel": "Gaza Ministry of Health",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b114b15-1796295445.jpg?resize=1200%2C675"
+      },
+      {
+        "slug": "ebola-outbreak",
+        "name": "Ebola",
+        "icon": "🦠",
+        "headline": "Ebola Toll in DRC Reaches 12,021 Confirmed Cases and 5,904 Deaths as Outbreak Remains Uncontained",
+        "kpiLabel": "CONFIRMED CASES (2026 DRC + UGANDA + FRANCE)",
+        "kpiValue": 12021,
+        "kpiPrefix": "",
+        "kpiSuffix": "confirmed in DRC (ECDC, data through 24 Nov) + 20 Uganda [outbreak closed] + 1 France",
+        "sourceTier": 2,
+        "sourceLabel": "ECDC, 26 November 2026",
+        "thumbnailUrl": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-26"
+      },
+      {
+        "slug": "us-measles-resurgence",
+        "name": "US Measles",
+        "icon": "🦠",
+        "headline": "PAHO formally strips US of measles elimination status; 5,412 cases in 2026",
+        "kpiLabel": "2026 CONFIRMED MEASLES CASES (US)",
+        "kpiValue": 5412,
+        "kpiPrefix": "",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "CDC national measles dashboard via Contagion Live, Nov 13, 2026 update (data through Nov 12)",
+        "thumbnailUrl": "https://cdn.abcotvs.com/dip/images/20048253_111726-wpvi-su-measles-elimination-status-12p-vo-video-vid.jpg"
+      }
+    ],
+    "file": "video/output/watchboard-2026-12-14.mp4",
+    "fileSizeMb": 12.48,
+    "narratedFile": null,
+    "narratedSizeMb": null,
+    "runId": "49284408161"
+  },
+  {
     "date": "2026-12-13",
     "renderedAt": "2026-12-13T11:34:31.011Z",
     "mode": "breaking",
