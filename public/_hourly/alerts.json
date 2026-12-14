@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-13T16:53:30.171Z",
+  "generated": "2026-12-14T06:54:10.474Z",
   "windowHours": 72,
   "entries": [
     {
@@ -182,40 +182,6 @@
         "lat": 31,
         "lon": 34.9,
         "place": "Israel",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261211042249-t-me-disclosetv-22380",
-      "timestamp": "2026-12-11T04:22:49.873Z",
-      "tracker": "global-recession-risk",
-      "title": "JUST IN - Fed unanimously raises interest rates by 25 basis points to 4%-4.25%:  Inflation remains elevated.   Read here:  https://www.disclose.tv/id/ov1bh2p3ik/    @disclosetv",
-      "url": "https://t.me/disclosetv/22380",
-      "source": "tg:disclosetv",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "telegram",
-      "scanType": "light"
-    },
-    {
-      "id": "20261211042249-bsky-app-profile-apnews-com-post-3n4dzlfhdsn2q",
-      "timestamp": "2026-12-11T04:22:49.840Z",
-      "tracker": "saudi-arabia",
-      "title": "Saudi crown prince Mohammed bin Salman will skip next week’s G20 summit in Florida as Houthi attacks on the kingdom have escalated, a senior Saudi Arabia government official said.",
-      "url": "https://bsky.app/profile/apnews.com/post/3n4dzlfhdsn2q",
-      "source": "bsky:apnews.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 23.9,
-        "lon": 45.1,
-        "place": "Saudi Arabia",
         "method": "gazetteer"
       }
     }
