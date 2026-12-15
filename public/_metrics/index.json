@@ -1,53 +1,5 @@
 [
   {
-    "file": "2026-09-15T10-48-57Z.json",
-    "timestamp": "2026-09-15T10:48:57Z",
-    "status": "success",
-    "trackerCount": 1,
-    "errorCount": 0,
-    "pipeline": "hourly"
-  },
-  {
-    "file": "2026-09-15T16-00-54Z.json",
-    "timestamp": "2026-09-15T16:00:54Z",
-    "status": "success",
-    "trackerCount": 1,
-    "errorCount": 0,
-    "pipeline": "hourly"
-  },
-  {
-    "file": "2026-09-15T18-37-14Z.json",
-    "timestamp": "2026-09-15T18:37:14Z",
-    "status": "success",
-    "trackerCount": 8,
-    "errorCount": 0,
-    "pipeline": "nightly"
-  },
-  {
-    "file": "2026-09-15T20-48-32Z.json",
-    "timestamp": "2026-09-15T20:48:32Z",
-    "status": "success",
-    "trackerCount": 1,
-    "errorCount": 0,
-    "pipeline": "hourly"
-  },
-  {
-    "file": "2026-09-16T02-31-18Z.json",
-    "timestamp": "2026-09-16T02:31:18Z",
-    "status": "success",
-    "trackerCount": 1,
-    "errorCount": 0,
-    "pipeline": "hourly"
-  },
-  {
-    "file": "2026-09-16T10-34-59Z.json",
-    "timestamp": "2026-09-16T10:34:59Z",
-    "status": "success",
-    "trackerCount": 1,
-    "errorCount": 0,
-    "pipeline": "hourly"
-  },
-  {
     "file": "2026-09-16T15-52-49Z.json",
     "timestamp": "2026-09-16T15:52:49Z",
     "status": "success",
@@ -10492,6 +10444,14 @@
     "timestamp": "2026-12-14T05:12:01Z",
     "status": "success",
     "trackerCount": 2,
+    "errorCount": 0,
+    "pipeline": "nightly"
+  },
+  {
+    "file": "2026-12-15T11-43-07Z.json",
+    "timestamp": "2026-12-15T11:43:07Z",
+    "status": "success",
+    "trackerCount": 28,
     "errorCount": 0,
     "pipeline": "nightly"
   }
