@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-16T10:04:08.782Z",
+  "generated": "2026-12-16T19:55:00.950Z",
   "windowHours": 72,
   "entries": [
     {
@@ -114,26 +114,6 @@
         "lat": 31,
         "lon": 34.9,
         "place": "Israel",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261213165330-bsky-app-profile-apnews-com-post-3n4ki2wi65r2q",
-      "timestamp": "2026-12-13T16:53:30.076Z",
-      "tracker": "pope-leo-health-crisis",
-      "title": "Pope Leo XIV announces his first new cardinals, adding seven “princes” of the church, including the New York City archbishop.",
-      "url": "https://bsky.app/profile/apnews.com/post/3n4ki2wi65r2q",
-      "source": "bsky:apnews.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 40.71,
-        "lon": -74,
-        "place": "New York City",
         "method": "gazetteer"
       }
     }
