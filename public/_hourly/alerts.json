@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2026-12-15T22:57:15.746Z",
+  "generated": "2026-12-16T10:04:08.782Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261216100408-news-google-com-rss-articles-CBMiuAFBVV95cUxNQXQyM2dyazNxXzJ",
+      "timestamp": "2026-12-16T10:04:08.650Z",
+      "tracker": "yemen-conflict",
+      "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light",
+      "geo": {
+        "lat": 24.7136,
+        "lon": 46.6753,
+        "place": "Riyadh",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261215225715-www-gdacs-org-report-aspx-eventtype-DR-eventid-1018332-orang",
       "timestamp": "2026-12-15T22:57:15.685Z",
