@@ -1,32 +1,11 @@
 {
   "version": 1,
-  "generated": "2026-12-18T01:54:20.388Z",
+  "generated": "2026-12-18T07:34:01.619Z",
   "source": "GDACS",
   "license": "CC BY 4.0",
   "attribution": "GDACS · European Union · CC BY 4.0",
   "windowDays": 7,
   "alerts": [
-    {
-      "id": "DR1018545",
-      "eventId": "1018545",
-      "eventType": "DR",
-      "level": "Orange",
-      "title": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
-      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018545",
-      "country": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
-      "iso3": "BRN",
-      "lat": 13.746,
-      "lon": 107.999,
-      "severity": "Medium impact for agricultural drought in 1594788 km2",
-      "severityValue": 1594788,
-      "severityUnit": "km2",
-      "population": null,
-      "fromDate": "2026-03-21T00:00:00.000Z",
-      "toDate": "2026-12-17T16:03:31.000Z",
-      "published": "2026-04-30T13:07:47.000Z",
-      "modified": "2026-12-17T17:03:38.000Z",
-      "isCurrent": true
-    },
     {
       "id": "DR1027450",
       "eventId": "1027450",
@@ -43,9 +22,30 @@
       "severityUnit": "km2",
       "population": null,
       "fromDate": "2026-05-21T00:00:00.000Z",
-      "toDate": "2026-12-17T16:03:47.000Z",
+      "toDate": "2026-12-16T00:00:00.000Z",
       "published": "2026-07-03T12:57:44.000Z",
-      "modified": "2026-12-17T16:03:47.000Z",
+      "modified": "2026-12-18T05:55:09.000Z",
+      "isCurrent": true
+    },
+    {
+      "id": "DR1018545",
+      "eventId": "1018545",
+      "eventType": "DR",
+      "level": "Orange",
+      "title": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018545",
+      "country": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+      "iso3": "BRN",
+      "lat": 13.746,
+      "lon": 107.999,
+      "severity": "Medium impact for agricultural drought in 1594788 km2",
+      "severityValue": 1594788,
+      "severityUnit": "km2",
+      "population": null,
+      "fromDate": "2026-03-21T00:00:00.000Z",
+      "toDate": "2026-12-16T00:00:00.000Z",
+      "published": "2026-04-30T13:07:47.000Z",
+      "modified": "2026-12-18T05:54:15.000Z",
       "isCurrent": true
     },
     {
@@ -64,9 +64,9 @@
       "severityUnit": "km2",
       "population": null,
       "fromDate": "2026-05-11T00:00:00.000Z",
-      "toDate": "2026-12-17T16:03:45.000Z",
+      "toDate": "2026-12-16T00:00:00.000Z",
       "published": "2026-07-03T12:57:40.000Z",
-      "modified": "2026-12-17T16:03:45.000Z",
+      "modified": "2026-12-18T05:52:57.000Z",
       "isCurrent": true
     },
     {
@@ -85,9 +85,9 @@
       "severityUnit": "km2",
       "population": null,
       "fromDate": "2022-09-21T00:00:00.000Z",
-      "toDate": "2026-12-17T16:03:42.000Z",
+      "toDate": "2026-12-16T00:00:00.000Z",
       "published": "2026-07-03T12:57:35.000Z",
-      "modified": "2026-12-17T16:03:43.000Z",
+      "modified": "2026-12-18T05:49:37.000Z",
       "isCurrent": true
     },
     {
@@ -106,9 +106,9 @@
       "severityUnit": "km2",
       "population": null,
       "fromDate": "2025-12-21T00:00:00.000Z",
-      "toDate": "2026-12-17T16:02:52.000Z",
+      "toDate": "2026-12-16T00:00:00.000Z",
       "published": "2026-02-11T09:57:31.000Z",
-      "modified": "2026-12-17T16:02:53.000Z",
+      "modified": "2026-12-18T05:47:01.000Z",
       "isCurrent": true
     }
   ]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-18T01:54:20.506Z",
+  "generated": "2026-12-18T07:34:01.763Z",
   "windowHours": 72,
   "entries": [
     {
@@ -114,26 +114,6 @@
         "lat": 24.7136,
         "lon": 46.6753,
         "place": "Riyadh",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261215030045-www-bbc-co-uk-news-articles-cm930evq1nv1o-at-medium-RSS-at-c",
-      "timestamp": "2026-12-15T03:00:45.021Z",
-      "tracker": "october-7-attack",
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
-      "scanType": "light",
-      "geo": {
-        "lat": 31,
-        "lon": 34.9,
-        "place": "Israel",
         "method": "gazetteer"
       }
     }
