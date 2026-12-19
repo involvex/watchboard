@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2026-12-19T06:59:08.757Z",
+  "generated": "2026-12-19T12:58:47.487Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261219125847-news-google-com-rss-articles-CBMiwAFBVV95cUxQM2xGb0l4eGliOWF",
+      "timestamp": "2026-12-19T12:58:47.351Z",
+      "tracker": "north-korea",
+      "title": "Trump says he’ll meet with Kim Jong Un ‘sometime next year,’ threatens to pull troops from South Korea - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM2xGb0l4eGliOWFJYnBqNkdFYjRUQlJ3cl9Dd0tZbl9FZHIybm9VZ2d4V0ZMQmtyQjNTRFZzVmMwSW5IWWJoOWU0VDVBbXhKbktVQVJPQmVsMnhxaFU0ckxZZXlpYTJ0Q2RDVE9kc2p1VnZKY0F0R2E4T3NUSUhOeloyRjNHRE1tNWpEZGtURERLek9pWG9NbmkwNVE2ejByZERVX3VzTlc2NWhXelJsenUxRFRRRU9DaHdQeTU0TTc?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light",
+      "geo": {
+        "lat": 36.5,
+        "lon": 127.9,
+        "place": "South Korea",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261218015420-www-gdacs-org-report-aspx-eventtype-DR-eventid-1018332-orang",
       "timestamp": "2026-12-18T01:54:20.445Z",
@@ -94,26 +114,6 @@
         "lat": 18.2,
         "lon": -66.5,
         "place": "Puerto Rico",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261216100408-news-google-com-rss-articles-CBMiuAFBVV95cUxNQXQyM2dyazNxXzJ",
-      "timestamp": "2026-12-16T10:04:08.650Z",
-      "tracker": "yemen-conflict",
-      "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
-      "source": "google-news-en",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
-      "scanType": "light",
-      "geo": {
-        "lat": 24.7136,
-        "lon": 46.6753,
-        "place": "Riyadh",
         "method": "gazetteer"
       }
     }
