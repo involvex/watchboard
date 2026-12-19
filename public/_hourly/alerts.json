@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2026-12-19T12:58:47.487Z",
+  "generated": "2026-12-19T17:28:56.363Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261219172856-news-google-com-rss-articles-CBMiqwFBVV95cUxONGg2YUF1YUhMLTZ",
+      "timestamp": "2026-12-19T17:28:56.259Z",
+      "tracker": "kenya-genz-protests",
+      "title": "France deploys police nationwide ahead of cost-of-living protests - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGg2YUF1YUhMLTZzWU1Zb05DdTdLZDU0NkJiYkl1NGxnbGVmcGxrb2R0V2FxaUpYelZMTG1jTTBtcFY2QmFoakFSbHpvNHRBcHZKckhxVlc4LUZtS29EYjNPMk1nRVZYQlhMNkpseVJjcVpkNkFMZnZYOF9iV1MyRWZ4RTZkeVRTMHd3REZTUzllY19sUzUyYTE1cVhVcUdhUVBFblh0WDAxNTTSAbABQVVfeXFMTWxsTndGU3o0enYwM0gyRGZyVmIwbURPR0FjMUktbXM1WTFrQzNRQk1LRzFTeDhnZTZKazhJOGl0TUlLdVNTUUxqMG15a2t2SkkxU251MGVUMmZ6RWJqa2wwZjhOVHBRYTBneFJRTVlhU2RESU9OTEMxTU02Vm9xNEVWaUlHV3NQakg0eHhrQUt6WFhjYTZnOXgwQ2lCaXRydGNTcHJ2N3I5eXZwT3BkaXk?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light",
+      "geo": {
+        "lat": 46.2,
+        "lon": 2.2,
+        "place": "France",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261219125847-news-google-com-rss-articles-CBMiwAFBVV95cUxQM2xGb0l4eGliOWF",
       "timestamp": "2026-12-19T12:58:47.351Z",
