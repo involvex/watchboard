@@ -1,11 +1,32 @@
 {
   "version": 1,
-  "generated": "2026-12-19T20:26:22.830Z",
+  "generated": "2026-12-19T23:15:42.809Z",
   "source": "GDACS",
   "license": "CC BY 4.0",
   "attribution": "GDACS · European Union · CC BY 4.0",
   "windowDays": 7,
   "alerts": [
+    {
+      "id": "EQ1583419",
+      "eventId": "1583419",
+      "eventType": "EQ",
+      "level": "Orange",
+      "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+      "country": "Turkey",
+      "iso3": "TUR",
+      "lat": 38.91,
+      "lon": 43.7259,
+      "severity": "Magnitude 5.8M, Depth:10km",
+      "severityValue": 5.8,
+      "severityUnit": "M",
+      "population": "50 thousand (in MMI>=VII)",
+      "fromDate": "2026-12-19T21:36:22.000Z",
+      "toDate": "2026-12-19T21:36:22.000Z",
+      "published": "2026-12-19T21:57:25.000Z",
+      "modified": "2026-12-19T23:03:44.000Z",
+      "isCurrent": true
+    },
     {
       "id": "DR1027450",
       "eventId": "1027450",
