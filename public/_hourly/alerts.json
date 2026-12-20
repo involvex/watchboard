@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2026-12-20T08:00:32.723Z",
+  "generated": "2026-12-20T14:11:30.640Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261220141130-news-google-com-rss-articles-CBMiiAFBVV95cUxNS0dJX3d3NDRLb09",
+      "timestamp": "2026-12-20T14:11:30.488Z",
+      "tracker": "nato-airspace-incursions",
+      "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0dJX3d3NDRLb09PRkprMXQtUVB3Y2paOTByVWlJdTNDaU5kdzEyTnIwZ1MxaXpxcjkxR1RqTWUyaVlxSkpBMUoyMXhQN000azZCbG5iZ0NMeG5PSHJWRFh5cXhuQnJFa1RoVjdfVDdWZG11alJ6V2JRTzg5Z09lX0g1Umgzazdz?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light",
+      "geo": {
+        "lat": 61.5,
+        "lon": 105.3,
+        "place": "Russia",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261220020434-www-gdacs-org-report-aspx-eventtype-DR-eventid-1018332-orang",
       "timestamp": "2026-12-20T02:04:34.759Z",
