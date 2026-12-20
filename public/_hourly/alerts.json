@@ -1,8 +1,42 @@
 {
   "version": 1,
-  "generated": "2026-12-20T18:20:33.111Z",
+  "generated": "2026-12-20T21:49:51.819Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261220214951-t-me-disclosetv-22449",
+      "timestamp": "2026-12-20T21:49:51.721Z",
+      "tracker": "germany",
+      "title": "NEW - Germany’s Bundestag has passed a law requiring internet providers to retain customers’ IP addresses for 3 months to help  investigate online crimes.  AfD parliamentary opposition group voted against it.  Read here:  https://www.disclose.tv/id/ahc0fkfrkz/    @disclosetv",
+      "url": "https://t.me/disclosetv/22449",
+      "source": "tg:disclosetv",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "telegram",
+      "scanType": "light",
+      "geo": {
+        "lat": 51.2,
+        "lon": 10.4,
+        "place": "Germany",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261220214951-news-google-com-rss-articles-CBMixAFBVV95cUxQRXl1LTNieGp4Q1N",
+      "timestamp": "2026-12-20T21:49:51.686Z",
+      "tracker": "spacex-history",
+      "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today - Space",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRXl1LTNieGp4Q1NHR1JzZDgyclF4YmJYajcybU1FcVA4bVU5Zkc1S0ZGWVVrdTBLQi1JVXYxMVRIc2F2ckkwZC1kQWdJTl9aaGotQVRiV21LT2ExaWF4ZWRCN2o1MFNUcnZQVmstY1VFajBFbzhOenIzX0QyRDUyNkduRWtIdzR3WFpjTGotVGMzOU1HRkFNdlhsLXk0REFYLVFDNEF2NlNzc3luWGZacDFrd2x6MzQyUEgzVDBrVnVMeXZj?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light"
+    },
     {
       "id": "20261220141130-news-google-com-rss-articles-CBMiiAFBVV95cUxNS0dJX3d3NDRLb09",
       "timestamp": "2026-12-20T14:11:30.488Z",
