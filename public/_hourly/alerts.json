@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2026-12-20T21:49:51.819Z",
+  "generated": "2026-12-21T00:51:59.059Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261221005158-bsky-app-profile-apnews-com-post-3n55a7jq7zl2k",
+      "timestamp": "2026-12-21T00:51:58.963Z",
+      "tracker": "united-states",
+      "title": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously approving export control legislation designed to stem the flow of advanced artificial intelligence chips to foreign adversarie",
+      "url": "https://bsky.app/profile/apnews.com/post/3n55a7jq7zl2k",
+      "source": "bsky:apnews.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 35.9,
+        "lon": 104.2,
+        "place": "China",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261220214951-t-me-disclosetv-22449",
       "timestamp": "2026-12-20T21:49:51.721Z",
