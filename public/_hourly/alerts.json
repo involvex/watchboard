@@ -1,8 +1,22 @@
 {
   "version": 1,
-  "generated": "2026-12-21T00:51:59.059Z",
+  "generated": "2026-12-21T06:40:59.173Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261221064059-bsky-app-profile-apnews-com-post-3n55ex5itki2k",
+      "timestamp": "2026-12-21T06:40:59.033Z",
+      "tracker": "spacex-history",
+      "title": "A fuel leak nixed SpaceX’s attempt to launch its Starship rocket on Sunday afternoon.",
+      "url": "https://bsky.app/profile/apnews.com/post/3n55ex5itki2k",
+      "source": "bsky:apnews.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light"
+    },
     {
       "id": "20261221005158-bsky-app-profile-apnews-com-post-3n55a7jq7zl2k",
       "timestamp": "2026-12-21T00:51:58.963Z",
@@ -208,26 +222,6 @@
         "lat": 36.5,
         "lon": 127.9,
         "place": "South Korea",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261218015420-bsky-app-profile-apnews-com-post-3n4vli5zfow24",
-      "timestamp": "2026-12-18T01:54:20.431Z",
-      "tracker": "battery-revolution",
-      "title": "A troubled power provider in Puerto Rico has connected the island's largest solar energy and battery storage project to its grid.",
-      "url": "https://bsky.app/profile/apnews.com/post/3n4vli5zfow24",
-      "source": "bsky:apnews.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 18.2,
-        "lon": -66.5,
-        "place": "Puerto Rico",
         "method": "gazetteer"
       }
     }
