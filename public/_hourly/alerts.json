@@ -1,8 +1,102 @@
 {
   "version": 1,
-  "generated": "2026-12-21T23:02:13.940Z",
+  "generated": "2026-12-22T03:53:35.961Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261222035335-www-gdacs-org-report-aspx-eventtype-DR-eventid-1018332-orang",
+      "timestamp": "2026-12-22T03:53:35.891Z",
+      "tracker": "europe-climate-crisis-2026",
+      "title": "GDACS Orange drought alert · Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,: Drought is on going in Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018332#orange",
+      "source": "gdacs",
+      "sourceTier": 1,
+      "score": 1,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "gdacs",
+      "scanType": "light",
+      "geo": {
+        "lat": 47.239,
+        "lon": 14.173,
+        "place": "Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
+        "method": "georss"
+      }
+    },
+    {
+      "id": "20261222035335-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027450-orang",
+      "timestamp": "2026-12-22T03:53:35.888Z",
+      "tracker": "horn-of-africa-drought",
+      "title": "GDACS Orange drought alert · Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda: Drought is on going in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450#orange",
+      "source": "gdacs",
+      "sourceTier": 1,
+      "score": 1,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "gdacs",
+      "scanType": "light",
+      "geo": {
+        "lat": 8.791,
+        "lon": 30.392,
+        "place": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+        "method": "georss"
+      }
+    },
+    {
+      "id": "20261222035335-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
+      "timestamp": "2026-12-22T03:53:35.882Z",
+      "tracker": "spacex-history",
+      "title": "Russian state TV anchor Solovyov called for Russia to conduct orbital nuclear strikes on SpaceX satellites, after Musk shut down Russian Starlink terminals.\n\nSolovyov seemed unbothered by the potential collateral damage to Russian satellites: \"We'll switch to carrier pigeons!\"",
+      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mduaw6luts25",
+      "source": "bsky:osinttechnical.bsky.social",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 61.5,
+        "lon": 105.3,
+        "place": "Russia",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261222035335-bsky-app-profile-osinttechnical-bsky-social-post-3mexs3z5s2s",
+      "timestamp": "2026-12-22T03:53:35.879Z",
+      "tracker": "nato-airspace-incursions",
+      "title": "Footage of a Ukrainian Air Force F-16AM Fighting Falcon shooting down a Russian Shahed attack drone with an AIM-9L Sidewinder.",
+      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mexs3z5s2s2e",
+      "source": "bsky:osinttechnical.bsky.social",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light"
+    },
+    {
+      "id": "20261222035335-bsky-app-profile-apnews-com-post-3n57z2lqj5422",
+      "timestamp": "2026-12-22T03:53:35.868Z",
+      "tracker": "spacex-history",
+      "title": "SpaceX's enormous Starship has blasted off from Texas, with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time.",
+      "url": "https://bsky.app/profile/apnews.com/post/3n57z2lqj5422",
+      "source": "bsky:apnews.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 31.4,
+        "lon": -99.9,
+        "place": "Texas",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261221230213-bsky-app-profile-apnews-com-post-3n56ztlqmvw2h",
       "timestamp": "2026-12-21T23:02:13.830Z",
@@ -104,80 +198,6 @@
         "place": "Russia",
         "method": "gazetteer"
       }
-    },
-    {
-      "id": "20261220020434-www-gdacs-org-report-aspx-eventtype-DR-eventid-1018332-orang",
-      "timestamp": "2026-12-20T02:04:34.759Z",
-      "tracker": "europe-climate-crisis-2026",
-      "title": "GDACS Orange drought alert · Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,: Drought is on going in Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
-      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018332#orange",
-      "source": "gdacs",
-      "sourceTier": 1,
-      "score": 1,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "gdacs",
-      "scanType": "light",
-      "geo": {
-        "lat": 47.239,
-        "lon": 14.173,
-        "place": "Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
-        "method": "georss"
-      }
-    },
-    {
-      "id": "20261220020434-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027450-orang",
-      "timestamp": "2026-12-20T02:04:34.757Z",
-      "tracker": "horn-of-africa-drought",
-      "title": "GDACS Orange drought alert · Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda: Drought is on going in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450#orange",
-      "source": "gdacs",
-      "sourceTier": 1,
-      "score": 1,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "gdacs",
-      "scanType": "light",
-      "geo": {
-        "lat": 8.791,
-        "lon": 30.392,
-        "place": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-        "method": "georss"
-      }
-    },
-    {
-      "id": "20261220020434-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
-      "timestamp": "2026-12-20T02:04:34.752Z",
-      "tracker": "spacex-history",
-      "title": "Russian state TV anchor Solovyov called for Russia to conduct orbital nuclear strikes on SpaceX satellites, after Musk shut down Russian Starlink terminals.\n\nSolovyov seemed unbothered by the potential collateral damage to Russian satellites: \"We'll switch to carrier pigeons!\"",
-      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mduaw6luts25",
-      "source": "bsky:osinttechnical.bsky.social",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 61.5,
-        "lon": 105.3,
-        "place": "Russia",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261220020434-bsky-app-profile-osinttechnical-bsky-social-post-3mexs3z5s2s",
-      "timestamp": "2026-12-20T02:04:34.749Z",
-      "tracker": "nato-airspace-incursions",
-      "title": "Footage of a Ukrainian Air Force F-16AM Fighting Falcon shooting down a Russian Shahed attack drone with an AIM-9L Sidewinder.",
-      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mexs3z5s2s2e",
-      "source": "bsky:osinttechnical.bsky.social",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light"
     },
     {
       "id": "20261219231542-bsky-app-profile-aljazeera-com-post-3n52dyqkiyz2g",
