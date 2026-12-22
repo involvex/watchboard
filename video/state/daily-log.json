@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-22",
+    "renderedAt": "2026-12-22T05:28:14.992Z",
+    "mode": "breaking",
+    "items": [
+      {
+        "slug": "gaza-war",
+        "name": "Gaza War",
+        "icon": "🕊️",
+        "headline": "Israel Ends Central Gaza Ground Operation, First Since Ceasefire; 3 Killed Near Bureij and Nuseirat",
+        "kpiLabel": "PALESTINIANS KILLED (GAZA)",
+        "kpiValue": 74000,
+        "kpiPrefix": "",
+        "kpiSuffix": "+",
+        "sourceTier": 2,
+        "sourceLabel": "Gaza Ministry of Health",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b114b15-1796295445.jpg?resize=1200%2C675"
+      },
+      {
+        "slug": "us-measles-resurgence",
+        "name": "US Measles",
+        "icon": "🦠",
+        "headline": "PAHO formally strips US of measles elimination status; 5,412 cases in 2026",
+        "kpiLabel": "2026 CONFIRMED MEASLES CASES (US)",
+        "kpiValue": 5412,
+        "kpiPrefix": "",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "CDC national measles dashboard via Contagion Live, Nov 13, 2026 update (data through Nov 12)",
+        "thumbnailUrl": "https://cdn.abcotvs.com/dip/images/20048253_111726-wpvi-su-measles-elimination-status-12p-vo-video-vid.jpg"
+      },
+      {
+        "slug": "north-korea",
+        "name": "North Korea",
+        "icon": "🇰🇵",
+        "headline": "Kim Jong Un Arrives in Beijing for First State Visit to China",
+        "kpiLabel": "ESTIMATED NUCLEAR WARHEADS",
+        "kpiValue": 50,
+        "kpiPrefix": "~",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "SIPRI Yearbook 2025",
+        "thumbnailUrl": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576250.JPG?v=3.1"
+      }
+    ],
+    "file": "video/output/watchboard-2026-12-22.mp4",
+    "fileSizeMb": 10.9,
+    "narratedFile": null,
+    "narratedSizeMb": null,
+    "runId": "50980889694"
+  },
+  {
     "date": "2026-12-21",
     "renderedAt": "2026-12-21T03:53:06.400Z",
     "mode": "breaking",
