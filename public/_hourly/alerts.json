@@ -1,8 +1,48 @@
 {
   "version": 1,
-  "generated": "2026-12-22T17:49:03.779Z",
+  "generated": "2026-12-22T22:39:26.943Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261222223926-t-me-disclosetv-22449",
+      "timestamp": "2026-12-22T22:39:26.796Z",
+      "tracker": "germany",
+      "title": "NEW - Germany’s Bundestag has passed a law requiring internet providers to retain customers’ IP addresses for 3 months to help  investigate online crimes.  AfD parliamentary opposition group voted against it.  Read here:  https://www.disclose.tv/id/ahc0fkfrkz/    @disclosetv",
+      "url": "https://t.me/disclosetv/22449",
+      "source": "tg:disclosetv",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "telegram",
+      "scanType": "light",
+      "geo": {
+        "lat": 51.2,
+        "lon": 10.4,
+        "place": "Germany",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261222223926-news-google-com-rss-articles-CBMimwFBVV95cUxOSjkySEV2VWszbTJ",
+      "timestamp": "2026-12-22T22:39:26.740Z",
+      "tracker": "spacex-history",
+      "title": "Live updates: SpaceX catches Starship spacecraft safely at launch tower in major step toward ‘holy grail of rocketry’ - CNN",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjkySEV2VWszbTJ4cDVBT1FYTXd0WGc5WlcxaDRBLUNydUNvSUd3aDBURGhUZE5VQ0tWRjVfUExZVWJGSU1tQVpWYTdoWksxQk9OT1FQOHN3WHNvVDdiV3NyUTJLM2M1YVJmQ09fa0RuNUFpNWpSZkRHcU44XzBuZW5IMEExT290RGRscE9TdENhYS1BVkh6WUJfdw?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light",
+      "geo": {
+        "lat": 37.4529,
+        "lon": -122.1817,
+        "place": "GRAIL",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261222105607-t-me-insiderpaper-46619",
       "timestamp": "2026-12-22T10:56:07.086Z",
@@ -176,26 +216,6 @@
         "lat": 35.9,
         "lon": 104.2,
         "place": "China",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261220214951-t-me-disclosetv-22449",
-      "timestamp": "2026-12-20T21:49:51.721Z",
-      "tracker": "germany",
-      "title": "NEW - Germany’s Bundestag has passed a law requiring internet providers to retain customers’ IP addresses for 3 months to help  investigate online crimes.  AfD parliamentary opposition group voted against it.  Read here:  https://www.disclose.tv/id/ahc0fkfrkz/    @disclosetv",
-      "url": "https://t.me/disclosetv/22449",
-      "source": "tg:disclosetv",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "telegram",
-      "scanType": "light",
-      "geo": {
-        "lat": 51.2,
-        "lon": 10.4,
-        "place": "Germany",
         "method": "gazetteer"
       }
     },
