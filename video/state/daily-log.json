@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-23",
+    "renderedAt": "2026-12-23T04:43:29.759Z",
+    "mode": "breaking",
+    "items": [
+      {
+        "slug": "ebola-outbreak",
+        "name": "Ebola",
+        "icon": "🦠",
+        "headline": "Ebola Toll in DRC Reaches 12,021 Confirmed Cases and 5,904 Deaths as Outbreak Remains Uncontained",
+        "kpiLabel": "CONFIRMED CASES (2026 DRC + UGANDA + FRANCE)",
+        "kpiValue": 12021,
+        "kpiPrefix": "",
+        "kpiSuffix": "confirmed in DRC (ECDC, data through 24 Nov) + 20 Uganda [outbreak closed] + 1 France",
+        "sourceTier": 2,
+        "sourceLabel": "ECDC, 26 November 2026",
+        "thumbnailUrl": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-26"
+      },
+      {
+        "slug": "russian-fuel-crisis",
+        "name": "Russia Fuel Crisis",
+        "icon": "⛽",
+        "headline": "Russia Extends Producer Diesel Export Ban to Jan 31, 2027, With Quota Carve-Out for US Deal",
+        "kpiLabel": "REGIONS WITH FUEL SHORTAGES",
+        "kpiValue": 78,
+        "kpiPrefix": "",
+        "kpiSuffix": "of 83",
+        "sourceTier": 2,
+        "sourceLabel": "Novaya Gazeta",
+        "thumbnailUrl": "https://storage.united24media.com/thumbs/1014x676/7/fc/c6f1268b225eb45ca8666fc1f4fdbfc7.jpg"
+      },
+      {
+        "slug": "nicaragua-ortega-crisis",
+        "name": "Nicaragua Crisis",
+        "icon": "⛓️",
+        "headline": "OAS Foreign Ministers Demand Nicaragua Free Prisoners and Restore Liberties",
+        "kpiLabel": "DAYS SINCE ORTEGA DECLARED 'NO MORE ELECTIONS'",
+        "kpiValue": 137,
+        "kpiPrefix": "",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "CNN, Al Jazeera (Jul 19, 2026 speech)"
+      }
+    ],
+    "file": "video/output/watchboard-2026-12-23.mp4",
+    "fileSizeMb": 11.89,
+    "narratedFile": null,
+    "narratedSizeMb": null,
+    "runId": "51249153121"
+  },
+  {
     "date": "2026-12-22",
     "renderedAt": "2026-12-22T05:28:14.992Z",
     "mode": "breaking",
