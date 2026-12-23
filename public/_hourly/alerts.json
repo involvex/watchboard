@@ -1,8 +1,42 @@
 {
   "version": 1,
-  "generated": "2026-12-23T02:55:25.273Z",
+  "generated": "2026-12-23T09:24:37.225Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261223092437-bsky-app-profile-aljazeera-com-post-3n5cym2ommy2h",
+      "timestamp": "2026-12-23T09:24:37.129Z",
+      "tracker": "lebanon-war-2026",
+      "title": "Hezbollah supporters block many roads in Lebanon’s Beirut https://aje.news/tsnm5b",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5cym2ommy2h",
+      "source": "bsky:aljazeera.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 33.9,
+        "lon": 35.9,
+        "place": "Lebanon",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261223092437-news-google-com-rss-articles-CBMijAFBVV95cUxOWXhSU1BZQldMdXZ",
+      "timestamp": "2026-12-23T09:24:37.107Z",
+      "tracker": "spacex-history",
+      "title": "SpaceX Recovers Its Entire Starship Launch Vehicle For The First Time - Engadget",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWXhSU1BZQldMdXZvWWlXYWc4aEhNUHBuWTlvSDVacUp0clA5VzAtWndXTEZoV3JqSzh3UDZKaU5tM2JWbk9qUjM0bWVSR0xnbXZfY2M4V2FhaTd2SWpmbEp1ZkVxeU5kWmthMHZpa2V5Q1NJM1hVTzZsTnMyWjFaT2NxYXVwRjFaSm1HXw?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light"
+    },
     {
       "id": "20261223025525-bsky-app-profile-aljazeera-com-post-3n5cg5w7vxv24",
       "timestamp": "2026-12-23T02:55:25.173Z",
