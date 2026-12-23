@@ -1,8 +1,42 @@
 {
   "version": 1,
-  "generated": "2026-12-23T09:24:37.225Z",
+  "generated": "2026-12-23T16:47:49.730Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261223164749-t-me-insiderpaper-46661",
+      "timestamp": "2026-12-23T16:47:49.615Z",
+      "tracker": "mrna-revolution",
+      "title": "The FDA has greenlit a clinical trial in which industrial bleach will be injected directly into the tumors of up to 100 patients with advanced-stage cancer, media reports say.  Follow  @insiderpaper",
+      "url": "https://t.me/insiderpaper/46661",
+      "source": "tg:insiderpaper",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "telegram",
+      "scanType": "light"
+    },
+    {
+      "id": "20261223164749-bsky-app-profile-reuters-com-post-3n5dx2pek472q",
+      "timestamp": "2026-12-23T16:47:49.585Z",
+      "tracker": "hormuz-food-security-crisis",
+      "title": "Brazil annual inflation tops 5% in mid-December as food prices climb reut.rs/4fSI8Ed",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5dx2pek472q",
+      "source": "bsky:reuters.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": -14.2,
+        "lon": -51.9,
+        "place": "Brazil",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261223092437-bsky-app-profile-aljazeera-com-post-3n5cym2ommy2h",
       "timestamp": "2026-12-23T09:24:37.129Z",
@@ -300,26 +334,6 @@
       "decision": "update",
       "feedOrigin": "rss",
       "scanType": "light"
-    },
-    {
-      "id": "20261220141130-news-google-com-rss-articles-CBMiiAFBVV95cUxNS0dJX3d3NDRLb09",
-      "timestamp": "2026-12-20T14:11:30.488Z",
-      "tracker": "nato-airspace-incursions",
-      "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0dJX3d3NDRLb09PRkprMXQtUVB3Y2paOTByVWlJdTNDaU5kdzEyTnIwZ1MxaXpxcjkxR1RqTWUyaVlxSkpBMUoyMXhQN000azZCbG5iZ0NMeG5PSHJWRFh5cXhuQnJFa1RoVjdfVDdWZG11alJ6V2JRTzg5Z09lX0g1Umgzazdz?oc=5",
-      "source": "google-news-en",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
-      "scanType": "light",
-      "geo": {
-        "lat": 61.5,
-        "lon": 105.3,
-        "place": "Russia",
-        "method": "gazetteer"
-      }
     }
   ]
 }
