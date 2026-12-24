@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-24",
+    "renderedAt": "2026-12-24T04:49:03.809Z",
+    "mode": "breaking",
+    "items": [
+      {
+        "slug": "yemen-conflict",
+        "name": "Yemen Conflict",
+        "icon": "🚀",
+        "headline": "Saudi Forces Down Missiles Over Riyadh After Strikes on Yemen's Hodeidah Port",
+        "kpiLabel": "YEMEN WAR TOTAL DEATHS (EST., CUMULATIVE SINCE 2015)",
+        "kpiValue": 377000,
+        "kpiPrefix": "",
+        "kpiSuffix": "+",
+        "sourceTier": 2,
+        "sourceLabel": "UN Development Programme",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c0e54-1795952212.jpg?resize=1920%2C1440"
+      },
+      {
+        "slug": "haiti-collapse",
+        "name": "Haiti",
+        "icon": "🇭🇹",
+        "headline": "Haiti Postpones December 13 Elections as Salvadoran Troops Search for Four Missing Technicians",
+        "kpiLabel": "GANG-CONTROLLED CAPITAL",
+        "kpiValue": 75,
+        "kpiPrefix": "~",
+        "kpiSuffix": "%",
+        "sourceTier": 2,
+        "sourceLabel": "UN BINUH",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6aebd3ee-1793840110.jpg"
+      },
+      {
+        "slug": "ice-history",
+        "name": "ICE",
+        "icon": "🛂",
+        "headline": "ICE Deportations and Arrests Hit Record High, CBS News Reports",
+        "kpiLabel": "ICE ARRESTS (JULY 2026)",
+        "kpiValue": 49571,
+        "kpiPrefix": "",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "AP",
+        "thumbnailUrl": "https://www.aljazeera.com/video/newsfeed/2026/10/13/surveillance-video-shows-moment-ice-vehicle-strikes-man-in-houston?traffic_source=rss"
+      }
+    ],
+    "file": "video/output/watchboard-2026-12-24.mp4",
+    "fileSizeMb": 11.5,
+    "narratedFile": null,
+    "narratedSizeMb": null,
+    "runId": "51511968376"
+  },
+  {
     "date": "2026-12-23",
     "renderedAt": "2026-12-23T04:43:29.759Z",
     "mode": "breaking",
