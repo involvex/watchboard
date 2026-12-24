@@ -1,8 +1,102 @@
 {
   "version": 1,
-  "generated": "2026-12-24T01:57:11.842Z",
+  "generated": "2026-12-24T08:14:59.520Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261224081459-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027450-orang",
+      "timestamp": "2026-12-24T08:14:59.408Z",
+      "tracker": "horn-of-africa-drought",
+      "title": "GDACS Orange drought alert · Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda: Drought is on going in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450#orange",
+      "source": "gdacs",
+      "sourceTier": 1,
+      "score": 1,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "gdacs",
+      "scanType": "light",
+      "geo": {
+        "lat": 8.351,
+        "lon": 31.169,
+        "place": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+        "method": "georss"
+      }
+    },
+    {
+      "id": "20261224081459-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027449-orang",
+      "timestamp": "2026-12-24T08:14:59.406Z",
+      "tracker": "usa-latam-interventions",
+      "title": "GDACS Orange drought alert · Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador: Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027449#orange",
+      "source": "gdacs",
+      "sourceTier": 1,
+      "score": 1,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "gdacs",
+      "scanType": "light",
+      "geo": {
+        "lat": 14.402,
+        "lon": -88.561,
+        "place": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
+        "method": "georss"
+      }
+    },
+    {
+      "id": "20261224081459-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
+      "timestamp": "2026-12-24T08:14:59.398Z",
+      "tracker": "spacex-history",
+      "title": "Russian state TV anchor Solovyov called for Russia to conduct orbital nuclear strikes on SpaceX satellites, after Musk shut down Russian Starlink terminals.\n\nSolovyov seemed unbothered by the potential collateral damage to Russian satellites: \"We'll switch to carrier pigeons!\"",
+      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mduaw6luts25",
+      "source": "bsky:osinttechnical.bsky.social",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 61.5,
+        "lon": 105.3,
+        "place": "Russia",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261224081459-bsky-app-profile-osinttechnical-bsky-social-post-3mexs3z5s2s",
+      "timestamp": "2026-12-24T08:14:59.394Z",
+      "tracker": "nato-airspace-incursions",
+      "title": "Footage of a Ukrainian Air Force F-16AM Fighting Falcon shooting down a Russian Shahed attack drone with an AIM-9L Sidewinder.",
+      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mexs3z5s2s2e",
+      "source": "bsky:osinttechnical.bsky.social",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light"
+    },
+    {
+      "id": "20261224081459-bsky-app-profile-apnews-com-post-3n5fkwk67ir2j",
+      "timestamp": "2026-12-24T08:14:59.377Z",
+      "tracker": "pakistan-kp-emergency-2026",
+      "title": "At least 10 people were killed and several others wounded after a powerful bomb exploded as mourners gathered at a funeral in northwestern Pakistan, officials said. The bombing took place in the village of Qambar Khel in Khyber Pakhtunkhwa province, which borders Afghanistan. ",
+      "url": "https://bsky.app/profile/apnews.com/post/3n5fkwk67ir2j",
+      "source": "bsky:apnews.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 34.015,
+        "lon": 71.559,
+        "place": "Khyber Pakhtunkhwa",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261224015711-bsky-app-profile-aljazeera-com-post-3n5euxb55362h",
       "timestamp": "2026-12-24T01:57:11.724Z",
@@ -240,60 +334,6 @@
       }
     },
     {
-      "id": "20261222035335-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027450-orang",
-      "timestamp": "2026-12-22T03:53:35.888Z",
-      "tracker": "horn-of-africa-drought",
-      "title": "GDACS Orange drought alert · Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda: Drought is on going in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450#orange",
-      "source": "gdacs",
-      "sourceTier": 1,
-      "score": 1,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "gdacs",
-      "scanType": "light",
-      "geo": {
-        "lat": 8.791,
-        "lon": 30.392,
-        "place": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-        "method": "georss"
-      }
-    },
-    {
-      "id": "20261222035335-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
-      "timestamp": "2026-12-22T03:53:35.882Z",
-      "tracker": "spacex-history",
-      "title": "Russian state TV anchor Solovyov called for Russia to conduct orbital nuclear strikes on SpaceX satellites, after Musk shut down Russian Starlink terminals.\n\nSolovyov seemed unbothered by the potential collateral damage to Russian satellites: \"We'll switch to carrier pigeons!\"",
-      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mduaw6luts25",
-      "source": "bsky:osinttechnical.bsky.social",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 61.5,
-        "lon": 105.3,
-        "place": "Russia",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261222035335-bsky-app-profile-osinttechnical-bsky-social-post-3mexs3z5s2s",
-      "timestamp": "2026-12-22T03:53:35.879Z",
-      "tracker": "nato-airspace-incursions",
-      "title": "Footage of a Ukrainian Air Force F-16AM Fighting Falcon shooting down a Russian Shahed attack drone with an AIM-9L Sidewinder.",
-      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mexs3z5s2s2e",
-      "source": "bsky:osinttechnical.bsky.social",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light"
-    },
-    {
       "id": "20261222035335-bsky-app-profile-apnews-com-post-3n57z2lqj5422",
       "timestamp": "2026-12-22T03:53:35.868Z",
       "tracker": "spacex-history",
@@ -319,20 +359,6 @@
       "tracker": "pope-leo-health-crisis",
       "title": "Pope Leo XIV told cardinals, bishops and priests on Monday that they must do more to help abuse survivors heal, using his annual Christmas greetings to demand that the central government of the Catholic Church do better to address abuses in the church.",
       "url": "https://bsky.app/profile/apnews.com/post/3n56ztlqmvw2h",
-      "source": "bsky:apnews.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light"
-    },
-    {
-      "id": "20261221064059-bsky-app-profile-apnews-com-post-3n55ex5itki2k",
-      "timestamp": "2026-12-21T06:40:59.033Z",
-      "tracker": "spacex-history",
-      "title": "A fuel leak nixed SpaceX’s attempt to launch its Starship rocket on Sunday afternoon.",
-      "url": "https://bsky.app/profile/apnews.com/post/3n55ex5itki2k",
       "source": "bsky:apnews.com",
       "sourceTier": 2,
       "score": 0.95,
