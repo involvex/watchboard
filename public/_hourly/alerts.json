@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2026-12-24T15:43:34.561Z",
+  "generated": "2026-12-24T20:52:52.112Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261224205251-news-google-com-rss-articles-CBMiswFBVV95cUxNLWRMZDFIZjBYaVh",
+      "timestamp": "2026-12-24T20:52:51.979Z",
+      "tracker": "spacex-history",
+      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLWRMZDFIZjBYaVhhSVl0Y2JRd2dDTHFxWkswS2g5Vk0zS3luMzVqSG8tR1Y5TnIwZks5WC1zbU95Ull1NHU2UXhWaWh5ZHNHX0dFTFU4bXhuNzNCVDZGOFFzc3lqU09reXR4X0Q5bjJyNHZFWEtoeURZZ3BUcjNvazBQcFpNelIzNW9BNEhQY1FPNmlzZGtQSC03V2ItX1o3TjlYb0xHYmJpR2ZfcDZZcE1EQdIBuAFBVV95cUxNeDd3NWtHUTFzOHphSTB4NDM1RWFPZG14aGppdzJfODVLX3R4d3JjYkMxZ2hKcXo5UUJ4X1FLLVBqVHNiQkV6djIzSGN6aldvN0FFUWd6MVRSNmU2YXdXZk94cVZJZWhsOFh5aGdBSFNGZkkwU1VzV244Rl9OSW1QQ2E5Mjk2NFFKc1hsSUtIWDlvOGh4LWo3SU5jMjhvMTFaYkx5cEtCclRXOG0takphRzV2YWNHVkhG?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light",
+      "geo": {
+        "lat": 48.4,
+        "lon": 31.2,
+        "place": "Ukraine",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261224081459-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027450-orang",
       "timestamp": "2026-12-24T08:14:59.408Z",
