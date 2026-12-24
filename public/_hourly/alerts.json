@@ -1,8 +1,48 @@
 {
   "version": 1,
-  "generated": "2026-12-23T21:44:23.262Z",
+  "generated": "2026-12-24T01:57:11.842Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261224015711-bsky-app-profile-aljazeera-com-post-3n5euxb55362h",
+      "timestamp": "2026-12-24T01:57:11.724Z",
+      "tracker": "yemen-conflict",
+      "title": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5euxb55362h",
+      "source": "bsky:aljazeera.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 24.7136,
+        "lon": 46.6753,
+        "place": "Riyadh",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261224015711-www-bbc-co-uk-news-articles-cxyvv777r1rdo-at-medium-RSS-at-c",
+      "timestamp": "2026-12-24T01:57:11.673Z",
+      "tracker": "spacex-history",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light",
+      "geo": {
+        "lat": 48.4,
+        "lon": 31.2,
+        "place": "Ukraine",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261223164749-t-me-insiderpaper-46661",
       "timestamp": "2026-12-23T16:47:49.615Z",
@@ -299,40 +339,6 @@
       "severity": "critical",
       "decision": "update",
       "feedOrigin": "bluesky",
-      "scanType": "light"
-    },
-    {
-      "id": "20261221005158-bsky-app-profile-apnews-com-post-3n55a7jq7zl2k",
-      "timestamp": "2026-12-21T00:51:58.963Z",
-      "tracker": "united-states",
-      "title": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously approving export control legislation designed to stem the flow of advanced artificial intelligence chips to foreign adversarie",
-      "url": "https://bsky.app/profile/apnews.com/post/3n55a7jq7zl2k",
-      "source": "bsky:apnews.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 35.9,
-        "lon": 104.2,
-        "place": "China",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261220214951-news-google-com-rss-articles-CBMixAFBVV95cUxQRXl1LTNieGp4Q1N",
-      "timestamp": "2026-12-20T21:49:51.686Z",
-      "tracker": "spacex-history",
-      "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today - Space",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRXl1LTNieGp4Q1NHR1JzZDgyclF4YmJYajcybU1FcVA4bVU5Zkc1S0ZGWVVrdTBLQi1JVXYxMVRIc2F2ckkwZC1kQWdJTl9aaGotQVRiV21LT2ExaWF4ZWRCN2o1MFNUcnZQVmstY1VFajBFbzhOenIzX0QyRDUyNkduRWtIdzR3WFpjTGotVGMzOU1HRkFNdlhsLXk0REFYLVFDNEF2NlNzc3luWGZacDFrd2x6MzQyUEgzVDBrVnVMeXZj?oc=5",
-      "source": "google-news-en",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
       "scanType": "light"
     }
   ]
