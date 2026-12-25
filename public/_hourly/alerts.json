@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2026-12-24T20:52:52.112Z",
+  "generated": "2026-12-25T00:59:04.159Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261225005904-t-me-disclosetv-22449",
+      "timestamp": "2026-12-25T00:59:04.059Z",
+      "tracker": "germany",
+      "title": "NEW - Germany’s Bundestag has passed a law requiring internet providers to retain customers’ IP addresses for 3 months to help  investigate online crimes.  AfD parliamentary opposition group voted against it.  Read here:  https://www.disclose.tv/id/ahc0fkfrkz/    @disclosetv",
+      "url": "https://t.me/disclosetv/22449",
+      "source": "tg:disclosetv",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "telegram",
+      "scanType": "light",
+      "geo": {
+        "lat": 51.2,
+        "lon": 10.4,
+        "place": "Germany",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261224205251-news-google-com-rss-articles-CBMiswFBVV95cUxNLWRMZDFIZjBYaVh",
       "timestamp": "2026-12-24T20:52:51.979Z",
@@ -260,26 +280,6 @@
       "scanType": "light"
     },
     {
-      "id": "20261222223926-t-me-disclosetv-22449",
-      "timestamp": "2026-12-22T22:39:26.796Z",
-      "tracker": "germany",
-      "title": "NEW - Germany’s Bundestag has passed a law requiring internet providers to retain customers’ IP addresses for 3 months to help  investigate online crimes.  AfD parliamentary opposition group voted against it.  Read here:  https://www.disclose.tv/id/ahc0fkfrkz/    @disclosetv",
-      "url": "https://t.me/disclosetv/22449",
-      "source": "tg:disclosetv",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "telegram",
-      "scanType": "light",
-      "geo": {
-        "lat": 51.2,
-        "lon": 10.4,
-        "place": "Germany",
-        "method": "gazetteer"
-      }
-    },
-    {
       "id": "20261222223926-news-google-com-rss-articles-CBMimwFBVV95cUxOSjkySEV2VWszbTJ",
       "timestamp": "2026-12-22T22:39:26.740Z",
       "tracker": "spacex-history",
@@ -372,20 +372,6 @@
         "place": "Texas",
         "method": "gazetteer"
       }
-    },
-    {
-      "id": "20261221230213-bsky-app-profile-apnews-com-post-3n56ztlqmvw2h",
-      "timestamp": "2026-12-21T23:02:13.830Z",
-      "tracker": "pope-leo-health-crisis",
-      "title": "Pope Leo XIV told cardinals, bishops and priests on Monday that they must do more to help abuse survivors heal, using his annual Christmas greetings to demand that the central government of the Catholic Church do better to address abuses in the church.",
-      "url": "https://bsky.app/profile/apnews.com/post/3n56ztlqmvw2h",
-      "source": "bsky:apnews.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light"
     }
   ]
 }
