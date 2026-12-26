@@ -1,11 +1,32 @@
 {
   "version": 1,
-  "generated": "2026-12-26T06:22:52.924Z",
+  "generated": "2026-12-26T13:33:05.483Z",
   "source": "GDACS",
   "license": "CC BY 4.0",
   "attribution": "GDACS · European Union · CC BY 4.0",
   "windowDays": 7,
   "alerts": [
+    {
+      "id": "EQ1584449",
+      "eventId": "1584449",
+      "eventType": "EQ",
+      "level": "Orange",
+      "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
+      "country": "China",
+      "iso3": "CHN",
+      "lat": 29.0843,
+      "lon": 105.6369,
+      "severity": "Magnitude 5.1M, Depth:10km",
+      "severityValue": 5.1,
+      "severityUnit": "M",
+      "population": "220 thousand in MMI VI",
+      "fromDate": "2026-12-26T08:58:07.000Z",
+      "toDate": "2026-12-26T08:58:07.000Z",
+      "published": "2026-12-26T09:18:16.000Z",
+      "modified": "2026-12-26T10:02:30.000Z",
+      "isCurrent": true
+    },
     {
       "id": "DR1027450",
       "eventId": "1027450",
