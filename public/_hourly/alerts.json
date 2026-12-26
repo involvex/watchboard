@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-25T20:27:55.462Z",
+  "generated": "2026-12-26T00:24:00.213Z",
   "windowHours": 72,
   "entries": [
     {
@@ -292,26 +292,6 @@
       "decision": "update",
       "feedOrigin": "rss",
       "scanType": "light"
-    },
-    {
-      "id": "20261222223926-news-google-com-rss-articles-CBMimwFBVV95cUxOSjkySEV2VWszbTJ",
-      "timestamp": "2026-12-22T22:39:26.740Z",
-      "tracker": "spacex-history",
-      "title": "Live updates: SpaceX catches Starship spacecraft safely at launch tower in major step toward ‘holy grail of rocketry’ - CNN",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjkySEV2VWszbTJ4cDVBT1FYTXd0WGc5WlcxaDRBLUNydUNvSUd3aDBURGhUZE5VQ0tWRjVfUExZVWJGSU1tQVpWYTdoWksxQk9OT1FQOHN3WHNvVDdiV3NyUTJLM2M1YVJmQ09fa0RuNUFpNWpSZkRHcU44XzBuZW5IMEExT290RGRscE9TdENhYS1BVkh6WUJfdw?oc=5",
-      "source": "google-news-en",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
-      "scanType": "light",
-      "geo": {
-        "lat": 37.4529,
-        "lon": -122.1817,
-        "place": "GRAIL",
-        "method": "gazetteer"
-      }
     }
   ]
 }
