@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-26T00:24:00.213Z",
+  "generated": "2026-12-26T06:22:53.080Z",
   "windowHours": 72,
   "entries": [
     {
@@ -251,40 +251,6 @@
       "tracker": "spacex-history",
       "title": "SpaceX Recovers Its Entire Starship Launch Vehicle For The First Time - Engadget",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWXhSU1BZQldMdXZvWWlXYWc4aEhNUHBuWTlvSDVacUp0clA5VzAtWndXTEZoV3JqSzh3UDZKaU5tM2JWbk9qUjM0bWVSR0xnbXZfY2M4V2FhaTd2SWpmbEp1ZkVxeU5kWmthMHZpa2V5Q1NJM1hVTzZsTnMyWjFaT2NxYXVwRjFaSm1HXw?oc=5",
-      "source": "google-news-en",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
-      "scanType": "light"
-    },
-    {
-      "id": "20261223025525-bsky-app-profile-aljazeera-com-post-3n5cg5w7vxv24",
-      "timestamp": "2026-12-23T02:55:25.173Z",
-      "tracker": "israel-palestine",
-      "title": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5cg5w7vxv24",
-      "source": "bsky:aljazeera.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 31.51,
-        "lon": 34.47,
-        "place": "Gaza",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261223025525-news-google-com-rss-articles-CBMilwFBVV95cUxQMHlZOVpOYjF0Zjd",
-      "timestamp": "2026-12-23T02:55:25.139Z",
-      "tracker": "spacex-history",
-      "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability - AP News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5",
       "source": "google-news-en",
       "sourceTier": 2,
       "score": 0.95,
