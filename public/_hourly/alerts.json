@@ -1,8 +1,42 @@
 {
   "version": 1,
-  "generated": "2026-12-26T13:33:05.663Z",
+  "generated": "2026-12-26T18:23:03.313Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261226182303-bsky-app-profile-theintercept-com-post-3n5lgo2zqrz2l",
+      "timestamp": "2026-12-26T18:23:03.186Z",
+      "tracker": "spacex-history",
+      "title": "The beneficiaries have included OpenAI, Elon Musk’s SpaceX, and the client for the data center in Alabama, a Silicon Valley firm called Lambda that sells AI cloud computing it describes as “superintelligence.”",
+      "url": "https://bsky.app/profile/theintercept.com/post/3n5lgo2zqrz2l",
+      "source": "bsky:theintercept.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light"
+    },
+    {
+      "id": "20261226182303-news-google-com-rss-articles-CBMisgFBVV95cUxPckxPTkJlUkJHSGw",
+      "timestamp": "2026-12-26T18:23:03.157Z",
+      "tracker": "nigeria",
+      "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light",
+      "geo": {
+        "lat": 13.9,
+        "lon": 7.8,
+        "place": "Niger",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261226133305-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027450-orang",
       "timestamp": "2026-12-26T13:33:05.553Z",
@@ -208,40 +242,6 @@
         "lat": 48.4,
         "lon": 31.2,
         "place": "Ukraine",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261223164749-t-me-insiderpaper-46661",
-      "timestamp": "2026-12-23T16:47:49.615Z",
-      "tracker": "mrna-revolution",
-      "title": "The FDA has greenlit a clinical trial in which industrial bleach will be injected directly into the tumors of up to 100 patients with advanced-stage cancer, media reports say.  Follow  @insiderpaper",
-      "url": "https://t.me/insiderpaper/46661",
-      "source": "tg:insiderpaper",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "telegram",
-      "scanType": "light"
-    },
-    {
-      "id": "20261223164749-bsky-app-profile-reuters-com-post-3n5dx2pek472q",
-      "timestamp": "2026-12-23T16:47:49.585Z",
-      "tracker": "hormuz-food-security-crisis",
-      "title": "Brazil annual inflation tops 5% in mid-December as food prices climb reut.rs/4fSI8Ed",
-      "url": "https://bsky.app/profile/reuters.com/post/3n5dx2pek472q",
-      "source": "bsky:reuters.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": -14.2,
-        "lon": -51.9,
-        "place": "Brazil",
         "method": "gazetteer"
       }
     }
