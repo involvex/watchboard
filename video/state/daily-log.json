@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-26",
+    "renderedAt": "2026-12-26T04:31:39.769Z",
+    "mode": "breaking",
+    "items": [
+      {
+        "slug": "gaza-war",
+        "name": "Gaza War",
+        "icon": "🕊️",
+        "headline": "Israel Ends Central Gaza Ground Operation, First Since Ceasefire; 3 Killed Near Bureij and Nuseirat",
+        "kpiLabel": "PALESTINIANS KILLED (GAZA)",
+        "kpiValue": 74000,
+        "kpiPrefix": "",
+        "kpiSuffix": "+",
+        "sourceTier": 2,
+        "sourceLabel": "Gaza Ministry of Health",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b114b15-1796295445.jpg?resize=1200%2C675"
+      },
+      {
+        "slug": "hormuz-food-security-crisis",
+        "name": "Hormuz Crisis",
+        "icon": "🛢️",
+        "headline": "Iran Claims More Tankers Hit Sea Mines in Hormuz Despite U.S. Protection",
+        "kpiLabel": "BRENT CRUDE",
+        "kpiValue": 100,
+        "kpiPrefix": "~$",
+        "kpiSuffix": "bbl on Nov 6 (intraday $100.04-$100.75), down ~12% on the week from ~$118; fell 8.7% to $94.62 on Nov 4",
+        "sourceTier": 2,
+        "sourceLabel": "Invezz"
+      },
+      {
+        "slug": "north-korea",
+        "name": "North Korea",
+        "icon": "🇰🇵",
+        "headline": "Kim Jong Un Arrives in Beijing for First State Visit to China",
+        "kpiLabel": "ESTIMATED NUCLEAR WARHEADS",
+        "kpiValue": 50,
+        "kpiPrefix": "~",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "SIPRI Yearbook 2025",
+        "thumbnailUrl": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/576250.JPG?v=3.1"
+      }
+    ],
+    "file": "video/output/watchboard-2026-12-26.mp4",
+    "fileSizeMb": 10.91,
+    "narratedFile": null,
+    "narratedSizeMb": null,
+    "runId": "51896855150"
+  },
+  {
     "date": "2026-12-25",
     "renderedAt": "2026-12-25T04:33:10.037Z",
     "mode": "breaking",
