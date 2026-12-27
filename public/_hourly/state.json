@@ -1,384 +1,6 @@
 {
-  "lastScan": "2026-12-27T19:20:22.323Z",
+  "lastScan": "2026-12-27T23:04:54.018Z",
   "seen": [
-    {
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "tracker": "pope-leo-health-crisis",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.321Z"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "tracker": "",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.322Z"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "tracker": "cuba-crises",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.323Z"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "tracker": "kenya-genz-protests",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.324Z"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-      "tracker": "ai-for-good",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.325Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZbE1XWHdKOXBDYmQ1Z2N1VUlXNWRxRUZqdG4ySmxCMXdKQW5hSEtwb3ZNTzVFd1ZycEwtRWJVbUNpbHdJM3lSVEhHUnhBaHVlSUhoTUVrSlowVnVXNDhocE5BVE1PZFRkemZEZzZtdzAtakYySUIyNVVla1ZuUQ?oc=5",
-      "tracker": "europe-climate-crisis-2026",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.326Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEgxTzhKclkxSHAzd2dacXRkbV8zRUQzOG9oaE9zYU1OdVE0Y2J0X0NrYmQzV1JCdGZZS2NGYkVLemkwSlM4ZzZiemRwOHVCaEJQUXJ5aWFpTkRtOTBJZ0RTbEczZUxrQ040UENfU2FSMFZHaHlEZXdoUDkySjQ5V3dpSUgzUTJkRUUwcGl4cWFLSkY5RmJWYnVvMWEydWpN?oc=5",
-      "tracker": "sheinbaum-presidency",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.327Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5",
-      "tracker": "pope-leo-health-crisis",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.328Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOencxcW9DUl91NnNDU0VCWVM0b0VXX2MxYnB2WVVwOHEwWVVieVkxbVNVNXprc1ZLWWtKLWE3UnRjWUpxeXVQUGVpQ3RJRVpBcHVaX3NCcU91M1JicTRydkRhUTNtVnhTZ3ViSGN2amVvVTlyV2VHQ3MzVWtzdDVHNDR3MXVnWTlkSW1KY25ZY2ctN0ZZZnBHWQ?oc=5",
-      "tracker": "global-recession-risk",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.328Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObFNCZUxNdktNVnEwRVpYM0d0bDJlRTFLOVdwRjcxVVRYMUJyeFk2ZXQ1WFBmZHVFTTg3VGdkNjNhMHV4MC1Gc1BURmMwNUlJT0EwSUlZWkx2SENVcWI1SEw0QThsYUIzYVJ5SlM2TDUxMk9SMnFLNXJKYU5VYy1CTnVpZ0xYQjM0WHc?oc=5",
-      "tracker": "world-war-2",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.329Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR25hUWpKLWtCYk1EZHJIbm9NUExLMktFcXlqV1NxbF9XVmNyYlFwNS1tdXVzVGlnTTdOY0Z1d0dsWkJXMFZEOGJvYlV2alBQWHItc3oxaHUzR3JuWWJkQmlGbzZ3cjc1LVlyRnpyWE1QeVk4NHcyOWNVcHdycVR0aVFKRm9DTm1iQzVneVNzSkdfTGdCYVhOaV93?oc=5",
-      "tracker": "",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.330Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0VlOGM4WGZIbDJlTTJtOENqZjJxNHZwY2pGczZIR2ozS1RPY2puWUpLRUxJZ05adUVDU0Q0OWo3Q3dqR0VfY3QxdWEtZjIzNGRsRXdlVmZpd0E5VWRVb0pCb3lTR1lqN1U2aGlTZ0ZSNjR6Nk56QjZFQzUzaDNOYW82SC03M3RX?oc=5",
-      "tracker": "sheinbaum-presidency",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.331Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1MzRzd5aEthYTRQMnlBQTFoU0FDLWQxdG1zRDdkeVJSelF2eVI1U2tZOHJyUVRVQl9tMVBKNnNGc0l0RDFpdUlWekFOS3NkbjZRSXFKbnNHVjdMbVJuNjBHRFVCbFc1dnk3YWJDVWxUZWo0S2stT0J2YThwZEhrcnZwWHZoSWUxblNuei1xUnZGSlpKcHZnaGNB0gGfAUFVX3lxTE9FZTBLcDRfczRtbDNfSXVEMnY3eFRwWi13bFcyRHlQb1cydXJSQms3SEhfckhCR2ZtOHIyYmJ1WllTWC1vTVVickpnMkRfM1VuY09ZVmhjT0ZoX095bGliZlJIaW1XLXlwVUowZTBFOExMRFluaDRDcGxTYjNwUTU4WjFVd0NGeUlRMW9WYy1ZTXZvSk91WjdlYXItWHZIdw?oc=5",
-      "tracker": "nigeria",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.332Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3AzTktGOFo4eVdOa2V1Z0tFVlVmeHYyMFBsTGd2YzRnR2ZDY2VfekFnT0lUNGE2eW11ckZ0T1VyY0s0QzhLeXBCZ0Vwd29zenF4QkptbGVZZVpDUExvNTdQUXoxQzhteWI1Si1JRHd4TXFCcFBNWS03U1hnem9WWEVUR1AxOGJkRkxpcFR1WFJJQVByNW9iX05GQzRXc2hKT0xIMTVLbFR6RXVySjJmcFZpcURkeEhsQUdabVVyYlN2YklL?oc=5",
-      "tracker": "nato-airspace-incursions",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.334Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUVlZlVHUVhKaEUyWnJsY09KNl9nMzAtUkl0bmd3RWRRcXlIVFVVc3YzQ21VcWZON1NnZGUxeWgwNEV3Vm1xQ21oakRjLU1udkZkblJFdkV5S0x6X0s5VmdOcHNMZkhLU21DMzFTZlVOdUgyWFo3VXlXMWxoM252RWRScFliamFicU43MF9wVDNCUkYtWXNiMnYyanZDNEJCR1RoVVFSM21GYUFlcmc?oc=5",
-      "tracker": "sheinbaum-presidency",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.335Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeUN3emVsVE9ZOV95RkIxa2dLY3ZkaWRDMVpzMTNLYXdibXh6c1FwMnR2bkVWVGt2YUFHeERsQzhIaHRMY0FiSEpiMWFKVEhIWVFOaFgxM3g4Q2RJejVTbzJueXZ4dUVwbXVOU2hTZVNacDVUUm1pLXZSWmpSdXg1TW9iNjVPSkNUMm5WVnFFNGttQlZkMFhoSg?oc=5",
-      "tracker": "haiti-collapse",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.335Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
-      "tracker": "china-tech-revolution",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.336Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWDRuVnpSakdDMXhKdjBjWG9aLXREUm14TlpjLS1FWm5xQ0p3MHVDdlFaOUVFcEkwcnpBOThMYmdOYU1FNkF6MlRfcURiakkxNlRFc3Y2R2RUX21vNmt5WGxWdFFRZHh2SDd0alN3WGNxdEZfOEp3TmJNcTVFZDdpem1YQlZWMDZhdTFXS1FLMk1MenIzTHZNQg?oc=5",
-      "tracker": "fukushima-disaster",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.337Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORG9YYldpZDZKTkw5Vy1EYlNCTndYLXJTM201LTJZbmltdFJtdEVCZmRhaHdmd2o4bDFWN0RnWnVuRTkzR1U2UE10TDZ2LU9ZaE1IY3ctVnhYR0NUaU9FLVBrdWV6eGRfLTJqTVZSMURBam02UmN2TkJGVi1mTndBRjJHT3VrQ2szZXZ2cXVpSUtuY2F3ZDJSYnpiNVluMjhocmhab0hVUUFxZHk0cmw4Z3F5U3E?oc=5",
-      "tracker": "iran",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.337Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRmJsTm9IcHBuV2dRTWxzUkVqNjBqUWZZM0M1TjRQS0JBOVdPNVVyVHJlbDJfSTlDbThsSVlHcGlJNDJlRE9IVTZ4QzV4OGV0V2JSUjFVQXFKc2ZQV2JXTnRPMkIzOF9fY3pUVTNGd1ZIMWM4WF9LTDlPYktoQVQwVDJnYmRyaTJFRGN5T3FZMjU5anFFVFE4NzdsaXF0cElKV2JqMnRiMm1BQWZQc2duWGItcERwdjNPTDJ4a1RzQVlwOTQ?oc=5",
-      "tracker": "brics",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.338Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdXFVMVpCREg1Y3VCWVZqR0VsczRxM2pBcE05dmhpQy1FT3J4VXFNbWcyY2JwVEFyUVlYbnJMeFFKT09XUnZWaVQ3S3ktNkFFLWVyU1NXNzlfcmdMVkJycE80MXd2Vm9SMUtwVFdiMXlUWVRxNktKb2h3ZkhpSV9SSGNyUzl1S0k2VVpQcDhZN3BRaklCcW9iNWVCTGJHZGhjU3dyQUpR?oc=5",
-      "tracker": "mexico",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.338Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFRmZ2FSZ1pfczZENU9RSjVJX3hkX0ZzOVRQSG82Qzg1OXYzcldmUUlUU05SbTdnMUlOc3BrNGtmOFY2LWxKSnVYR0lScnRYVGhlcFFzelhmT1B6UXFCTUtVVVd1OThwRzFkWVRWWWlXYTc2UVBid003ZVhMeXUwMGtMV1F5aEJ4REloS3oyVFpZck10UEVRYm5TOFBYMUlvTl91SG1KaFpoVWNzb2pQQ29uLUh1Y2JPc2U0?oc=5",
-      "tracker": "russia-biolab-incident-2026",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.339Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbEI1aEVfdFZzU2xWRzdRWnZhaE5XaVlfSy04N0pQY0RNMV82d1Jwc25rS1NHNjU0ZnpUNWhrOHBmckJRV0dPQy1iQ2UtTzBQaWZIN21GNjhKbnNPeDduSDBNaDJDUEVzVzNLRjE3V0pHWVViSFVJQVZUMDVFdlZmUWVRX1NnUFRFbWtyMEZqdWZkdG41a0hteklJWnFJRm00OTlVMlpPRkNVZlF6OTlwamJ6NTB0NjBjM0JOdmJ5OVhqeTh0WkN5RVVHYTVHZ3lUNDBoZ19kX1pJUWR2NkstUzd3?oc=5",
-      "tracker": "",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.340Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZWhkY0pzdGZyVmlJMXlOLXF0RVRKcmdxZUY1a3N1UWRnUWRqa2ZYY1VhV00zODNVQVpVZDJUd0FqU3NZTWVDMUJGRnl0QXdFbS1TR3NmLURjRWl6bHZCRTM0MC1Gdl9xaFJ4X0VreW01Q3NPbmtoRFlrU3VCdHoxRVVmLUYxNF9mM0pqNEc0QmVEUlo5bXJQVzJ1V2FlN2U0ZVc5MGkyMXRVbnRhNFM0YlY4Y3lTbU1xLXloLW9fZEstYUJG?oc=5",
-      "tracker": "cdmx",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.340Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeEJNOXdHc1lZaVhfdTYzVWt4cm9hVGo0dkN2Y09Id2UxYVlRMDBMV3o2RDkxM2xMbG1qSTVGdmx3cGVDWW8teHZ3N0Y4YmRCRWExQW5Ibm5vMGg2V1F2SndVSEpnYTlLcEJXOXVGMDZ0LW5HbjUyV1RwbXJlYVFxbG5UYUZPSXlWRFNOU0hHdHpCQjNfcVgtdjRxMHhTYkpoT1BBeXluVnVSXzNEOF92SUNfaHllX0dGM1VDWnVDNzMxYkJWRFlRQmNGVVVaVmh4SGtQVk1LRnVDOFpoTU5Wb2FTM1dOMHRnalQ4?oc=5",
-      "tracker": "culiacanazo",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.342Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUk9XY19zaFJNaFMxVzJGX2EzeXhXcUNsazNISmE5OWhIeEpKcmNRTTVzN3BtVHF3WjhhSjVuNXlJbVJaQ2w3U1A0YzVRTjEtQ1Mwbl9TN01HV0puYUEwUDJZRmZ6WGhNa1ozSXdnbFZBX0dlaHhPWUJtcWUxWUtTMy1BZmdKVDJGLXJrelRCbEcyOXItLWVpY196UE9VenhiZU9sa2YzU2pfVGhuOHRKNG1uMzhaNlZCbnVTc3NOZWtBNjhIVFVPWEVFZw?oc=5",
-      "tracker": "cdmx",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.342Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcnVkUWJlanAydWJwdEtLOFFBTUYycGVRWlFqNHAzSmMzWFdzdzVTWW1wM1lQSHNZbm5DQTJkd1l0X3J0V3RfeEZUWjlrQkhFVk9nNGUxUFJEZGFDYndNZnU1Nk1qOENabzE5cUgtZVhmbFd1NlJrSVZGRzBCWWxheHlPWi16RC01T0xQR01aaWlUUDVaVEQ2djRWOGx5dlVtaFpxbTJjMDdmRFFPLWhJQWpVck5RRkppOFhJMF9KNmY5bG9nd3JkSWJkSHJqQQ?oc=5",
-      "tracker": "indonesia-flores-earthquake",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.343Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS0RTNkY5YU5YSklEd09ZZThhOXlyYjdHa1V2ZnZ5amZIblhEU2twM2YzWXZYV0d4YkM1OTktRkk0UVhXUlB1b3NkU2dJaHJyb015VHk2UDhlN0JZMW54OENKaFdhUHhGV29TOHVPbVlmbGtSWDZWbWRZanNEUllCVTYwM1hZZFVqWXhtS3YzdmxOanhNcEZobXRJemVpQmNWNV9LOUh1ZnpxNWh2eF9JZjhKY3gyX2JSRDRvMklaVlRvY2FCYk5Jdk9kSTZtQjBGRDZlOHhKQUNXblE?oc=5",
-      "tracker": "vera-rubin-lsst",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.343Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWVFRDkzd2dIeWE1LU5QbVAxR04zX19BNTZDOW1pc2dDRG03ckJvUDh2YXlKdU8wdFNPbHJrOEpwakhLSU1xV2xFNllzT3RXdmFzYmFTTjctbkF1MUtqbG1NZktPbjg5enBpcmZRMWJOdXdISkw0TDlTX2NjbVJuTmNmY2Y0V1BaUUhuQkRVc0FWYkFLc2M0RXpUR2hQMkR4QWZZUk530gGmAUFVX3lxTE8wSVR5bll0NjA4ZVhiTGxrY0xCMWpUSjUwa3BpMk1pNUNKeDJYbXRyRzVsX0ZndHhLMlZTQU5Na3A5bWdScDBjRFVETFlTQmpzM0VMalZsa3pQMkx0TVB3Z2N6X3RzOUlYVEtTMzVlVTlidnpZT2M4VDZaYzNCWThuNzZiRGR0MEtMbHBmSGpIRFNaZ0Z1dTkwQjdVVUtjY2VNeDR2M0E?oc=5",
-      "tracker": "",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.344Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeGJKN01uNkZCWENqU2F0X3g4VUtqYllIVHJNM3FJNUg1eXdXWG1QSHZrYzFxdjQ0Nkdwd01BZGxXV1JxUV9VdmtaLXQzQkt1VngyVi1VeUJsLUtDSXl6eXQ3RjFyYV9nSVRTdGNfd0VVaHhmVjlkQk1HU3VVbHVpVHdBQy1iNkFta1dyNHpYLWc5ZGkxeFZLOFdIWkVyTGxtMlVTYmNGNlRYX1VNcmJjekcwYVJRTjYyLWN3WmFKTjFSTmxrbjBISW9IMFJwUDZ5bjYwcldlN2t0T2Z4VnJOY1ZHaF9yYklWdTQzRmdNRW54QQ?oc=5",
-      "tracker": "sheinbaum-presidency",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.344Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWnRjY3g0bWlndUt0SnNLYlEycnpGeFVqMmM5S21zbWV2c29jelF4d25xRHF0WWxOUF9sQ1dQbWhPUjVIXy1QWjI1ZUk4eTFuYl9yX0w5MEw3c3JuWm5RRGp6MTVlcHdNS3hkMlZSZGVQT09RXzZHT0g2MlgxSnB5eTh4cnNWUzNWTzdwb0x4aGhrXzdmeWJkMVh2alJYNkNmZEROLU1yOUctMkVTbG1mTE9NZ19sQ1lGakcwQS12RVFJcHBLUHRfcmNlRkZtR1RHMm5GdXRvLUt4dVVrZHVQUmVld2Q0ZFB3OTZsZGlEeHBwYmF4QjlKRktFbk5LTk01U0FuNy04OGjSAaMCQVVfeXFMTXMtdjhrbjc3enRMcnhBcmVvSk10Q2YyRHNybWp0ZWo1bV9LLXJvT0J5WHFhS1VTbkk3bUNEbEtlXzJZSm1hZnRiRm05UktoZm9LbFhMUk5sTU4xU01UR2d2TnczTHl5bjduQVhzVjZsR0wzVmd5U0w2ZFFBUUkyaWExTDBicldYODlEdDRlb05ld21jaFdtWE5nVUlhMFg5N0JRWHJ0djZxY3k1SlRQdkZHRlZXbVpJbXVnZVJZbmlmaFdiN0hncF9maS1DVG84TWo1NE5WVC15OTJMcWRpaFNNa3VqNTdXNi16Tlhlb2JLcFlyZk5GUTNObk90Z3FDMmI5akltdS1BQWV2WjVmb2xQRzluNEJJc2o3Z0s1S1hqUjU0?oc=5",
-      "tracker": "cdmx",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.345Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaXJwUnIzeGdiek5rRF9zSzBiRjg0cU8zNEFSVVdxaTdPMENJOEVDMHRzN21aNDRGSFVxSmZobFJBRUtpOFZESDBVT05yazNzczE0N1hNNVRJQkRPbmZsWGpKc0dtS3RRZXI3WnBfQ2N6TDdRa25rZDFNUzVXNUVkaHZXQVFRcG96dlp2d3ZDODAtV19jS3lleEVjZWdJSWtqRkpyNUtRNDI1M2x2VzlvSw?oc=5",
-      "tracker": "pope-leo-health-crisis",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.345Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRFRzYlRLdTA0U3hILTI4RXlGRW1IdmQtN2lpeURlVE5oSUgxZU1oSzRpQlA5VDZIVlg4TE55UDYzaXJlUm1RR0xDZDBNc2o4N2pJMGd5STNOc3NVUnBnb3prZ0dKTXhwSVdkOWIycHVZVlNtWDZvb1draFRfMGVsZmlycUk4MUwzcjN0NjlqdlRzUXFNOGUtam1ZSTcxd0FYdThUOHFkdTVwTU54UFpmZHNHbXpWWXFKamE5MFZDQ1R2allSTGpBVHkzaWVLOXEzbUJtMkZkZ2xKdkJR?oc=5",
-      "tracker": "cuba-crises",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.346Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0RKNXFpYktiVU9pZzVIUXp6U1pzZFhLMFE3ZVRPV1pzTHBlRURkcUhTdjhZR0ZwM1p0TDIydlZrWlJ3amRFdW5WX0RON1czQ2h2azBVcm4yU0UtTndXazRuV295dENvdEZfYVFDV2hXeVVobTF1Z2pBcFNGdC1pQ0NBb010UW9uaWd3cG9HZzZURmUwcENpRA?oc=5",
-      "tracker": "digital-inclusion",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.346Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbVpUSXd5WFZvQnlNd2k2VVpnTGk0UFVqUktMUmZjWThodG04QXJ5TDZVeV9TMHo4MWhUQTlzYUhBeVVBd2pNZm1qWURPVmlaV1I0b1d5OVdUQ2wyZHVCZGpaWmp5SzFIcTJqUDQ1czgxTWZDRldtMFFfQ1J4ZW0wMEwzTlprSW5rNmtSM0NTVFAxZEt6VWRzQXdMaFB2U3ZCS2VIVmxQT0dMUjdBVzNKck01ZWk4eE50bk10N2hIbjBTYUF4OWNrZ1UxNEkxZ1d5OWMwVUczcVNJQXNS0gHwAUFVX3lxTE5NS2U1Z3FoQ1R5QmRxLVQ5c1B5eDVUTGtDQzNCNVA5VFB4X1U4THFJb3hQcVlESUVSNVdmUlpYdXZIdnV1XzhoNDUzTWduanBOQXR1eGdyR2ZWTHVLNGlacVJPbVNpSHlLd2x4TlhVRnVPTTRzeldxMlFHWUx3SndaaUxHZ181aGpRNy01VWFtUFVncVBTOTBNX0dhUVQ4VlE4ZzZEMUdnSHllekRPaFNJU1VGXzhqRmI5emtfdHlmOXdySUgxUlBUQndtN2JEVWw1cVZCUi1jc0FiaS1KRG9oRnR2ZHlHdG5GYTREVW83dw?oc=5",
-      "tracker": "ai-for-good",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.347Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMmxWSkFEMHVFVEx5MkpWSjhjUGlwX3JmNEUzVS03d2RycE4xc3FWMVVZcHVuNG5fTUFhdElmeEFxaVNJNGdHeXBObmxRVUtiMWljUjdpb1hkZ1BGdUlWV29aeHp1aWdwb1ZDSG1VOVFyVjdvaTZzdzdQbFFfUERHSUd3Yw?oc=5",
-      "tracker": "",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.347Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWTZJTUFrSjZaYjlCM2sxRmRyZnJjcUFTM2ZJVXduSXotVTg5QTc0OU9HTUYwaEpRN3pEZ3Y2X0ZaZmwtMFlodW1XVFhFb1RRVmoxNmlIdjRSdU90czVpRFVGMUROVlR2bXhMQnJMVEFTWnlTQl9qVG50bHBfLU9SdDU2UlpJaVNVb0hHR1NDaWZZSG95Zm55NXFsZndDTDBSbkp6dUtZeXJHeENtMFprcDUwcEI5d1QyRVkxVQ?oc=5",
-      "tracker": "artemis-2",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.348Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX0FZMUZzeDNTd3NjWTFTS1VYVDE5ZUdGak9RVGlwYXVnSzhNcnJ0dEtpVENxQWVvV1dnVVNINTN3ODdWeTA4Y3FXUndaTV9kWVF2Nk1UR1MxY2ZVcG1NTVUwMzREVFJVMkNZQy1DQnFXUUhkMjktVkZ3U1YtWWZ5VGNSbTJvazFTamdURUx2UV9zb3QyX0tSNGdRWUdqUGRPWFZ5Z243MHZSLWNlNFNMcGJpUHpRY2tFQzYwbGVZVFZPTUZHb0NNZmswYTFhbFNpbEJSQllzN3lsSmJHOXZF0gH6AUFVX3lxTE01S2g4enVHMy1ETy1jNGlVM2hiQTBsTVJOZjFXb2w4TGJTV0lZWmJyRHVTMWhTM3pPUkY0QlgzMWVrenMyTUxyeVpMOFpXaS1aZnp2NWVidUpIWF9WLWRoTERsQU8wd3ZKY28yc3ZBSXdIS3FyLWJFYjJ6TUFUcF8xMDN5NHc5YlRiMDlxVkFhYWdNV2hiMlRtRGtDZGNFb2h4LUc3VlJVN1pLeHNFV3BfTC1NRWFWUnhFanlWYUVteDBYV3h0bzFaTDBFYV9sMk1rTEdvVVg5SS14czB1Nlpub0FnSmRUbHNIQ1hWMTFDTlZ2d1FCNkJ0aEE?oc=5",
-      "tracker": "",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.348Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS1RoZDBWRFBKWUhyNXhsZFNhbWJ5ZXBSa0NKMmcxaV9sX3RvU2lQT2dGYy1zRVhhdWJfcmdhSUdsM2xrTGwwZDJFeDg0TDZ5NHJUTnd3N1hPM0xfeHZqRjhyNlBWb2JVN1lqckx5VlRzeWFEeTJWdE9LS3Z3blFXMHMzaWR0TVoxZi13VlpiZHFPY1NGRVJQUi1FazlhQUVlUXR1ZnU3RjV1Sk50UVF3c1diUlU0c0E1MG5tN2haM2FZbGRkNlotYk9ueGcycDR5bTZNY1BJMUIyQmJPdGt1YkVVQnNONXpjMHJRdENPZlVJeEk?oc=5",
-      "tracker": "",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.349Z"
-    },
-    {
-      "url": "https://bsky.app/profile/reuters.com/post/3n5jcr23l2k2t",
-      "tracker": "sheinbaum-presidency",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.350Z"
-    },
-    {
-      "url": "https://bsky.app/profile/reuters.com/post/3n5jawnismp2h",
-      "tracker": "",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.350Z"
-    },
-    {
-      "url": "https://bsky.app/profile/reuters.com/post/3n5jaepig2f2o",
-      "tracker": "syria",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.351Z"
-    },
-    {
-      "url": "https://bsky.app/profile/reuters.com/post/3n5j4hi5b2r2o",
-      "tracker": "moldova-transnistria",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.352Z"
-    },
-    {
-      "url": "https://bsky.app/profile/reuters.com/post/3n5izx5lme42s",
-      "tracker": "brics",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.352Z"
-    },
-    {
-      "url": "https://bsky.app/profile/reuters.com/post/3n5izmb24jr2l",
-      "tracker": "brazil",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.353Z"
-    },
-    {
-      "url": "https://bsky.app/profile/reuters.com/post/3n5iykhhymy2q",
-      "tracker": "",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.353Z"
-    },
-    {
-      "url": "https://bsky.app/profile/reuters.com/post/3n5iv7bgolr2o",
-      "tracker": "sheinbaum-presidency",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.354Z"
-    },
-    {
-      "url": "https://bsky.app/profile/apnews.com/post/3n5jf5ampmf2g",
-      "tracker": "bts",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.354Z"
-    },
-    {
-      "url": "https://bsky.app/profile/apnews.com/post/3n5jbrpocn32t",
-      "tracker": "covid-pandemic",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.355Z"
-    },
-    {
-      "url": "https://bsky.app/profile/apnews.com/post/3n5j6gkuder2b",
-      "tracker": "mh17-shootdown",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.355Z"
-    },
-    {
-      "url": "https://bsky.app/profile/apnews.com/post/3n5j336wlfa2t",
-      "tracker": "israel",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.356Z"
-    },
-    {
-      "url": "https://bsky.app/profile/apnews.com/post/3n5ixptkdhh2k",
-      "tracker": "mexico",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.356Z"
-    },
-    {
-      "url": "https://bsky.app/profile/theintercept.com/post/3n5j4vph2dt2h",
-      "tracker": "digital-inclusion",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.357Z"
-    },
-    {
-      "url": "https://bsky.app/profile/theintercept.com/post/3n5iw2vf7w22g",
-      "tracker": "ai-for-good",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.358Z"
-    },
-    {
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5jf4ma7s52k",
-      "tracker": "sheinbaum-presidency",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.359Z"
-    },
-    {
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5jdgyn5mk2m",
-      "tracker": "",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.359Z"
-    },
-    {
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5jbreywrg2k",
-      "tracker": "iran",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.359Z"
-    },
-    {
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5ja3pd4jp2n",
-      "tracker": "nigeria",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.360Z"
-    },
-    {
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5j6g4k4xc24",
-      "tracker": "canada-wildfires-2026",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.360Z"
-    },
-    {
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5izf4k4ia2e",
-      "tracker": "south-korea",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.361Z"
-    },
-    {
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5ixpj6gwz2t",
-      "tracker": "hormuz-food-security-crisis",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.361Z"
-    },
-    {
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5ivzt23ah2k",
-      "tracker": "sheinbaum-presidency",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.362Z"
-    },
-    {
-      "url": "https://t.me/disclosetv/22458",
-      "tracker": "russia-biolab-incident-2026",
-      "eventId": "",
-      "ts": "2026-12-25T20:27:55.363Z"
-    },
     {
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "tracker": "cuba-crises",
@@ -3558,6 +3180,360 @@
       "tracker": "mexico",
       "eventId": "",
       "ts": "2026-12-27T19:20:22.165Z"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "tracker": "quebec-independence",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.890Z"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "tracker": "cuba-crises",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.891Z"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+      "tracker": "kenya-genz-protests",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.892Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXBCYm4xQmxXdDlNaERPSm9rZnlvY05mNTJ2cXRhVDAtQmk0anFSclBWVmt6c3VGUkNkSEI2UEFHbnRGVmV5Nmtlai1MeUNqanZ2cm5wdnFwNHRiMzZfMGVRM0pvZWhmVlhZUWctSHZJelRRRW5vNzBSR2hORDRBNGFxVktockU3VUZDQ1JwbmxZUV9qOS1kQ25Ed29XS3NENWd1dU1QWThYeXJT?oc=5",
+      "tracker": "cuba-crises",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.893Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMXpXLVpOQjhnQlBjdlFRdHNSQ0xfeGV0RkRwVER5c1NSS3hzYWZ1RHFtYmV6Q1ZpTkhxUU4zRTg4aVcwSXd6X1NVTnpUanJBYUFFWUZLaXlpY3ZMZ2NFX1FWMDNMWHJCZzk5VldNYjhENjF0cnNBYXpEeVAxNEJldGw5Wi1Ya1FnMEpLN09CYjRNZDVCUHN1MEtPelNiVS03ckhhZHM3OUJwVFp2ZURFaEVvXzk?oc=5",
+      "tracker": "lebanon-war-2026",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.894Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZUNvdnF6N194cE0tc0ZfcnFzZEZrQkhaVl8yWkF2czZ0M1VuNzhBNmxnVnpidjhucWY4YlUzendWNVdIeEZlRGI5WGgyRmlmM1JmMVhfVkw1bkZSMmtBNUlNNTVGam9TeThuV1lrdHlySExDZWNvWDlSV01EUkFzS09ETTdtQnRZbW0xY0lhUXB2N28?oc=5",
+      "tracker": "china",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.895Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVmpseHBDZTdhZ0JkWFdDRlRGTklCbU84Z2tBNm12RnJCUGdxVEVXbjJBTENrT1NqUUU5bDNwYWJxcWtRaGF1dE43X2wyVHB5b3J6WmlMQ192TWx4QVFVOGY3X2hINlBXUmtOODQ5X0VpcnktNkEwTUhiVEVVY3Bxc041LXJaV1MwTjI0?oc=5",
+      "tracker": "kenya-genz-protests",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.896Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ1N0M3Vtc2dnTDJ6UFg4c1oxZTJaT1g1aEEteWRsdHZpTDFKRE5Qb1p0UW1yQUxOa0p4eGZRWU9yT2lDalJVend1eVctdlM3TnlrdFRVZGVUQi12WkpGTWhDWllMUFl5a1JNOHlfR0tqdlRaZ2tJZ3UyTjg1QWM0Mmo2dUdkSDBENEhEOHFJQzNPekxJQXdDTWNR?oc=5",
+      "tracker": "iran",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.897Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+      "tracker": "nato-airspace-incursions",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.898Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeTBwaWNRQk5KaGU3VlZYaHExakFxVmRGWFY2QUw2TlhGR0p1bGlaa2c0MVdxTmU3UTh5WWROMHBYMjF2VGY1dHN3d24weW41ZXJFNW91NTdhdG52WFg2Zm9Jc3NjM2tRWVd3RHJ0OF83M2JEUTJYc3QwR3NldVFUQU5YZWN4UGlNdDc2dE4zT3JkRVN2?oc=5",
+      "tracker": "france",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.899Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSXdnanIwMjdKenFmLVllTU96R2gxeHE3X0Z6dk1OY09qcHVtcjlkTkRGSVBRTldIQ0U0aENib3A3OXVSYlN3UzZJSmpVS1FPYzEwZU9LODFEVXFFQUx1R2JlZ2ZneTJyOU9pUkUwbE1LTHI4aVJ3enZ5SUFzM255V1VJTG1YaFR50gGIAUFVX3lxTFBtVjl0VGVoSWpzT3Y3a05wdXZUQkFqUUpyeFJwaFlieWJnVUt4c3MyZFJyLVBFdmZpbzJNMjk5ZFFZbVEwdHc4U29iYTBZRFI0NVgyWTZmVDBTY1dxZE5LUnM0aWRkQmdQWEI0bHhBck9qV0s2NTB0clN3Vm9iQmhHTFN6bTZ0MGo?oc=5",
+      "tracker": "sheinbaum-presidency",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.899Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wY1JEb09JaEJUZEVFeUFPOW9UVEN5RVM2V2cwb05uV2Y1eFBYWDNycXdkdzRIQU1pMENIR2h4d1VydFBDTXVBNnhwSGF4V2NHNkVjRDEydmxKbzJFaVdrenZiMmFqTjdYeHRmUC1QZw?oc=5",
+      "tracker": "sheinbaum-presidency",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.900Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbVZmcWxQZVdnNGJnbklTYjJJazc2U3hEeXpONWIyWWxMNnM1LWVpX2xiSDBGTXJ3TDY1dm80VV9meUNRMGYzVkFEMEVzc1Z3SmpwaGlUaEFYa0RuMldYejJfYXEtcFNNUEpCTjB3bnR1VWpVZXVqeWNaQ2d6T2NpYzVhcktGMjJOWUdFMzdSbll4RDFicUdnYVJlMEpDaWlyckdvd0FUcDF6aWdwbkpR0gG0AUFVX3lxTE9qVmZPTmh1UWFRM201MkN0YzRKWnVSekNsczYzWS1HcUZJWW0ya0NQOUNPU24tc09oVlhfZzRlZFYtWXFtX2dmWjBUNjl5bWxoTjBHRGpoWFdSYXB3OUFlMFJMRU4wMk5mYmdhendQUnlOLVQ4LXFqcmg5dFlqNGMtNFpjaEVkTjJfQlRONjlZMXBvTXBlLWx2Y1lhb0JtRnpsMG1nNTZfVjlGUXpxSGUyeDgzaQ?oc=5",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.900Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTl9GWnlkT3hLZlpXeGlUbUcwSGhyVUx1dXdnNGo4a1NOZUpIWnoxUXFOdFJmb1lHb0lncVFoTWFDRlE5RjRpdUNHSFlfSUQ1SkRXb2IwOHJNUWtHTGJKdFVqb0dYV2RDUTJkZ3ZSbGtqdE1hUnhpWW04UUYyb1JFd1VFZFlxckJRMFZfeWc5SFRzZlBZYmhsX2dCR05oc0sxQ3FvOFJn?oc=5",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.901Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CNktrR3FfVEhuSldWSWtQQkNDNXQ2X1lQSVVqd0V1bUR1S0gya291U29mcmdRVXNsck1uRG5ORVgyai1pYXlNUk5wUldlNjFDd0xLTXFkb0ZNVWl2b2pyS01mX0Y1bzE4SUh5dmwzbTlOUQ?oc=5",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.901Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjNpODU5N2RBQjlvT0V0ZEt2bUxaN1h5YkUzMDJuMnQyZVM1OURlOTBQM2ZweEZRTWltVFl6UVZCN2VsbzRlbVEyNHpNRnY4Z2x3QzJ1ZEdOOVRFLUFqVVhvRlI3dHkySjdvOWI1UUtEeWlIT1h1bDk5eEdlbVVsWF9PUnQ4ZUtISEtlMUFJLWhtQQ?oc=5",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.902Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNXJFeVlQR2R5Ylk2d1ZyMlVXbmk0QjM0NmdtbW9zcmp3ZmE1WDltdU9Oek5kWmhpZUNaNWdiaWpfUXVwblRxc0N4em9GX2NMZkNpbHEwa2R5d002RFA4Tk51M3NhZTlfeEg0Nm5EaGxrS0o4bWVMcEV6cmNoNjZOV2p3?oc=5",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.903Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNWlRV2I1Uy1JQlJZZWQyelJwdHpUOHZaeEpLUDZfazdvV3R5cjQ2R0cyZXNrZW10Z0dTUXZuVTllaTNzb3NyLXJGUFBMVVA5ai10NEhHNWxGcV84NVdHQUtFRnloZHJuZDM2cnZDbjd4ZTlLUlJJY1d3QkZWcGduWjZMZWJLdldSMVpQUWQwVFA2aGRNeXJ3ZGFwRnQ5MnBya1ZHQnMyOW1QQ0g5Ym9Bb2dYUmlaS0FLSWZfNm9fR3cwM0pWdGxMdkVsZ0I1amxGLTM3Rks2YnI5a29kV2JsMHVWZVkxazRGanVkV2lMVWNDWVRnY1E?oc=5",
+      "tracker": "cuba-crises",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.903Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON2NRRGdfUS15OWVkM1ZEbmNiY2xRSlhYdG5uYTFFN2dJWWxEcnNpVlJqMjZ0aXR5NlZ1TDcyTnFZeDhpVGdqQ1NkUjZ6MXNIYkZTNUZoaWFydXNodlE1bjlueVVXb3h4YTh6OEEyNjBpMkhObGNraEtqSkg2VVQ0OTM0akJUWHBPLU82OFlTNllCdFkyZkkyZFhKY1h4bVJlX2NzZEFSZjR4NG5NMXZoRURTcmthOFQxeC1yY1haUkFvZnZoRlJxN2VlQVhFWEJFVUJUWW9qTDl3QQ?oc=5",
+      "tracker": "cdmx",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.904Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmpEZ0JwZHdCU2Y3X0t5bng4R1Vtc1dsMERYdzNzbTFUQVdTUDZzUEdPbThqd1ZtcHlNU0ZfcUhxbEtjVDBHV21yVEhNYWxYc3pxaDFJV3dvQi1rUTdHVk1RUkRzSWJBcVkzdXpXemxCNmtKYTEwa3AzZy1TT3ZSQlRsNmlxZHNSUnBaZkw1ZVhWdklLaU9sMmpJOGZzTkRPVWpBMzFCYU52Q094eXNF?oc=5",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.905Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcThIelhpazhSMktLR3RCYXNFVFNjQmxyUTNzNUFZWV9GVHkycm9zN1d4ZEMwdmxvWW0taUxHRGRveHpJR3ByRWY0Ql9ET2RWNy1XdlEtd0JyN3FLN3lhUnVBaUtNU3lXV2Q5VGo2OGVNUldRbW1kcVFRejV1STlBdHJZR0swOG5VMDFKREFtcVF6blNmSEVfdWIxQ0oxZU1PNmk1aQ?oc=5",
+      "tracker": "digital-inclusion",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.906Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFNBdE4zeGxvejdINXpWRE8wVEEwNWRLYVFxeldXWmJzbmgyOHdOOGdqTzNtdG5yeVFLcmlOU3VndUQtNklsdFd6S2tVQnV1VzRSWmx3NFQzMHNJT3ZfSWRlVk1sUnRsUXJTUWZzcXFoR0VUbDRRMkFHT1ZneV9UaFNRSWlydVNwdDhGamNOU25MSGlwUDdUUG9leDM1clJNTU5yNENzX1Q5ZUUta01GdG5xTlRXWkpJX29wbUJxLVJ4WS1n?oc=5",
+      "tracker": "digital-inclusion",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.907Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVV9oT0xLUlZtcUtVZzFGSTJYYXVDSFZWT3V4akdWdlRldFpoVkY1VTNWUms0TWEzMmlKZzAtNElTeWhTSDcwaDhsSlFtVGR0RGVCUFd0dmtYeXBmb3plVDJOTkVuMjM2NG83RGI5aGk3clV0dEg5Y3RFdVRxRGFPdFI2ZnQyTVFBZ0tHU3VzeS1JcUlnNUFKdHl4Y21ZcFdMckVtS2U4TzFBNnFUQnB2NDVGVVBadTI2RE45LXBnMm92Z0tVMVhrbEJGeDNuMUZSdmFSZHJOZTdoeXVLd3RhMmIzY2dyb3lYR3ByMkl0MmcwUVJSeVBMNUQ2Ym9mUdIBmAJBVV95cUxNX0UwM2JMM2JXbVVTeWVuZXJIRWcwVUNQRW15VWh0NS13TUtnZGltOVlyMFdKWjYyZ2JYejBQQmxXbjdINmtralVUOXNUX05NVkttVDFMZVdFS1lmS1hUcEpRYzh5TURJTmkybWJMY0tMNkhLZ2diOU9KTXdFUmtpdTNfeFNBNzRsdnFKVWVDWlpsbWRqN0QzY2NWMDl2YUdxMms0UkdHYUJ5YzBySUFmaEppV0l2ZGJ1S0xLcG1hcEhzV2xMY1pjY2hVWEV3QzRrbEVDRVNsRXlSWEFCS0l6MVdzOUhYOTVrTmZSZFVNRU81cHpSSTF0M1BscEx6NldsWmtnXzB3TnRnalQ3YUJIOTk0anhZMkpH?oc=5",
+      "tracker": "tlatelolco-1968",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.908Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNUhxUGtDbU1kN25MZ3FIb2NIY2otbk9hd2pxaG1FTUE4cGZwYjJnN0djcW1zRTFudmZOdGhFRDgxcXIxMkd1UEFJYmtvcGVjM0o2U2lLUS1iT3JieExJWDZCUVBJWUMzT1E0dTd0NHpmUG51c2FSS2lKTURpdmExblNWWWRCRjJHdTdXSk1FVDA1YzNGbFBQWHpZTWpHenFqMUFBb05yNjRBOUt2OG1fU3A4RmwwMkVlOW12c3pWam1weWpzaVQ3T0gyRTUtbkdUWElfN1Z4M1FvLThRMGJlbXNxRnJEaHJ4bi1SRmgweFJqanBf?oc=5",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.909Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTYnNjX1pIOVM2bzlvdV9GMzk2YjZDSS1iam1yM1hIN3p1S01tYTFhQnMyenFoRHZ1bTRpN1dXaDZzMUpjWGVQenV3VFUwcnA2U09YcXRaVE1VdU9rbzNicDl0czFNRGZtd0hGLWRCSQ?oc=5",
+      "tracker": "cdmx",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.909Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHpwSk5VQ2dNelFsMVVGcmRUZXlBS0V6ektGNGYwa0dxX1dqLVJjcXRVcXY5TDlBSGZfampUYWRKcDMxeFFPX0ZaSFA5QW1XamY1UFJoa3lhcGxvMHBUcUdqc2I2TmVUZVlYSXpsTkl4WDZzRXI5aDFKR2tramktQ0NhQVNwZEpGWG530gGLAUFVX3lxTE04dHd1N0IxTW5OeGhMdi1lQlRGbnpBUkc5Y2hxcUQ4SWw0Uk82b0xyalNMSUFxUFRsaEFCSzdWc0l5ejBlUm1XUE1CUlFEZE9CU0lYQ29zNjQySkxuOVFWd1c2TVh1MmszMV9fZ1lTbjBHYWlSSlNTZmZyOUNvVWZFaHpaRDQ3NEdGU2c?oc=5",
+      "tracker": "cuba-crises",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.910Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUM3cEU2aUM4SkFpZjJsdWx4c04tT1J2VnRST01Lb3hTcHU2Q0hwMXprY1N5MEJJR21xa3hJTlVSaHVaR09VaWR1TU5sZC0wd0lQY0VaNGdkSVd0RTVCbTR4THBHTTBLT3JydmRhMFVuZFk0U2xCZnpfdG02S3ctWGpBelVxUjBYYU9hMVlrbXlVY2pOU3B5TDJvZDhJa3VZOEk0U3ZRQVpBT1JnZHfSAa4BQVVfeXFMT2NNODBtR1VnbE9BZ0lONzFaTXpJeENSM1BzY2ZoMzdFelI2eXZfckhiWlVaemI0TFIwQzhnbm0xc2thU01ZenM1RVdoUW1udXIybW41S0NYVzhUMXZZRm13S3lOOGM5d1lzSzZDd2dxSDlnaEFlbXMxR2FKek1LdE1HSE1wbDRvVml2VFFSRzhXbzU4MThPalRleFdqaEJFcG5fRzR4aDdQSmoyRGFn?oc=5",
+      "tracker": "lebanon",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.911Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDBnbWhScXc5dGtJN3kzWmNhS3B2MzA2ckYtUWNfVmt4VU54R19pM0ttdm4tQmRMNHlFeGJiRHV0X29BbXVPT2hNTEpHSHV6OWdvVTAzbjRlMGRpVmlTWWVXZzFBM0lleUl6ZlZrNHdYNmhOaEZGOEFLQVNiTDhINFBvTll3ZDMxcjdxSW1pV2NlaXfSAZgBQVVfeXFMTzJkZHg2X3A0TXQ2c1haLUZUa0hGaDBaMkV3ODZ2Q3RTVnJkX193NXlBMXpISkF0aURGb2QxSHpsNVh6WjRrcGwwWXNrbjVkQl9ybHQ4ODRzcEhmTG5wTDdmTkxlOE14dS1qNnNFaHRWbW5Nc1BTb0NiTFgyN29PZk1GTjlQeUg3QmgtYTZnQ3lfTTR6NVJRU3c?oc=5",
+      "tracker": "china-tech-revolution",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.911Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3otV0lqVFY2RTV5Q1ByNUVXRHQ1SmpZeXJzTnA4ZUdqR2JtbjJtSnA1Y3ljYlhWNS1iYzdqNFlBVDhHa1RlaDFNekxlQjgtTHJVenE5OTZDbXM5R0xlbmE4ZUkyR0dlNzFnWGt2eHFsZjZvYVdkS0dZa3V0dWZVYVNIcm9yVjFxNWRYTllmbGxRYVVpUzFaN0drRDBFQlNRM0JzUElR?oc=5",
+      "tracker": "crispr-gene-therapy",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.912Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWjFOeUNlcFlGdFRUUDJCLUpVQXpTQk55a0ZEMkg3X2h0bzR3T0dXeldjSWwwRXdQVUt4OXlHV08xUEtsUk9uOWNWV1FaT2dPRERsLTNRdG56cER0b2pVckdEM3VkMDBFaWl6azZ6MGxwTHFlX0lhLXhGZDJRQVR6RTVuaVY3OEFOWUF6Sk9RTHp1V1R5NF93cEJ2dThDaklNTjc1QTU4WUZsZzd4UmF1WllSX20xMTNSS2xUcG9feWwtazliSlFheXJZREp0V3M3UTd4ZHZmakhEMjRodXlsZndjQ0Q5MVl3anFxSFYwMA?oc=5",
+      "tracker": "climate-solutions",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.912Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2hHRWVfTHdxbzB5MFBScWxqX241Z0M3TnQyLTRRVlI4dzI4UHBUU2hGSVRYUlk5WTJYV0xHck9RejY0WlFmeHAtRThXYkNrRG1oaFotMkttUmFYdC1IdnpDT0RSMmlpNHpOU2ZnUWVfaGJSVk9KZktfMlU0cHFXQmJfZzVoN2IzZ0tkU0ZqNE1qOF9ReDd4N2JTdVluYWlFRjRTMTBjTFFPN04zNGMzV1pSaGxoNW9lQVZBRHpoSHh5YzA4dFBpeUlvUVpTck94c3V5aU1USm9ld9IB3wFBVV95cUxPc3hUeVNWWnZNODRhcmE3ZjdLVTJibVBUYzNWb1RCTG5KWkppRWF3Wk5zMVRhRFRkazVzOG5Xa2tZQ0lFMUtrSkYxME5BanNmUllXWWF3aUZHVi1KNnR2SUpaQTBmQjRBZHhuUHZQMTVQT3lFcXVjeVFyZTBJbTFFMlNqcTIxZ1NWNzBNOElRZkR4YUlieHQyMUE1M3RoVkk1WmI4YTl6WENaRDVTUWE5VVpYcmN2WFZQdTlQdTUyaFVhYWRDcUV1RDhDa3ByN1ZxNGZYVUh3MVBfVTEwdlZ3?oc=5",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.913Z"
+    },
+    {
+      "url": "https://bsky.app/profile/reuters.com/post/3n5opkiwfbz2q",
+      "tracker": "sheinbaum-presidency",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.913Z"
+    },
+    {
+      "url": "https://bsky.app/profile/reuters.com/post/3n5om7cb6ex2p",
+      "tracker": "hungary-transition",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.914Z"
+    },
+    {
+      "url": "https://bsky.app/profile/reuters.com/post/3n5olwekjwg2p",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.914Z"
+    },
+    {
+      "url": "https://bsky.app/profile/reuters.com/post/3n5olnfr25623",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.914Z"
+    },
+    {
+      "url": "https://bsky.app/profile/reuters.com/post/3n5oksiyaz42f",
+      "tracker": "iran-conflict",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.915Z"
+    },
+    {
+      "url": "https://bsky.app/profile/reuters.com/post/3n5ojxqhqtw2p",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.915Z"
+    },
+    {
+      "url": "https://bsky.app/profile/reuters.com/post/3n5ojoqcni224",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.916Z"
+    },
+    {
+      "url": "https://bsky.app/profile/reuters.com/post/3n5ojglcjvh24",
+      "tracker": "venezuela-earthquake-2026",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.916Z"
+    },
+    {
+      "url": "https://bsky.app/profile/reuters.com/post/3n5ohh66qih2f",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.916Z"
+    },
+    {
+      "url": "https://bsky.app/profile/reuters.com/post/3n5ogvd6grb2g",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.917Z"
+    },
+    {
+      "url": "https://bsky.app/profile/apnews.com/post/3n5oq4rzowd2r",
+      "tracker": "ecuador-narco-conflict",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.917Z"
+    },
+    {
+      "url": "https://bsky.app/profile/apnews.com/post/3n5oncarfbt2v",
+      "tracker": "sheinbaum-presidency",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.918Z"
+    },
+    {
+      "url": "https://bsky.app/profile/apnews.com/post/3n5omrivnhi2h",
+      "tracker": "united-kingdom",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.918Z"
+    },
+    {
+      "url": "https://bsky.app/profile/apnews.com/post/3n5ojghh5de2b",
+      "tracker": "canada-wildfires-2026",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.919Z"
+    },
+    {
+      "url": "https://bsky.app/profile/apnews.com/post/3n5og2x42fx2j",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.919Z"
+    },
+    {
+      "url": "https://bsky.app/profile/apnews.com/post/3n5oedyh3zp2s",
+      "tracker": "cancer-breakthroughs",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.920Z"
+    },
+    {
+      "url": "https://bsky.app/profile/theintercept.com/post/3n5oolxkmnd2t",
+      "tracker": "mexico",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.920Z"
+    },
+    {
+      "url": "https://bsky.app/profile/theintercept.com/post/3n5ohvfrzmh2g",
+      "tracker": "",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.921Z"
+    },
+    {
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5omqzuzjo2k",
+      "tracker": "tlatelolco-1968",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.922Z"
+    },
+    {
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5ol3gr2fm2n",
+      "tracker": "sheinbaum-presidency",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.922Z"
+    },
+    {
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5ojfrdnxu2l",
+      "tracker": "cdmx",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.923Z"
+    },
+    {
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5og2jw6pw2j",
+      "tracker": "cuba-crises",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.923Z"
+    },
+    {
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5oeetzhrb2j",
+      "tracker": "argentina",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.924Z"
+    },
+    {
+      "url": "https://t.me/insiderpaper/46690",
+      "tracker": "fukushima-disaster",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.925Z"
+    },
+    {
+      "url": "https://t.me/disclosetv/22458",
+      "tracker": "russia-biolab-incident-2026",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.926Z"
+    },
+    {
+      "url": "https://t.me/disclosetv/22460",
+      "tracker": "ice-history",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.927Z"
+    },
+    {
+      "url": "https://t.me/disclosetv/22461",
+      "tracker": "ice-history",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.927Z"
+    },
+    {
+      "url": "https://t.me/disclosetv/22462",
+      "tracker": "spacex-history",
+      "eventId": "",
+      "ts": "2026-12-27T23:04:53.928Z"
     }
   ],
   "alerted": [],
@@ -3645,6 +3621,13 @@
       "tracker": "nato-airspace-incursions",
       "score": 0.95,
       "ts": "2026-12-27T19:20:22.157Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions - AP News",
+      "tracker": "nato-airspace-incursions",
+      "score": 0.95,
+      "ts": "2026-12-27T23:04:53.898Z"
     }
   ],
   "gdacsSeeded": true
