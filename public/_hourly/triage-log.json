@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastPruned": "2026-12-27T01:29:57.253Z",
+  "lastPruned": "2026-12-27T07:40:15.269Z",
   "entries": [
     {
       "timestamp": "2026-12-14T06:54:10.327Z",
@@ -77561,6 +77561,519 @@
       "decision": "discard",
       "reason": "matched sheinbaum-presidency on a single token — no substance (score 0.30)",
       "confidence": 0.3045833333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.223Z",
+      "candidate": {
+        "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2026-12-27T07:39:58.091Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 21.5,
+          "lon": -77.8,
+          "place": "Cuba",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched cuba-crises on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.225Z",
+      "candidate": {
+        "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+        "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2026-12-27T07:39:58.091Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.227Z",
+      "candidate": {
+        "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+        "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2026-12-27T07:39:58.091Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 23.7,
+          "lon": 90.4,
+          "place": "Bangladesh",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched syria on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.228Z",
+      "candidate": {
+        "title": "Four killed in Nepal helicopter crash reut.rs/4k8iLPL",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5n3ugpchj2p",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-27T07:25:05Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched nepal-china-flash-floods on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.229Z",
+      "candidate": {
+        "title": "Commanders rally from down 10 to stun Vikings with late interception reut.rs/4kbuSMa",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5n3cm3v642f",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-27T07:15:07Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.230Z",
+      "candidate": {
+        "title": "Spurs-Hawks battle may happen without Victor Wembanyama reut.rs/4BaCztk",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5n2znemes23",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-27T07:10:06Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.231Z",
+      "candidate": {
+        "title": "Jake Middleton helps Flames edge Canucks, snap winless drought reut.rs/4kfCQ71",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5n2qnnnsw2o",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-27T07:05:05Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched europe-climate-crisis-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.232Z",
+      "candidate": {
+        "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports reut.rs/4ma6jSg",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5mvyqrpsq2p",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-27T05:40:07Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched brics on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.232Z",
+      "candidate": {
+        "title": "New Zealand 28-0 at tea in reply to Australia's first-innings 228 reut.rs/4fU0OTX",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5mtrsvg252l",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-27T05:00:27Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched sheinbaum-presidency on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.233Z",
+      "candidate": {
+        "title": "Report: Bengals RB Chase Brown (ankle) ultimately ruled inactive reut.rs/4BUEQbN",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5ms3v655o2o",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-27T04:30:18Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched venezuela-earthquake-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.234Z",
+      "candidate": {
+        "title": "Giants without top three cornerbacks against Lions reut.rs/4gWudx9",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5mrjpgvjq2f",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-27T04:20:08Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.235Z",
+      "candidate": {
+        "title": "Jazz rookie G Darryn Peterson (adductor) out at least 1 more week reut.rs/49GvpB0",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5mqxsigmd2o",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-27T04:10:07Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.236Z",
+      "candidate": {
+        "title": "Pistons F John Collins (ankle) exits early vs. Bulls reut.rs/4BPXO3j",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5mqgnumx22s",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-27T04:00:32Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched cancer-breakthroughs on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.238Z",
+      "candidate": {
+        "title": "Severe weather that ravaged holiday travel for days is largely taking a weekend breather, allowing communities across the country time to recover before new storms threaten to arrive Monday.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n5n2hyhxaj2s",
+        "source": "bsky:apnews.com",
+        "timestamp": "2026-12-27T07:00:14Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched mexico on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.239Z",
+      "candidate": {
+        "title": "Voting is underway in Serbia’s presidential election that is expected to hand another victory to a student movement as authorities probe deadly blasts at an explosives factory that triggered speculation about possible Russian sabotage.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n5mxl4iqwa2o",
+        "source": "bsky:apnews.com",
+        "timestamp": "2026-12-27T06:08:18Z",
+        "matchedTracker": "quebec-independence",
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.63)",
+      "confidence": 0.6333333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.240Z",
+      "candidate": {
+        "title": "Joe Burrow threw four touchdown passes and Samaje Perine rushed for a career-high 137 yards and scored twice to help the Cincinnati Bengals maintain their AFC North lead with a 41-23 victory at Indianapolis.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n5mvguao7z2g",
+        "source": "bsky:apnews.com",
+        "timestamp": "2026-12-27T05:30:07Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 39.77,
+          "lon": -86.15,
+          "place": "Indianapolis",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched bad-bunny on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.241Z",
+      "candidate": {
+        "title": "Officials say a fire in a retirement home in Brazil has killed 14 people.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n5mqg4umrv2t",
+        "source": "bsky:apnews.com",
+        "timestamp": "2026-12-27T04:00:14Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": -14.2,
+          "lon": -51.9,
+          "place": "Brazil",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched brazil on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.242Z",
+      "candidate": {
+        "title": "Authorities in the Dominican Republic have confiscated 70,000 gallons of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n5mlexhu5x2j",
+        "source": "bsky:apnews.com",
+        "timestamp": "2026-12-27T02:30:06Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 21.5,
+          "lon": -77.8,
+          "place": "Cuba",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched cuba-crises on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.242Z",
+      "candidate": {
+        "title": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5n45gagdx2j",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-27T07:30:07.047Z",
+        "matchedTracker": "india",
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 20.6,
+          "lon": 79,
+          "place": "India",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.63)",
+      "confidence": 0.6333333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.243Z",
+      "candidate": {
+        "title": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5mqfvm5bl2e",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-27T04:00:06.843Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched fusion-energy on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.243Z",
+      "candidate": {
+        "title": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israeli military says https://aje.news/zlxmoi",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5moq7tweb25",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-27T03:30:05.271Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched october-7-attack on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.244Z",
+      "candidate": {
+        "title": "Could Sudan’s eastern front trigger a wider regional conflict? https://aje.news/igfhu8",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5mn2kwg4w24",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-27T03:00:05.222Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 12.9,
+          "lon": 30.2,
+          "place": "Sudan",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched mecca-defense-pact on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.244Z",
+      "candidate": {
+        "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet https://aje.news/tmnccw",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5mjpcpliu25",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-27T02:00:06.262Z",
+        "matchedTracker": "lebanon-war-2026",
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 33.89,
+          "lon": 35.5,
+          "place": "Beirut",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.63)",
+      "confidence": 0.6333333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.245Z",
+      "candidate": {
+        "title": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5mhzlsvwn2n",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-27T01:30:04.061Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched russian-fuel-crisis on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.246Z",
+      "candidate": {
+        "title": "US mulls building warships in Turkey: defence ministry  READ:  https://insiderpaper.com/us-mulls-building-warships-in-turkey-defence-ministry/   Follow  @InsiderPaper  for more news",
+        "url": "https://t.me/insiderpaper/46686",
+        "source": "tg:insiderpaper",
+        "timestamp": "2026-12-27T07:39:58.901Z",
+        "matchedTracker": null,
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 39,
+          "lon": 35,
+          "place": "Turkey",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched mecca-defense-pact on a single token — no substance (score 0.28)",
+      "confidence": 0.2833333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.246Z",
+      "candidate": {
+        "title": "NOW - Trump says he will meet with Kim Jong Un  sometime next year.    @disclosetv",
+        "url": "https://t.me/disclosetv/22454",
+        "source": "tg:disclosetv",
+        "timestamp": "2026-12-27T07:39:59.089Z",
+        "matchedTracker": "north-korea",
+        "feedOrigin": "telegram",
+        "sourceTier": 3
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.57)",
+      "confidence": 0.5666666666666667,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-27T07:40:15.247Z",
+      "candidate": {
+        "title": "JUST IN - Luigi Mangione sentenced to 35 years in prison in the assassination of UnitedHealthCare CEO Brian Thompson.  Read here:  https://www.disclose.tv/id/lexi3r64op/    @disclosetv",
+        "url": "https://t.me/disclosetv/22455",
+        "source": "tg:disclosetv",
+        "timestamp": "2026-12-27T07:39:59.089Z",
+        "matchedTracker": null,
+        "feedOrigin": "telegram",
+        "sourceTier": 3
+      },
+      "decision": "discard",
+      "reason": "matched argentina on a single token — no substance (score 0.28)",
+      "confidence": 0.2833333333333333,
       "model": null,
       "scanType": "light"
     }

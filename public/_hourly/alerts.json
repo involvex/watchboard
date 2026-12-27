@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-27T01:29:57.313Z",
+  "generated": "2026-12-27T07:40:15.350Z",
   "windowHours": 72,
   "entries": [
     {
@@ -230,46 +230,6 @@
         "lat": 34.015,
         "lon": 71.559,
         "place": "Khyber Pakhtunkhwa",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261224015711-bsky-app-profile-aljazeera-com-post-3n5euxb55362h",
-      "timestamp": "2026-12-24T01:57:11.724Z",
-      "tracker": "yemen-conflict",
-      "title": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5euxb55362h",
-      "source": "bsky:aljazeera.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 24.7136,
-        "lon": 46.6753,
-        "place": "Riyadh",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261224015711-www-bbc-co-uk-news-articles-cxyvv777r1rdo-at-medium-RSS-at-c",
-      "timestamp": "2026-12-24T01:57:11.673Z",
-      "tracker": "spacex-history",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
-      "scanType": "light",
-      "geo": {
-        "lat": 48.4,
-        "lon": 31.2,
-        "place": "Ukraine",
         "method": "gazetteer"
       }
     }
