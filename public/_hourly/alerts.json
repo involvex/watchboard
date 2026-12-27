@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2026-12-27T07:40:15.350Z",
+  "generated": "2026-12-27T14:48:21.017Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261227144820-bsky-app-profile-reuters-com-post-3n5nlj5apoa2o",
+      "timestamp": "2026-12-27T14:48:20.849Z",
+      "tracker": "lebanon-war-2026",
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander reut.rs/3WLSlvG",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5nlj5apoa2o",
+      "source": "bsky:reuters.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 33.9,
+        "lon": 35.9,
+        "place": "Lebanon",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261226221321-bsky-app-profile-aljazeera-com-post-3n5m2mi6rof24",
       "timestamp": "2026-12-26T22:13:21.482Z",
@@ -210,26 +230,6 @@
         "lat": 48.4,
         "lon": 31.2,
         "place": "Ukraine",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261224081459-bsky-app-profile-apnews-com-post-3n5fkwk67ir2j",
-      "timestamp": "2026-12-24T08:14:59.377Z",
-      "tracker": "pakistan-kp-emergency-2026",
-      "title": "At least 10 people were killed and several others wounded after a powerful bomb exploded as mourners gathered at a funeral in northwestern Pakistan, officials said. The bombing took place in the village of Qambar Khel in Khyber Pakhtunkhwa province, which borders Afghanistan. ",
-      "url": "https://bsky.app/profile/apnews.com/post/3n5fkwk67ir2j",
-      "source": "bsky:apnews.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 34.015,
-        "lon": 71.559,
-        "place": "Khyber Pakhtunkhwa",
         "method": "gazetteer"
       }
     }
