@@ -1,8 +1,82 @@
 {
   "version": 1,
-  "generated": "2026-12-28T10:39:51.772Z",
+  "generated": "2026-12-28T21:09:27.860Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261228210927-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027449-orang",
+      "timestamp": "2026-12-28T21:09:27.796Z",
+      "tracker": "usa-latam-interventions",
+      "title": "GDACS Orange drought alert · Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador: Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027449#orange",
+      "source": "gdacs",
+      "sourceTier": 1,
+      "score": 1,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "gdacs",
+      "scanType": "light",
+      "geo": {
+        "lat": 14.402,
+        "lon": -88.561,
+        "place": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
+        "method": "georss"
+      }
+    },
+    {
+      "id": "20261228210927-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027450-orang",
+      "timestamp": "2026-12-28T21:09:27.796Z",
+      "tracker": "horn-of-africa-drought",
+      "title": "GDACS Orange drought alert · Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda: Drought is on going in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450#orange",
+      "source": "gdacs",
+      "sourceTier": 1,
+      "score": 1,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "gdacs",
+      "scanType": "light",
+      "geo": {
+        "lat": 8.351,
+        "lon": 31.169,
+        "place": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+        "method": "georss"
+      }
+    },
+    {
+      "id": "20261228210927-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
+      "timestamp": "2026-12-28T21:09:27.777Z",
+      "tracker": "spacex-history",
+      "title": "Russian state TV anchor Solovyov called for Russia to conduct orbital nuclear strikes on SpaceX satellites, after Musk shut down Russian Starlink terminals.\n\nSolovyov seemed unbothered by the potential collateral damage to Russian satellites: \"We'll switch to carrier pigeons!\"",
+      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mduaw6luts25",
+      "source": "bsky:osinttechnical.bsky.social",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 61.5,
+        "lon": 105.3,
+        "place": "Russia",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20261228210927-bsky-app-profile-osinttechnical-bsky-social-post-3mexs3z5s2s",
+      "timestamp": "2026-12-28T21:09:27.775Z",
+      "tracker": "nato-airspace-incursions",
+      "title": "Footage of a Ukrainian Air Force F-16AM Fighting Falcon shooting down a Russian Shahed attack drone with an AIM-9L Sidewinder.",
+      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mexs3z5s2s2e",
+      "source": "bsky:osinttechnical.bsky.social",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light"
+    },
     {
       "id": "20261228103951-news-google-com-rss-articles-CBMixgFBVV95cUxQbVVkOEJIM1lSakh",
       "timestamp": "2026-12-28T10:39:51.588Z",
@@ -164,80 +238,6 @@
         "place": "Niger",
         "method": "gazetteer"
       }
-    },
-    {
-      "id": "20261226133305-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027450-orang",
-      "timestamp": "2026-12-26T13:33:05.553Z",
-      "tracker": "horn-of-africa-drought",
-      "title": "GDACS Orange drought alert · Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda: Drought is on going in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
-      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450#orange",
-      "source": "gdacs",
-      "sourceTier": 1,
-      "score": 1,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "gdacs",
-      "scanType": "light",
-      "geo": {
-        "lat": 8.351,
-        "lon": 31.169,
-        "place": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
-        "method": "georss"
-      }
-    },
-    {
-      "id": "20261226133305-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027449-orang",
-      "timestamp": "2026-12-26T13:33:05.552Z",
-      "tracker": "usa-latam-interventions",
-      "title": "GDACS Orange drought alert · Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador: Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
-      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027449#orange",
-      "source": "gdacs",
-      "sourceTier": 1,
-      "score": 1,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "gdacs",
-      "scanType": "light",
-      "geo": {
-        "lat": 14.402,
-        "lon": -88.561,
-        "place": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
-        "method": "georss"
-      }
-    },
-    {
-      "id": "20261226133305-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
-      "timestamp": "2026-12-26T13:33:05.543Z",
-      "tracker": "spacex-history",
-      "title": "Russian state TV anchor Solovyov called for Russia to conduct orbital nuclear strikes on SpaceX satellites, after Musk shut down Russian Starlink terminals.\n\nSolovyov seemed unbothered by the potential collateral damage to Russian satellites: \"We'll switch to carrier pigeons!\"",
-      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mduaw6luts25",
-      "source": "bsky:osinttechnical.bsky.social",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 61.5,
-        "lon": 105.3,
-        "place": "Russia",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261226133305-bsky-app-profile-osinttechnical-bsky-social-post-3mexs3z5s2s",
-      "timestamp": "2026-12-26T13:33:05.539Z",
-      "tracker": "nato-airspace-incursions",
-      "title": "Footage of a Ukrainian Air Force F-16AM Fighting Falcon shooting down a Russian Shahed attack drone with an AIM-9L Sidewinder.",
-      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mexs3z5s2s2e",
-      "source": "bsky:osinttechnical.bsky.social",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light"
     },
     {
       "id": "20261226133305-www-bbc-co-uk-news-articles-cm700e9dg8xwo-at-medium-RSS-at-c",
