@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-27T23:04:54.017Z",
+  "generated": "2026-12-28T02:50:52.482Z",
   "windowHours": 72,
   "entries": [
     {
@@ -252,26 +252,6 @@
       "decision": "update",
       "feedOrigin": "rss",
       "scanType": "light"
-    },
-    {
-      "id": "20261225005904-t-me-disclosetv-22449",
-      "timestamp": "2026-12-25T00:59:04.059Z",
-      "tracker": "germany",
-      "title": "NEW - Germany’s Bundestag has passed a law requiring internet providers to retain customers’ IP addresses for 3 months to help  investigate online crimes.  AfD parliamentary opposition group voted against it.  Read here:  https://www.disclose.tv/id/ahc0fkfrkz/    @disclosetv",
-      "url": "https://t.me/disclosetv/22449",
-      "source": "tg:disclosetv",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "telegram",
-      "scanType": "light",
-      "geo": {
-        "lat": 51.2,
-        "lon": 10.4,
-        "place": "Germany",
-        "method": "gazetteer"
-      }
     }
   ]
 }
