@@ -1,77 +1,71 @@
 {
-  "timestamp": "2026-09-28T21:05:19Z",
+  "timestamp": "2026-12-29T00:13:46Z",
   "status": "success",
   "trigger": "schedule",
   "pipeline": "nightly",
   "trackersResolved": [
-    "afghanistan-pakistan-war",
-    "bolivia-crisis-2026",
+    "argentina",
+    "battery-revolution",
     "bts",
-    "canada-wildfires-2026",
+    "cancer-breakthroughs",
     "ceuta-schengen-crisis",
-    "china-tech-revolution",
-    "colombia-earthquake-2026",
+    "covid-pandemic",
+    "drc-conflict",
     "ebola-outbreak",
     "ethiopia-conflict",
-    "global-recession-risk",
+    "european-union",
+    "gaza-war",
     "haiti-collapse",
     "hormuz-food-security-crisis",
+    "hungary-transition",
     "ice-history",
-    "india-youth-uprising",
-    "indonesia-flores-earthquake",
-    "kenya-genz-protests",
+    "iran-conflict",
+    "iran",
+    "israel-palestine",
+    "lebanon-war-2026",
     "libya-conflict",
     "mecca-defense-pact",
-    "mencho-cjng",
     "moldova-transnistria",
     "myanmar-civil-war",
-    "nato-airspace-incursions",
     "nato-us-tensions",
     "nicaragua-ortega-crisis",
+    "nigeria",
+    "north-korea",
     "october-7-attack",
-    "peace-processes",
-    "philippines-disasters-2026",
+    "pakistan-kp-emergency-2026",
+    "paraguay-pena-impeachment",
+    "pope-leo-health-crisis",
+    "quebec-independence",
+    "russia-biolab-incident-2026",
     "russian-fuel-crisis",
-    "sahel-insurgency",
+    "saudi-arabia",
     "sheinbaum-presidency",
-    "shield-of-the-americas",
-    "sinaloa-fragmentation",
     "somalia-conflict",
     "southeast-asia-escalation",
-    "sudan-conflict",
-    "super-el-nino-2026",
-    "taiwan-conflict",
-    "ukraine",
-    "us-cyclosporiasis-outbreak",
+    "trump-presidencies",
+    "turkey",
+    "ukraine-war",
+    "us-measles-resurgence",
     "usmca-trade-rupture",
-    "world-cup-2026"
+    "vera-rubin-lsst",
+    "world-cup-2026",
+    "yemen-conflict"
   ],
   "validation": {
     "jsonValid": true,
-    "schemaValid": false,
-    "errors": [
-      {
-        "tracker": "nicaragua-ortega-crisis",
-        "file": "timeline.json",
-        "field": "0.events.69.eventConfidence",
-        "message": "Invalid enum value. Expected 'verified' | 'official_claim' | 'disputed' | 'unverified', received 'reported'"
-      }
-    ],
-    "fixAgentInvoked": true,
-    "fixAgentResult": "success",
-    "errorsBeforeFix": 1,
-    "errorsAfterFix": 0
+    "schemaValid": true,
+    "errors": []
   },
   "inventory": {
     "afghanistan-pakistan-war": {
       "kpis": 20,
       "timeline": 10,
-      "mapPoints": 140,
-      "mapLines": 112,
+      "mapPoints": 142,
+      "mapLines": 114,
       "claims": 32,
       "political": 25,
       "casualties": 16,
-      "events": 146
+      "events": 154
     },
     "ai-for-good": {
       "kpis": 14,
@@ -81,7 +75,7 @@
       "claims": 19,
       "political": 17,
       "casualties": 0,
-      "events": 54
+      "events": 55
     },
     "amlo-presidency": {
       "kpis": 12,
@@ -91,17 +85,17 @@
       "claims": 27,
       "political": 30,
       "casualties": 0,
-      "events": 15
+      "events": 16
     },
     "argentina": {
-      "kpis": 15,
+      "kpis": 16,
       "timeline": 11,
       "mapPoints": 35,
       "mapLines": 0,
       "claims": 28,
       "political": 31,
       "casualties": 8,
-      "events": 43
+      "events": 54
     },
     "artemis-2": {
       "kpis": 12,
@@ -111,7 +105,7 @@
       "claims": 16,
       "political": 24,
       "casualties": 0,
-      "events": 95
+      "events": 102
     },
     "ayotzinapa": {
       "kpis": 9,
@@ -121,7 +115,7 @@
       "claims": 15,
       "political": 23,
       "casualties": 7,
-      "events": 23
+      "events": 25
     },
     "bad-bunny": {
       "kpis": 17,
@@ -131,17 +125,17 @@
       "claims": 0,
       "political": 23,
       "casualties": 0,
-      "events": 86
+      "events": 87
     },
     "battery-revolution": {
       "kpis": 9,
       "timeline": 6,
-      "mapPoints": 38,
+      "mapPoints": 39,
       "mapLines": 0,
       "claims": 15,
       "political": 15,
       "casualties": 0,
-      "events": 58
+      "events": 67
     },
     "bolivia-crisis-2026": {
       "kpis": 13,
@@ -161,7 +155,7 @@
       "claims": 23,
       "political": 26,
       "casualties": 9,
-      "events": 19
+      "events": 43
     },
     "brics": {
       "kpis": 10,
@@ -181,7 +175,7 @@
       "claims": 0,
       "political": 7,
       "casualties": 0,
-      "events": 124
+      "events": 141
     },
     "calderon-presidency": {
       "kpis": 10,
@@ -211,7 +205,7 @@
       "claims": 19,
       "political": 20,
       "casualties": 0,
-      "events": 48
+      "events": 58
     },
     "cdmx": {
       "kpis": 8,
@@ -221,7 +215,7 @@
       "claims": 18,
       "political": 23,
       "casualties": 11,
-      "events": 71
+      "events": 76
     },
     "ceuta-schengen-crisis": {
       "kpis": 20,
@@ -231,7 +225,7 @@
       "claims": 23,
       "political": 33,
       "casualties": 18,
-      "events": 22
+      "events": 29
     },
     "chernobyl-disaster": {
       "kpis": 12,
@@ -251,7 +245,7 @@
       "claims": 27,
       "political": 25,
       "casualties": 12,
-      "events": 20
+      "events": 21
     },
     "chile": {
       "kpis": 8,
@@ -261,7 +255,7 @@
       "claims": 20,
       "political": 26,
       "casualties": 10,
-      "events": 62
+      "events": 69
     },
     "china-tech-revolution": {
       "kpis": 65,
@@ -271,7 +265,7 @@
       "claims": 29,
       "political": 29,
       "casualties": 0,
-      "events": 117
+      "events": 123
     },
     "china": {
       "kpis": 8,
@@ -281,17 +275,17 @@
       "claims": 31,
       "political": 31,
       "casualties": 10,
-      "events": 27
+      "events": 43
     },
     "climate-solutions": {
       "kpis": 18,
       "timeline": 5,
-      "mapPoints": 47,
+      "mapPoints": 48,
       "mapLines": 0,
       "claims": 15,
       "political": 17,
       "casualties": 0,
-      "events": 60
+      "events": 61
     },
     "colombia-earthquake-2026": {
       "kpis": 10,
@@ -306,12 +300,12 @@
     "colombia": {
       "kpis": 15,
       "timeline": 14,
-      "mapPoints": 39,
+      "mapPoints": 40,
       "mapLines": 0,
       "claims": 27,
       "political": 29,
       "casualties": 14,
-      "events": 58
+      "events": 66
     },
     "covid-pandemic": {
       "kpis": 12,
@@ -326,12 +320,12 @@
     "crispr-gene-therapy": {
       "kpis": 11,
       "timeline": 6,
-      "mapPoints": 35,
+      "mapPoints": 36,
       "mapLines": 0,
       "claims": 16,
       "political": 16,
       "casualties": 0,
-      "events": 46
+      "events": 53
     },
     "cuba-crises": {
       "kpis": 16,
@@ -341,7 +335,7 @@
       "claims": 26,
       "political": 23,
       "casualties": 0,
-      "events": 33
+      "events": 38
     },
     "culiacanazo": {
       "kpis": 12,
@@ -361,7 +355,7 @@
       "claims": 15,
       "political": 17,
       "casualties": 0,
-      "events": 61
+      "events": 62
     },
     "drc-conflict": {
       "kpis": 9,
@@ -371,17 +365,17 @@
       "claims": 29,
       "political": 24,
       "casualties": 24,
-      "events": 35
+      "events": 39
     },
     "ebola-outbreak": {
       "kpis": 9,
       "timeline": 5,
-      "mapPoints": 41,
+      "mapPoints": 43,
       "mapLines": 0,
       "claims": 17,
       "political": 24,
       "casualties": 10,
-      "events": 89
+      "events": 125
     },
     "ecuador-narco-conflict": {
       "kpis": 12,
@@ -391,7 +385,7 @@
       "claims": 18,
       "political": 17,
       "casualties": 20,
-      "events": 0
+      "events": 2
     },
     "egypt": {
       "kpis": 11,
@@ -401,7 +395,7 @@
       "claims": 17,
       "political": 23,
       "casualties": 11,
-      "events": 62
+      "events": 67
     },
     "ethiopia-conflict": {
       "kpis": 14,
@@ -411,7 +405,7 @@
       "claims": 16,
       "political": 15,
       "casualties": 16,
-      "events": 15
+      "events": 27
     },
     "europe-climate-crisis-2026": {
       "kpis": 9,
@@ -441,7 +435,7 @@
       "claims": 18,
       "political": 23,
       "casualties": 0,
-      "events": 66
+      "events": 71
     },
     "fox-presidency": {
       "kpis": 10,
@@ -461,7 +455,7 @@
       "claims": 21,
       "political": 21,
       "casualties": 0,
-      "events": 59
+      "events": 91
     },
     "fukushima-disaster": {
       "kpis": 9,
@@ -471,7 +465,7 @@
       "claims": 15,
       "political": 16,
       "casualties": 6,
-      "events": 14
+      "events": 17
     },
     "fusion-energy": {
       "kpis": 16,
@@ -481,17 +475,17 @@
       "claims": 16,
       "political": 20,
       "casualties": 0,
-      "events": 44
+      "events": 46
     },
     "gaza-war": {
       "kpis": 12,
       "timeline": 8,
-      "mapPoints": 214,
+      "mapPoints": 217,
       "mapLines": 192,
       "claims": 33,
       "political": 36,
       "casualties": 16,
-      "events": 141
+      "events": 189
     },
     "georgia-crisis": {
       "kpis": 8,
@@ -511,7 +505,7 @@
       "claims": 26,
       "political": 22,
       "casualties": 8,
-      "events": 49
+      "events": 51
     },
     "global-recession-risk": {
       "kpis": 15,
@@ -521,27 +515,37 @@
       "claims": 23,
       "political": 19,
       "casualties": 0,
-      "events": 151
+      "events": 172
     },
     "haiti-collapse": {
       "kpis": 10,
       "timeline": 9,
-      "mapPoints": 65,
+      "mapPoints": 66,
       "mapLines": 0,
       "claims": 25,
       "political": 24,
       "casualties": 26,
-      "events": 119
+      "events": 132
     },
     "hormuz-food-security-crisis": {
       "kpis": 12,
       "timeline": 4,
-      "mapPoints": 30,
+      "mapPoints": 35,
       "mapLines": 0,
       "claims": 17,
       "political": 32,
       "casualties": 0,
-      "events": 42
+      "events": 89
+    },
+    "horn-of-africa-drought": {
+      "kpis": 8,
+      "timeline": 2,
+      "mapPoints": 14,
+      "mapLines": 0,
+      "claims": 5,
+      "political": 8,
+      "casualties": 2,
+      "events": 0
     },
     "hungary-transition": {
       "kpis": 8,
@@ -551,17 +555,17 @@
       "claims": 21,
       "political": 27,
       "casualties": 0,
-      "events": 70
+      "events": 79
     },
     "ice-history": {
       "kpis": 23,
       "timeline": 5,
-      "mapPoints": 109,
+      "mapPoints": 110,
       "mapLines": 0,
       "claims": 35,
       "political": 25,
       "casualties": 11,
-      "events": 136
+      "events": 149
     },
     "india-pakistan-conflict": {
       "kpis": 13,
@@ -571,17 +575,17 @@
       "claims": 31,
       "political": 36,
       "casualties": 17,
-      "events": 126
+      "events": 131
     },
     "india-youth-uprising": {
       "kpis": 22,
       "timeline": 8,
-      "mapPoints": 47,
+      "mapPoints": 48,
       "mapLines": 0,
       "claims": 27,
       "political": 28,
       "casualties": 15,
-      "events": 7
+      "events": 22
     },
     "india": {
       "kpis": 10,
@@ -591,11 +595,11 @@
       "claims": 25,
       "political": 26,
       "casualties": 18,
-      "events": 20
+      "events": 26
     },
     "indonesia-flores-earthquake": {
       "kpis": 12,
-      "timeline": 22,
+      "timeline": 24,
       "mapPoints": 42,
       "mapLines": 0,
       "claims": 25,
@@ -611,17 +615,17 @@
       "claims": 20,
       "political": 21,
       "casualties": 12,
-      "events": 21
+      "events": 25
     },
     "iran-conflict": {
       "kpis": 10,
       "timeline": 5,
-      "mapPoints": 306,
-      "mapLines": 358,
+      "mapPoints": 308,
+      "mapLines": 359,
       "claims": 80,
       "political": 108,
       "casualties": 19,
-      "events": 264
+      "events": 316
     },
     "iran": {
       "kpis": 12,
@@ -631,7 +635,7 @@
       "claims": 26,
       "political": 33,
       "casualties": 16,
-      "events": 74
+      "events": 85
     },
     "iraq": {
       "kpis": 8,
@@ -641,27 +645,27 @@
       "claims": 15,
       "political": 16,
       "casualties": 10,
-      "events": 39
+      "events": 41
     },
     "israel-palestine": {
       "kpis": 11,
       "timeline": 8,
-      "mapPoints": 151,
+      "mapPoints": 154,
       "mapLines": 168,
       "claims": 26,
       "political": 35,
       "casualties": 16,
-      "events": 171
+      "events": 223
     },
     "israel": {
       "kpis": 6,
       "timeline": 10,
-      "mapPoints": 35,
+      "mapPoints": 36,
       "mapLines": 0,
       "claims": 22,
       "political": 21,
       "casualties": 0,
-      "events": 2
+      "events": 5
     },
     "japan": {
       "kpis": 10,
@@ -671,7 +675,7 @@
       "claims": 17,
       "political": 20,
       "casualties": 0,
-      "events": 29
+      "events": 31
     },
     "kenya-genz-protests": {
       "kpis": 13,
@@ -681,7 +685,17 @@
       "claims": 26,
       "political": 24,
       "casualties": 12,
-      "events": 0
+      "events": 1
+    },
+    "lebanon-war-2026": {
+      "kpis": 8,
+      "timeline": 5,
+      "mapPoints": 34,
+      "mapLines": 20,
+      "claims": 15,
+      "political": 15,
+      "casualties": 10,
+      "events": 22
     },
     "lebanon": {
       "kpis": 10,
@@ -691,7 +705,7 @@
       "claims": 22,
       "political": 21,
       "casualties": 16,
-      "events": 82
+      "events": 92
     },
     "libya-conflict": {
       "kpis": 13,
@@ -701,7 +715,7 @@
       "claims": 14,
       "political": 19,
       "casualties": 5,
-      "events": 29
+      "events": 34
     },
     "mecca-defense-pact": {
       "kpis": 10,
@@ -711,17 +725,17 @@
       "claims": 23,
       "political": 32,
       "casualties": 0,
-      "events": 3
+      "events": 27
     },
     "mencho-cjng": {
       "kpis": 9,
       "timeline": 4,
-      "mapPoints": 74,
+      "mapPoints": 76,
       "mapLines": 0,
       "claims": 25,
       "political": 42,
       "casualties": 19,
-      "events": 123
+      "events": 126
     },
     "mexico-us-conflict": {
       "kpis": 12,
@@ -741,7 +755,7 @@
       "claims": 20,
       "political": 25,
       "casualties": 16,
-      "events": 61
+      "events": 66
     },
     "mh17-shootdown": {
       "kpis": 8,
@@ -756,12 +770,12 @@
     "moldova-transnistria": {
       "kpis": 13,
       "timeline": 5,
-      "mapPoints": 45,
+      "mapPoints": 48,
       "mapLines": 26,
       "claims": 20,
       "political": 24,
       "casualties": 0,
-      "events": 0
+      "events": 2
     },
     "mrna-revolution": {
       "kpis": 12,
@@ -771,7 +785,7 @@
       "claims": 16,
       "political": 13,
       "casualties": 0,
-      "events": 24
+      "events": 30
     },
     "mx-political-history": {
       "kpis": 12,
@@ -781,27 +795,27 @@
       "claims": 22,
       "political": 28,
       "casualties": 0,
-      "events": 25
+      "events": 27
     },
     "myanmar-civil-war": {
       "kpis": 8,
       "timeline": 7,
-      "mapPoints": 186,
+      "mapPoints": 187,
       "mapLines": 175,
       "claims": 20,
       "political": 27,
       "casualties": 15,
-      "events": 148
+      "events": 153
     },
     "nato-airspace-incursions": {
       "kpis": 8,
       "timeline": 1,
-      "mapPoints": 52,
+      "mapPoints": 53,
       "mapLines": 36,
       "claims": 20,
       "political": 27,
       "casualties": 0,
-      "events": 5
+      "events": 16
     },
     "nato-us-tensions": {
       "kpis": 24,
@@ -811,7 +825,17 @@
       "claims": 27,
       "political": 29,
       "casualties": 0,
-      "events": 134
+      "events": 140
+    },
+    "nepal-china-flash-floods": {
+      "kpis": 8,
+      "timeline": 5,
+      "mapPoints": 20,
+      "mapLines": 0,
+      "claims": 12,
+      "political": 13,
+      "casualties": 7,
+      "events": 0
     },
     "nicaragua-ortega-crisis": {
       "kpis": 11,
@@ -831,17 +855,17 @@
       "claims": 21,
       "political": 23,
       "casualties": 18,
-      "events": 56
+      "events": 65
     },
     "north-korea": {
       "kpis": 12,
       "timeline": 6,
       "mapPoints": 36,
-      "mapLines": 10,
+      "mapLines": 11,
       "claims": 24,
       "political": 23,
       "casualties": 11,
-      "events": 71
+      "events": 99
     },
     "ocean-cleanup": {
       "kpis": 11,
@@ -851,7 +875,7 @@
       "claims": 12,
       "political": 13,
       "casualties": 0,
-      "events": 50
+      "events": 51
     },
     "october-7-attack": {
       "kpis": 8,
@@ -861,7 +885,17 @@
       "claims": 19,
       "political": 52,
       "casualties": 12,
-      "events": 140
+      "events": 148
+    },
+    "pakistan-kp-emergency-2026": {
+      "kpis": 6,
+      "timeline": 3,
+      "mapPoints": 9,
+      "mapLines": 0,
+      "claims": 5,
+      "political": 6,
+      "casualties": 0,
+      "events": 13
     },
     "pakistan": {
       "kpis": 9,
@@ -871,7 +905,17 @@
       "claims": 21,
       "political": 20,
       "casualties": 14,
-      "events": 33
+      "events": 35
+    },
+    "paraguay-pena-impeachment": {
+      "kpis": 5,
+      "timeline": 3,
+      "mapPoints": 6,
+      "mapLines": 0,
+      "claims": 5,
+      "political": 7,
+      "casualties": 0,
+      "events": 6
     },
     "peace-processes": {
       "kpis": 8,
@@ -881,7 +925,7 @@
       "claims": 18,
       "political": 38,
       "casualties": 0,
-      "events": 131
+      "events": 144
     },
     "pena-nieto-presidency": {
       "kpis": 12,
@@ -891,7 +935,7 @@
       "claims": 21,
       "political": 22,
       "casualties": 0,
-      "events": 24
+      "events": 25
     },
     "peru": {
       "kpis": 10,
@@ -901,7 +945,7 @@
       "claims": 26,
       "political": 34,
       "casualties": 10,
-      "events": 25
+      "events": 29
     },
     "philippines-disasters-2026": {
       "kpis": 8,
@@ -911,7 +955,27 @@
       "claims": 16,
       "political": 15,
       "casualties": 15,
-      "events": 0
+      "events": 2
+    },
+    "poland-political-crisis": {
+      "kpis": 5,
+      "timeline": 2,
+      "mapPoints": 6,
+      "mapLines": 0,
+      "claims": 5,
+      "political": 5,
+      "casualties": 0,
+      "events": 6
+    },
+    "pope-leo-health-crisis": {
+      "kpis": 5,
+      "timeline": 1,
+      "mapPoints": 6,
+      "mapLines": 0,
+      "claims": 5,
+      "political": 5,
+      "casualties": 0,
+      "events": 14
     },
     "quantum-theory": {
       "kpis": 10,
@@ -921,7 +985,17 @@
       "claims": 21,
       "political": 24,
       "casualties": 0,
-      "events": 19
+      "events": 22
+    },
+    "quebec-independence": {
+      "kpis": 4,
+      "timeline": 0,
+      "mapPoints": 3,
+      "mapLines": 0,
+      "claims": 1,
+      "political": 1,
+      "casualties": 0,
+      "events": 7
     },
     "reforestation": {
       "kpis": 10,
@@ -931,7 +1005,17 @@
       "claims": 15,
       "political": 16,
       "casualties": 0,
-      "events": 42
+      "events": 44
+    },
+    "russia-biolab-incident-2026": {
+      "kpis": 3,
+      "timeline": 0,
+      "mapPoints": 1,
+      "mapLines": 0,
+      "claims": 2,
+      "political": 3,
+      "casualties": 0,
+      "events": 5
     },
     "russia": {
       "kpis": 8,
@@ -941,7 +1025,7 @@
       "claims": 32,
       "political": 31,
       "casualties": 10,
-      "events": 36
+      "events": 64
     },
     "russian-fuel-crisis": {
       "kpis": 18,
@@ -951,27 +1035,27 @@
       "claims": 17,
       "political": 25,
       "casualties": 0,
-      "events": 31
+      "events": 46
     },
     "sahel-insurgency": {
       "kpis": 75,
       "timeline": 7,
-      "mapPoints": 114,
+      "mapPoints": 115,
       "mapLines": 82,
       "claims": 37,
       "political": 28,
       "casualties": 49,
-      "events": 113
+      "events": 116
     },
     "saudi-arabia": {
       "kpis": 10,
       "timeline": 7,
-      "mapPoints": 38,
+      "mapPoints": 41,
       "mapLines": 0,
       "claims": 19,
       "political": 16,
       "casualties": 0,
-      "events": 53
+      "events": 66
     },
     "september-11": {
       "kpis": 9,
@@ -981,7 +1065,7 @@
       "claims": 21,
       "political": 18,
       "casualties": 10,
-      "events": 17
+      "events": 18
     },
     "sheinbaum-presidency": {
       "kpis": 14,
@@ -991,12 +1075,12 @@
       "claims": 22,
       "political": 43,
       "casualties": 0,
-      "events": 143
+      "events": 164
     },
     "shield-of-the-americas": {
       "kpis": 14,
       "timeline": 5,
-      "mapPoints": 28,
+      "mapPoints": 29,
       "mapLines": 0,
       "claims": 22,
       "political": 19,
@@ -1011,17 +1095,17 @@
       "claims": 17,
       "political": 26,
       "casualties": 28,
-      "events": 141
+      "events": 152
     },
     "somalia-conflict": {
       "kpis": 9,
       "timeline": 6,
-      "mapPoints": 98,
+      "mapPoints": 100,
       "mapLines": 64,
       "claims": 26,
       "political": 23,
       "casualties": 24,
-      "events": 143
+      "events": 154
     },
     "south-africa": {
       "kpis": 8,
@@ -1031,7 +1115,7 @@
       "claims": 15,
       "political": 20,
       "casualties": 10,
-      "events": 28
+      "events": 34
     },
     "south-korea": {
       "kpis": 10,
@@ -1041,17 +1125,17 @@
       "claims": 16,
       "political": 21,
       "casualties": 10,
-      "events": 47
+      "events": 55
     },
     "southeast-asia-escalation": {
       "kpis": 25,
       "timeline": 7,
-      "mapPoints": 123,
+      "mapPoints": 124,
       "mapLines": 82,
       "claims": 34,
       "political": 49,
       "casualties": 10,
-      "events": 134
+      "events": 151
     },
     "spacex-history": {
       "kpis": 10,
@@ -1061,7 +1145,7 @@
       "claims": 23,
       "political": 15,
       "casualties": 0,
-      "events": 131
+      "events": 144
     },
     "species-recovery": {
       "kpis": 9,
@@ -1071,17 +1155,17 @@
       "claims": 12,
       "political": 12,
       "casualties": 0,
-      "events": 12
+      "events": 14
     },
     "sudan-conflict": {
       "kpis": 16,
       "timeline": 6,
-      "mapPoints": 136,
-      "mapLines": 145,
+      "mapPoints": 139,
+      "mapLines": 147,
       "claims": 30,
       "political": 26,
       "casualties": 14,
-      "events": 166
+      "events": 187
     },
     "super-el-nino-2026": {
       "kpis": 16,
@@ -1091,17 +1175,17 @@
       "claims": 16,
       "political": 25,
       "casualties": 12,
-      "events": 40
+      "events": 52
     },
     "syria": {
       "kpis": 14,
       "timeline": 8,
-      "mapPoints": 47,
+      "mapPoints": 48,
       "mapLines": 14,
       "claims": 21,
       "political": 24,
       "casualties": 13,
-      "events": 65
+      "events": 69
     },
     "taiwan-conflict": {
       "kpis": 12,
@@ -1111,7 +1195,7 @@
       "claims": 23,
       "political": 31,
       "casualties": 8,
-      "events": 145
+      "events": 157
     },
     "thailand-cambodia-border-war": {
       "kpis": 9,
@@ -1121,7 +1205,7 @@
       "claims": 19,
       "political": 21,
       "casualties": 12,
-      "events": 25
+      "events": 29
     },
     "tlatelolco-1968": {
       "kpis": 8,
@@ -1136,12 +1220,12 @@
     "trump-presidencies": {
       "kpis": 18,
       "timeline": 8,
-      "mapPoints": 111,
+      "mapPoints": 112,
       "mapLines": 0,
       "claims": 54,
       "political": 39,
       "casualties": 0,
-      "events": 153
+      "events": 201
     },
     "turkey": {
       "kpis": 8,
@@ -1151,7 +1235,7 @@
       "claims": 27,
       "political": 26,
       "casualties": 10,
-      "events": 54
+      "events": 63
     },
     "uap-disclosure": {
       "kpis": 9,
@@ -1161,27 +1245,27 @@
       "claims": 9,
       "political": 18,
       "casualties": 0,
-      "events": 51
+      "events": 52
     },
     "ukraine-war": {
       "kpis": 8,
       "timeline": 8,
-      "mapPoints": 171,
-      "mapLines": 221,
+      "mapPoints": 177,
+      "mapLines": 224,
       "claims": 28,
       "political": 29,
       "casualties": 15,
-      "events": 137
+      "events": 202
     },
     "ukraine": {
       "kpis": 8,
       "timeline": 13,
-      "mapPoints": 155,
-      "mapLines": 175,
+      "mapPoints": 159,
+      "mapLines": 181,
       "claims": 30,
       "political": 30,
       "casualties": 15,
-      "events": 115
+      "events": 153
     },
     "united-kingdom": {
       "kpis": 8,
@@ -1191,7 +1275,7 @@
       "claims": 23,
       "political": 28,
       "casualties": 0,
-      "events": 46
+      "events": 50
     },
     "united-states": {
       "kpis": 20,
@@ -1201,7 +1285,7 @@
       "claims": 22,
       "political": 28,
       "casualties": 15,
-      "events": 68
+      "events": 88
     },
     "us-cyclosporiasis-outbreak": {
       "kpis": 12,
@@ -1216,12 +1300,12 @@
     "us-measles-resurgence": {
       "kpis": 8,
       "timeline": 2,
-      "mapPoints": 26,
+      "mapPoints": 27,
       "mapLines": 0,
       "claims": 18,
       "political": 23,
       "casualties": 11,
-      "events": 3
+      "events": 12
     },
     "usa-latam-interventions": {
       "kpis": 21,
@@ -1231,7 +1315,7 @@
       "claims": 35,
       "political": 33,
       "casualties": 19,
-      "events": 24
+      "events": 27
     },
     "usmca-trade-rupture": {
       "kpis": 14,
@@ -1241,7 +1325,7 @@
       "claims": 24,
       "political": 33,
       "casualties": 0,
-      "events": 8
+      "events": 14
     },
     "venezuela-earthquake-2026": {
       "kpis": 8,
@@ -1261,7 +1345,7 @@
       "claims": 29,
       "political": 21,
       "casualties": 13,
-      "events": 54
+      "events": 60
     },
     "vera-rubin-lsst": {
       "kpis": 8,
@@ -1271,7 +1355,7 @@
       "claims": 12,
       "political": 12,
       "casualties": 0,
-      "events": 0
+      "events": 5
     },
     "world-cup-2026": {
       "kpis": 23,
@@ -1281,7 +1365,7 @@
       "claims": 15,
       "political": 38,
       "casualties": 0,
-      "events": 128
+      "events": 137
     },
     "world-war-1": {
       "kpis": 12,
@@ -1301,17 +1385,17 @@
       "claims": 29,
       "political": 25,
       "casualties": 20,
-      "events": 28
+      "events": 31
     },
     "yemen-conflict": {
       "kpis": 17,
       "timeline": 4,
-      "mapPoints": 26,
-      "mapLines": 26,
+      "mapPoints": 39,
+      "mapLines": 38,
       "claims": 15,
       "political": 19,
       "casualties": 17,
-      "events": 11
+      "events": 72
     }
   }
 }
