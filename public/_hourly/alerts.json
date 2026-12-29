@@ -1,8 +1,36 @@
 {
   "version": 1,
-  "generated": "2026-12-29T11:40:36.651Z",
+  "generated": "2026-12-29T19:08:28.218Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261229190828-bsky-app-profile-theintercept-com-post-3n5sy3z7rei2w",
+      "timestamp": "2026-12-29T19:08:28.133Z",
+      "tracker": "israel-palestine",
+      "title": "Sanctions on Israeli settlements in the occupied West Bank have shown early signs of success. The Eisenkot government presents a new test.",
+      "url": "https://bsky.app/profile/theintercept.com/post/3n5sy3z7rei2w",
+      "source": "bsky:theintercept.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light"
+    },
+    {
+      "id": "20261229190828-news-google-com-rss-articles-CBMimAFBVV95cUxNbmJzZkZjM3JUemQ",
+      "timestamp": "2026-12-29T19:08:28.108Z",
+      "tracker": "pope-leo-health-crisis",
+      "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household - AP News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmJzZkZjM3JUemQ4YndwOXp1ZE5nanNScFdhcEVFdEcwMGFrWFktcEZwWXhWQUNoUzZFNjVIdUtTcXZGYmNvWktNTTBtbmxYbmt6YzdqR2ZTcnQtRzJFdDFtejFRdmQyeDFES01tcFBMcGZKMmp5Zk1fVW1EUVdfUGsyMHhZMWY3N2NvbkNfazJUdWtUeXNYOA?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light"
+    },
     {
       "id": "20261229114036-bsky-app-profile-apnews-com-post-3n5sjya5r7e2o",
       "timestamp": "2026-12-29T11:40:36.522Z",
@@ -218,60 +246,6 @@
       "decision": "update",
       "feedOrigin": "bluesky",
       "scanType": "light"
-    },
-    {
-      "id": "20261226182303-bsky-app-profile-theintercept-com-post-3n5lgo2zqrz2l",
-      "timestamp": "2026-12-26T18:23:03.186Z",
-      "tracker": "spacex-history",
-      "title": "The beneficiaries have included OpenAI, Elon Musk’s SpaceX, and the client for the data center in Alabama, a Silicon Valley firm called Lambda that sells AI cloud computing it describes as “superintelligence.”",
-      "url": "https://bsky.app/profile/theintercept.com/post/3n5lgo2zqrz2l",
-      "source": "bsky:theintercept.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light"
-    },
-    {
-      "id": "20261226182303-news-google-com-rss-articles-CBMisgFBVV95cUxPckxPTkJlUkJHSGw",
-      "timestamp": "2026-12-26T18:23:03.157Z",
-      "tracker": "nigeria",
-      "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
-      "source": "google-news-en",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
-      "scanType": "light",
-      "geo": {
-        "lat": 13.9,
-        "lon": 7.8,
-        "place": "Niger",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261226133305-www-bbc-co-uk-news-articles-cm700e9dg8xwo-at-medium-RSS-at-c",
-      "timestamp": "2026-12-26T13:33:05.491Z",
-      "tracker": "nigeria",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
-      "scanType": "light",
-      "geo": {
-        "lat": 13.9,
-        "lon": 7.8,
-        "place": "Niger",
-        "method": "gazetteer"
-      }
     }
   ]
 }
