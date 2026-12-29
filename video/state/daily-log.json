@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-29",
+    "renderedAt": "2026-12-29T05:51:38.783Z",
+    "mode": "breaking",
+    "items": [
+      {
+        "slug": "iran-conflict",
+        "name": "Iran Conflict",
+        "icon": "⚔️",
+        "headline": "Bahrain Accuses Iran of Attacking Its Territory to Settle Score With US; Saudi Arabia Joins Condemnation",
+        "kpiLabel": "DAYS OF CONFLICT",
+        "kpiValue": 210,
+        "kpiPrefix": "",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "Al Jazeera",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0ce611ecb4-1796007441.jpg?resize=1920%2C1440"
+      },
+      {
+        "slug": "ukraine-war",
+        "name": "Ukraine War",
+        "icon": "🇺🇦",
+        "headline": "Russia Hammers Kyiv in Daylight Strikes, Killing at Least Four at a Shopping Centre",
+        "kpiLabel": "RUSSIAN MILITARY CASUALTIES",
+        "kpiValue": 1.526,
+        "kpiPrefix": "~",
+        "kpiSuffix": "M+",
+        "sourceTier": 2,
+        "sourceLabel": "Ukrainian General Staff",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26337383357528-1796295972.jpg?resize=1920%2C1440"
+      },
+      {
+        "slug": "us-measles-resurgence",
+        "name": "US Measles",
+        "icon": "🦠",
+        "headline": "PAHO formally strips US of measles elimination status; 5,412 cases in 2026",
+        "kpiLabel": "2026 CONFIRMED MEASLES CASES (US)",
+        "kpiValue": 5412,
+        "kpiPrefix": "",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "CDC national measles dashboard via Contagion Live, Nov 13, 2026 update (data through Nov 12)",
+        "thumbnailUrl": "https://cdn.abcotvs.com/dip/images/20048253_111726-wpvi-su-measles-elimination-status-12p-vo-video-vid.jpg"
+      }
+    ],
+    "file": "video/output/watchboard-2026-12-29.mp4",
+    "fileSizeMb": 12.9,
+    "narratedFile": null,
+    "narratedSizeMb": null,
+    "runId": "52459451578"
+  },
+  {
     "date": "2026-12-28",
     "renderedAt": "2026-12-28T04:41:10.067Z",
     "mode": "breaking",
