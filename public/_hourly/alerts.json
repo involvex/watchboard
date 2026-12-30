@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-30T07:17:08.262Z",
+  "generated": "2026-12-30T15:23:42.892Z",
   "windowHours": 72,
   "entries": [
     {
@@ -264,26 +264,6 @@
         "lat": 48.4,
         "lon": 31.2,
         "place": "Ukraine",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261227144820-bsky-app-profile-reuters-com-post-3n5nlj5apoa2o",
-      "timestamp": "2026-12-27T14:48:20.849Z",
-      "tracker": "lebanon-war-2026",
-      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander reut.rs/3WLSlvG",
-      "url": "https://bsky.app/profile/reuters.com/post/3n5nlj5apoa2o",
-      "source": "bsky:reuters.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 33.9,
-        "lon": 35.9,
-        "place": "Lebanon",
         "method": "gazetteer"
       }
     }
