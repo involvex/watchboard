@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2026-12-30T00:33:47.166Z",
+  "generated": "2026-12-30T07:17:08.262Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261230071708-bsky-app-profile-aljazeera-com-post-3n5udiaiqxv2g",
+      "timestamp": "2026-12-30T07:17:08.181Z",
+      "tracker": "yemen-conflict",
+      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports https://aje.news/z5vosx",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5udiaiqxv2g",
+      "source": "bsky:aljazeera.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 15.6,
+        "lon": 48.5,
+        "place": "Yemen",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261230003347-t-me-insiderpaper-46764",
       "timestamp": "2026-12-30T00:33:47.069Z",
