@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastPruned": "2026-12-31T01:56:42.236Z",
+  "lastPruned": "2026-12-31T08:53:06.633Z",
   "entries": [
     {
       "timestamp": "2026-12-21T00:51:58.935Z",
@@ -61288,6 +61288,1177 @@
       "decision": "discard",
       "reason": "matched bolivia-crisis-2026 on a single token — no substance (score 0.28)",
       "confidence": 0.2833333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.581Z",
+      "candidate": {
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2026-12-31T08:53:04.534Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched global-recession-risk on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.582Z",
+      "candidate": {
+        "title": "Dozens feared dead after avalanche buries Kashmir village",
+        "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2026-12-31T08:53:04.534Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched india-pakistan-conflict on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.585Z",
+      "candidate": {
+        "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2026-12-31T08:53:04.534Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched lebanon-war-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.586Z",
+      "candidate": {
+        "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2026-12-31T08:53:04.534Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched kenya-genz-protests on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.587Z",
+      "candidate": {
+        "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+        "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2026-12-31T08:53:04.534Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 12.9,
+          "lon": 30.2,
+          "place": "Sudan",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched bolivia-crisis-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.588Z",
+      "candidate": {
+        "title": "US-Cuba strikes latest: Cuban president says ‘will not kneel before empire’ and calls drone threat ‘ridiculous’ - The Independent",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZzRfbG5COUkzVzNZTGo3UWlEa2FRRWFCcDd3T01GUk9neWlfeHRabzdlLXpuM1R6QWY1dmxTZ1AzNDNUX2l6X0lwOFhGdkwxLUp3YnVjTzBPbnVadzZfU2hJSi02bFdRNEZ4eHpNRXFmbzBpaFBCVFloWXN2eW9yVEgzejBrc2hZeTQxYTVkLVJheFBJbGc0LUp6WGdNUERqdmdldE95OThlMFMzN0pVVTFn?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": "cuba-crises",
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 21.5,
+          "lon": -77.8,
+          "place": "Cuba",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.63)",
+      "confidence": 0.6333333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.589Z",
+      "candidate": {
+        "title": "Trump Weighs New Round of Major Strikes Against Iran - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 31.32,
+          "lon": 48.67,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.590Z",
+      "candidate": {
+        "title": "Special meeting to speed up Trump’s construction projects can proceed, judge rules - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWDY4Q2ZKYXprOUNheVV4VVZ3WC15S1RHTmhiMktlQzJCbHptVTFlWmg0aklZV0FObmtUV2NmM2QyR0FIQ21xVV84S21BenBTM0p4MTRubkpjYVhMREthVGVsQ3NsdlgtXzhMSEpWeUg0TVZKbjUtcW9NR1FQTGQyMUl6Rks3UlFzR3FWeVFPa0F5SV9uTUtPNFM4UUROUGJrbThBUGN6ZmVCRExtSnR5YWhKNk9naFRCam5tdEJGMC0tYzg?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched cuba-crises on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.594Z",
+      "candidate": {
+        "title": "What makes this week's storms in California so powerful and dangerous - PBS",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUcxU0tTNEJVOFR0akQ2SlEzczhlSjJBWmxueE1tYzFBVkVvM2JIN1VzUE9wYW1tRHp4YlB3R0cxd0ZDSEpqdVJQUjJKNkU5OHpvNGNFakNEZHRLTnVrLUVTRWpvVDNXbFAtYkhrR29EU1BDUU9jLXFUNnUzX0tNX3ZqZVh5UGRFa1ljbTFwWU9WVFdCNVk1Q1hJeVp1QkRMcTUwWA?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.595Z",
+      "candidate": {
+        "title": "Chicago passes record $17.6 billion budget that risks credit downgrade - Illinois Policy",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb0R4VTl6aENkc21MTk00aFVyUmdIQnZXMURpaG1paUFmLTNVMGwtNldLZ2JqR0lVZEZ1dHRLdV9oZUFBWWw0eEZZQXJMaXIxaTNkR1djeEc1eXYzT1dSd2RGRFdGb2dUbzI2eGdxNS1lbGN0TWJTcmpXdWhIc1NqX3BoSFdXN0FxYnIyQl85X3lISE1DaVJoNm53YWRWYThyd1pz?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 39.78,
+          "lon": -89.65,
+          "place": "Illinois",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "low score (0.02)",
+      "confidence": 0.02375,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.596Z",
+      "candidate": {
+        "title": "Marco Rubio dreamed of setting foot in a free Cuba. Now he’s under fire to deliver it. - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbW45RG1LMmx4NkZkRmNoTWxndzRZWHlYX2hrUkNuQ2pjbmlGbjU2ZTlxckVmT3E1VlVEVF9qYUVFczZCaGRZV1NLVXlsYXhzcjlHT01vSmV3ai1PcjBpc2w3M0Q3MG1Pc3JMN0UteVV3cV9mXzhrZm41bFlWUTcwSUxCYnp3WUl0RE03M2xLdExRVDlpbDl3bGRadUZoLUg3ZWZjMXJRcGhtX3lnN0VJSzhObVpkUFpoSklPU2hQSFJQY0lh?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 21.5,
+          "lon": -77.8,
+          "place": "Cuba",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched cuba-crises on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.597Z",
+      "candidate": {
+        "title": "Bryan Kohberger’s family discussed Idaho murders before his arrest - The Seattle Times",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNenM0X09YQlp5WVlnX2VtSUE3WU1oTU0zWFZXTXJ5RDVLaXZEejVtSTNJSDFMX3lBdFFmWlEwT09IWWRhcHdfOTdtTVJ1dTF5RWpKd2JNalJ3YXRURllPY1F0em5pcjJHTjlqMW9RblZicmNuVnhUZTdmTS1wdHp3MTMwYXV2ZmhLOU1JNFNDQkV3UnpNcmxkZXJhZnE1eXhPX25udjRZYU1GWjJ6?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.597Z",
+      "candidate": {
+        "title": "Xi Has Reason to Wait on Taiwan After Trump Invasion Warning - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlY4ZHg1WTZTbXJGaFVVa29hWWhPSW9LLXV2SWt1eXpIeEdRU3Rma01MVUNDRFBIeGd2LVFsY2VYSExvS1JSYXZ2ajFoazc2U2VqUUVYTDdOcm93Nld0cVdfbkZfY0ltR0FUcFVSRWlZQ3dESXZXUXFlVnY2YXJJd0lzenFpZGsxOUFWamtGaW9pNjZuWFVNRWZtSXVNOTBPU2pCMC1sY1dER29QeWZCeGxUcW0?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 23.7,
+          "lon": 121,
+          "place": "Taiwan",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched china on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.598Z",
+      "candidate": {
+        "title": "Netanyahu denies knowing about any Cuban threat to the US or briefing Trump on issue - The Times of Israel",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa2x0XzVCUXpzbnItS3JBUzJXU1JqQkdwYWM2bzZGVVByV3ZVLS1mckYyU3c2SGJvbV9DbnZUamhETjR6bXd4OEFIMmx1NGV6Q25BdDJnaDhCRTFhY3pDNjNzdk5PVlZtV2RjNzRTOXUtOVJ2b0M4M29xYUlsS0xER1NMVlphbjdGXy1OR0RtOTZVZDhQMHR6dzNmUktLaEwtUDUzLWVjVDZiYkdiT3JBd2xqM09Ud9IBuwFBVV95cUxQNXVQUzRYRmtaR2FLN1pWV2g2ZHR6TzczVzYxTGtvTVR2N2VHd1BPcHNyNXdYd3QyOUw3Q28xZ2E2NmFBWXpOb2pnZkZUS1NDUTgwa3E2UkFVc3k1VW5PTjl3WUVzdkZ2NEp5RHVVc2lIbjdJTFJ5WmRYUENQSGhJS1ZBMU42ZThoQ0tTTXE1UVpqREtwOXVZVjQtdkRPeF9Td3BsU3hpVlE4Y2NBcGZEaUo5bTZjYl9qcjQ4?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 31,
+          "lon": 34.9,
+          "place": "Israel",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched cuba-crises on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.598Z",
+      "candidate": {
+        "title": "Federal Reserve meeting minutes point to more rate hikes - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE5vR2RMRUpjUUdyWUhIc1NfWWxKaE1BQjRGcmpUWG9WbzFmYkdHSy1DYTlZNzIxckZWZXBGSGU4c3RXS1hBd2tqQ0JlNjRpMTg2dVE5eldabVhKanBJRnNLXzc2dFZLSlFfd1p4Z2E2bVJEczljUlFXMDN2MFNvS1JIRHFIdDJVSXB4NmFmWUxud9IBlwFBVV95cUxPa0plZHBQOUsxeUNiQTVmSDhyc3NGSnlLUlp3eXZqWTJkeWQ3ZGdvY0ZnRG1vLVF1X2pRbHZvOWJURVBxTVhsanc1NzAzY1hfME5IWEF1c1ExOEVYUXJVd0VjbXF2dGRvNzdYVlR3cHhFaTFBaFlkWF9hZHlZLXNPVEdDMUtBclNMWnhXdUZqcUQ2YUFpcnJr?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched germany on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.599Z",
+      "candidate": {
+        "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3hRWnhVLXVjTWFlYkhiQm5obFZqdWNldHByNlUxdWJJM0pRUm9EcDQ2QnVfQTBWOUhBbW9NbXpPVFRMSEtZV054TlRiWXNsZmNyUlQySkx4WFZUaVI5X2FIb0tMV2VDM0dtbE1nV01YWU1aNEF4ZExJM2FXX2pQRjFTM0I0YnZnc18yS0E5MXJRbTBIQzNkMlRIVHhTenR6Y2dWUkpjdE9IS25o?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched september-11 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.599Z",
+      "candidate": {
+        "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRHhhamJ2TmxmMUoxbnVzY1lQak11ZHpoZGxsYVpWOWhpY1FOQ1VLbmlmNXg5Qlk5eFRzbHFBWi1iZnAtODJqWkgwSDlLWVhYT3pFem5SelhLMDUxV2p3MUZXdFJoTjQ4YUZNUXIzaWR3QjlpSG4xS2w1UjIzYU05SnQzYw?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 40.84,
+          "lon": -73.94,
+          "place": "New York",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched argentina on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.600Z",
+      "candidate": {
+        "title": "Trump imposes 15% import duty on refined copper from January 1 - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched chile on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.600Z",
+      "candidate": {
+        "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More - MacRumors",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiY0hWUDF6bndkMDBFajlfQzhkWlB0bWpGSDl6YzBFR1E3S3ZZSk5IeDNzZnNtaGtSWk5ZTmc5TmF0dlI4Z1FTOXZuVUV0a2xIU1BJZWdsMXZpWWtzemM4UkxJSE5wcjQyb0V6MUh3czg?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.600Z",
+      "candidate": {
+        "title": "Samsung Is Bringing A TV-Sized OLED Gaming Monitor To CES - Engadget",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT2NrYVM4b3RYYkN6blRSR0t4MDc0NUpvOHZBVEMtaFY3SWM2QTE2cjB1Q1BiT192YnEyTzVmcFRzN2psV2doemEtSW92S0NXcXlWalhtbk40dU9oQWIwOHh2WWNzaHZFQWFNUFBNM3dOamw0dUQ4YkNncnUyZlN4YlBOQVB2dUZFVm9SZElqNUxpYnNMRVE?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched south-korea on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.601Z",
+      "candidate": {
+        "title": "Gmail for Android gets big M3 Expressive settings redesign - 9to5Google",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yXzRPZnhtZjVmOEZ2dnlxa2JxTFRKdVdyX1E4VERqajBWOFFhbDkxOVRoUUM5R0JuNDRESDd3RDlEQzZ6ZXJISzZ1QkFEc09ZYktTc1U3WW9hZXNmZVpVUnRkaV9qZkNQXzJYM1c4R01PU1h3?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.601Z",
+      "candidate": {
+        "title": "Peter Walker, Marlboro Man and 'Somerset' soap opera actor, dies at 99 - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcFFNZlV5R1pMVEprZ0ZXdWRxdjZlQ19uS0d6eGF2NkhESFM4MURmUDl2bGR2SGJ4dEJiUEFFODhyZUpMRGlESUNnTUhHNC1sV2J0cHgtYjVPUkpYWXpJWnp1REVpNGRuUGJnXzI3ZXpmUTlMa183WWhfYmJsYjBkLUpBcFNlVk03R19vZkZFaU11M1hBdUlKQ04xVjZfWDNZWkNHeDVMRHpGRmF2eWtZQ2FlWEl0LWx2elVPbUdR?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched world-cup-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.601Z",
+      "candidate": {
+        "title": "Pedro Pascal fires back at critics of box office bomb - The Independent",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQelFkVjVDdG5pb1hyZ29CcWV4eWpvdnBjZW1mWmkyLXU3SFllcVRtcXE5Z0dubTRQbWdRd015YUswNlVxLV80X2V2T2YyREdrcmdpbkN6SjZGMlpBQXZhWk5vcjdIb0lGbkFzekRUNWFFSHdvRndjLTU1cllMRjVWVGg0R0UybEdleVZLYUZYTHVaZkFMcDg5VEtReFdPeXNIRkVpWDFSUWxCM0JoT2prZGJYYTg5QnZ0Zkpaa1N6WQ?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched world-war-2 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.602Z",
+      "candidate": {
+        "title": "'Real Housewives of Orange County' star Vicki Gunvalson announces engagement to Michael Smith - Page Six",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUDhHS3Q0bTk1M09oTlczOXA1QTRQbW52NWdOOGdmeThtRkVPR0N2TW8zNUhSanI5VVdNb1QzWEM5U3R0YTN5RlhXRHl6VzdUV0J4QWZjNzI3ZGc1V0RCaUdOd0s5SXkzczdUQVFwVnJmMzJ1Q282UERPcUtYcmQ2TzlRNnM5YXYtZ2NvejUyZE1WN0dUMEtVaUk3OTFwT0NqWUU2VVcwTkE2dGtsM2Rta3BITUtLdVU3RDRncTNJd3ZkUGh5T0JGbGt3UjZQeUxZbkQ3OA?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2026-12-31T08:53:04.604Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched ai-for-good on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.602Z",
+      "candidate": {
+        "title": "En la ONU, rotundo repudio al ataque de EU contra Cuba; concluye sesión sin resolución - La Jornada",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTzNVbXZPTUhEbEh0OW9qWWRyUzBkV3piaU1MOXdvNExfR1dNR25IVXRZTXdvbHRwWUdZa2pqVjExZVhUN1RVcTRKNWp2VUNRbm9QMkpVWTV6MVBEUzEyVi1QZG1VdUM1X2VDVnc1QTZyUk5vcUJoQk82aklhVEZuaU5KS013MW1GSHZrLWdzZGI5X0tkdmhFR3JHUzJCclJEMXBjWUxkZEhLV1g3dEpidWw0SU9mUTl1eWVWT3NzVEhRbHRNcm5lZG5Ca21sdDF6VloxaDVGM3J2YXNjZlRXVQ?oc=5",
+        "source": "google-news-mx",
+        "timestamp": "2026-12-31T08:53:04.622Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 21.5,
+          "lon": -77.8,
+          "place": "Cuba",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched cuba-crises on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.603Z",
+      "candidate": {
+        "title": "\"Estamos haciendo nuestro trabajo en México\", responde Sheinbaum a Trump tras postura sobre Cuba - El Universal",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNemcxLS0xNzV6eDlqUXFBSWRrUElBS192cnl0T3B1WUZ0dDBCOXhjQTNyWDA2d0dxN19Ram9FekFoUklnZTJxR242QUF6VFhocXBvQW1rSzI5dVZENzdRR0VuQmlnU0FpTUtzYWtJNkY3VmZaY3F0ZUsxOW0xRnJ3aElhUkQwR0lrR0tPNWo4SjJOTEp2X3NpbGY1UGhNc1FLYU1BTjVYRUI4TlJyckd2X2JZUDRjVGw2b3FXSTZoM1NTWDRqRnVyMTRwV0tFS0cwUDVWLXlpeXVhWHJyb0FDdzVHVzg2cHZ3eU1HNVJR0gGCAkFVX3lxTE1JeVlVSlZqbUpNbHc0ZklSbkFla3dBMnRWakxfdHlPMnpKNE9ZNHhrVnltWHZpZUtFRWNGU1NwMnZmdFVwMzZnOWtleFotXzlFeGJNUm1Ub1pLWEg3OWZWbWFmcW1nNzBwNGQ1NFRLMW5MT1lxbzZlemZYaEE5LTAzVkVkZEdZclY4SmIyZkhfRlVxX1JLLXdjQkVEQm9TMmR3QzVzQlBxVGUxb2lUT3BFQXNPNFprVkF5dzAzTGpiZ0o5ZUxuRWZrWWEtaEpNUFpXZHZhNFhUQXN5bjIySTZRNHA3T0kzLVFJWkpubmxoY0lYRFBCMkxXbmZnMlVYaHRaQQ?oc=5",
+        "source": "google-news-mx",
+        "timestamp": "2026-12-31T08:53:04.622Z",
+        "matchedTracker": "mexico",
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 23.6,
+          "lon": -102.6,
+          "place": "Mexico",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.63)",
+      "confidence": 0.6333333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.604Z",
+      "candidate": {
+        "title": "Dan último adiós a Ana Gabriela, esposa de Julián Quiñones, en capillas de San Pedro; así fue el velorio - Telediario",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWFk1SEtpSzZwVWZzT1hJNlpUV0phbDJkNlRUcE9fNTBWWXlMWHN1eFJLZzdCdmxULU1Xc1BEMkFqUWdpQ3B3YnJGdzA4TWhvRU5XM1VrNU9TS28yUlNaYUJmZmhvZ0NWQTJNSDBhRXA1cUo4MGJEMGdUZ3NnMHBsSGhUa24teFXSAYcBQVVfeXFMTklMU2FienJHZW1RTmN4amFraG9rbjhYVW4wTmFVaHZXT3ZuNlRYczQ3ZE5mak9BemVmS1ZacUhNdG5YN0NPLVlKNW5WVWFEZHdHS3lDeEVNYVpDS29UZGZacmVsY0c0TmNRSVN0SXdUSlFYQmlIdnhvYnF2N0hLYkYyclpqalRJ?oc=5",
+        "source": "google-news-mx",
+        "timestamp": "2026-12-31T08:53:04.622Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.604Z",
+      "candidate": {
+        "title": "Tres frentes fríos afectarán a México antes de Año Nuevo; se prevén lluvias, vientos y bajas temperaturas - UnoTV",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVFF6LUprYnhpOXJ6QVNmNk5vOHgtQUxsNWRCWURPVmhfRXpYYjZtT05MYkNMaWVtOS1GTTVlYXdMZ09wNFhfZlc0aDRCOEk5OUxYZFVpWmNpa1dNbHpzSnJWLTR1bjdXd2dqSWdHY1FqMGhvUnlLMnVDX0lvZmpweHRQQ1lhZ29ZVlhURHl1Z1FKVE42VFRyWnJ2VmZFOE1BMmZnMUx3SEpnWlA2eW91Mm1tTGtOVTBrYlBtRWJUeXdBMjh4UjhydlhSQUQ?oc=5",
+        "source": "google-news-mx",
+        "timestamp": "2026-12-31T08:53:04.622Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 23.6,
+          "lon": -102.6,
+          "place": "Mexico",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched cdmx on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.604Z",
+      "candidate": {
+        "title": "Restringen tráfico aéreo en Miami - Reforma",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52RlgzMFN3YjIzdDF3WTVuWTl5cWl6MzVGb25vQUo5NkdVWmdMdl9NQkVUQmpHbVdubnFWZFFESk9qMW4yVWc4S2ZGbEVNMGVTUjFEVTBweW5IUUptYTRyNHlfd0JPWjMzcW9YWjc4czZRSmQ5eVE?oc=5",
+        "source": "google-news-mx",
+        "timestamp": "2026-12-31T08:53:04.622Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 25.73,
+          "lon": -80.29,
+          "place": "Miami",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.606Z",
+      "candidate": {
+        "title": "Inteligencia de Israel advirtió a Trump sobre amenaza de drones en Cuba, según Reuters - UnoTV",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeVVOU2I0YTVWUHQ5VS1SS0FlS0VuNzg2aDF1NWpwQmQwYkZTeHM0OXRnMmZ2NDJIZUVpVDVYWmNDOUhUTnNYbGFWLVVUcGVSSzJEdDdSU0FUM0huNllDc3loUjZQSmlRdGkyY2s1SFdjblBOV0Zxdm5UR3A2dFJwTFhod1Q4OGkwUHNwWGFUUXpnaXE1WVJVR0ZHS2djUQ?oc=5",
+        "source": "google-news-mx",
+        "timestamp": "2026-12-31T08:53:04.622Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 21.5,
+          "lon": -77.8,
+          "place": "Cuba",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched cuba-crises on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.606Z",
+      "candidate": {
+        "title": "El nuevo Congreso de EE UU cita a Zuckerberg, Musk, Altman, Amodei y Pichai para abordar la seguridad de la IA - EL PAÍS",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMENnWXR1Qkh3eEZ4SU93cmRKSER1cGpnM05Sb3ExUzhTMG8wVDJpM2JxbTZod0FhT1BlbnNwSmJ4QThYMllUX0pMMEdMUUhXaGFlNmhLQmJzTmoySXJTUnBBNkNhdFlDUl9GSjlWV2dJbWRFSEgxcXAwMWJXUTZkLXYwWllEX2diYk1mRDBRQUx0cjlEcWpjNVFKbHNaU0J2NUV2Q09yckp5eGpVSS1zOGtldjhueURRdk5aV1VJOTBaa2I5WnFtSzlRWDJBT0x1YXFVdGRma2JxUnhpV1HSAfIBQVVfeXFMTkt6bWxWWFdFWnNZS05JZHozR1ZQMk9TdlZtOWtjUG9QSFBxVUJjaHNNVk9KdXZyYlBpcHM4WS1RX1VKcXpoelIxWGI5cFZjOXJQbzlBYm9fandqWU1XQUtEOE1vSkZPU25ILWpibUItNFVqcjQxeGh5eHlEdlIzbGM2NkhCWDJJM3oxeXFfSFZleXl6R0xPNFV1VUlsWW1VbWVobnpJdU1pYmV5OTlmTElWRVducFlNWVl6UTVDNVZZLWMxTnRsdUtQcVZ4ZnZ3d2pWSHBveXZBTF90dnRiMjJycDI5Z0duZmtFaFp1aHZlVGc?oc=5",
+        "source": "google-news-mx",
+        "timestamp": "2026-12-31T08:53:04.622Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 39.8,
+          "lon": -98.6,
+          "place": "United States",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched paraguay-pena-impeachment on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.607Z",
+      "candidate": {
+        "title": "Italy's Brunello Cucinelli receives payment demand after cyberattack reut.rs/3WX4rCc",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5xci7rkf22a",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-31T08:50:09Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 41.9028,
+          "lon": 12.4964,
+          "place": "Italy",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched brics on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.607Z",
+      "candidate": {
+        "title": "China passes financial sector law to tighten oversight, protect investors reut.rs/4lz0Hkk",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5xc7a35vc2a",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-31T08:45:07Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 35.9,
+          "lon": 104.2,
+          "place": "China",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched hungary-transition on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.607Z",
+      "candidate": {
+        "title": "'Dune: Part Three' opens in China with contentious robe inspired by Dalai Lama intact reut.rs/4k9E3xN",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5xbwdyguw2o",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-31T08:40:09Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 35.9,
+          "lon": 104.2,
+          "place": "China",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "low score (0.02)",
+      "confidence": 0.02375,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.608Z",
+      "candidate": {
+        "title": "Italian banking IT provider CSE to suspend online services reut.rs/3YW0LkI",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5xbnbmqsr2o",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-31T08:35:05Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.608Z",
+      "candidate": {
+        "title": "Dutch lender ASN Bank limits services after cyber threat warning reut.rs/4kEAVds",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5xb3i634l2h",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-31T08:25:08Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched israel-palestine on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.609Z",
+      "candidate": {
+        "title": "What do Trump's new copper tariffs cover and who supplies the US? reut.rs/4ulLoh4",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5xajm2rxx2q",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-31T08:15:08Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched trump-presidencies on a single token — no substance (score 0.34)",
+      "confidence": 0.34041666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.609Z",
+      "candidate": {
+        "title": "Lions' Jahmyr Gibbs off injury report ahead of Bears showdown reut.rs/49JVq2n",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5xaao3xlo2s",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-31T08:10:08Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched venezuela-earthquake-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.609Z",
+      "candidate": {
+        "title": "NHL roundup: Panthers rally past Sabres after historic penalty shot reut.rs/3Wpzcj0",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5x7xoyzkq2f",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-31T08:05:07Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.610Z",
+      "candidate": {
+        "title": "Eagles TE Zach Ertz disappointed by missed record opportunity reut.rs/4AMyASB",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5x7pdh7e324",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-31T08:00:26Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.610Z",
+      "candidate": {
+        "title": "BREAKING: At least five ‌dozen people were feared buried under an avalanche in Gurez village in Indian ‌Kashmir reut.rs/4ukoVRz",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5x7gtzxfc22",
+        "source": "bsky:reuters.com",
+        "timestamp": "2026-12-31T07:55:42.449Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched brazil on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.611Z",
+      "candidate": {
+        "title": "A massive winter storm is slamming Southern California after bringing flash flooding to the San Francisco Bay Area and the state's central coast.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n5xbel2uqq2v",
+        "source": "bsky:apnews.com",
+        "timestamp": "2026-12-31T08:30:13Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 37.77,
+          "lon": -122.42,
+          "place": "San Francisco Bay Area",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched battery-revolution on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.612Z",
+      "candidate": {
+        "title": "Australia's largest supermarket chain Woolworths Group says it expects to resume online shopping and delivery services in January following cyberattacks.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n5x4dtdv7n27",
+        "source": "bsky:apnews.com",
+        "timestamp": "2026-12-31T07:00:19Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched hormuz-food-security-crisis on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.612Z",
+      "candidate": {
+        "title": "A bus crash in Turkey has killed 23 people and injured 25, state media reports.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n5wzruiequ2s",
+        "source": "bsky:apnews.com",
+        "timestamp": "2026-12-31T06:14:29Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 39,
+          "lon": 35,
+          "place": "Turkey",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched battery-revolution on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.612Z",
+      "candidate": {
+        "title": "The Oscar-winning creator of \"Wallace & Gromit\" is being knighted for his contributions to animation.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n5wxcqfoer2j",
+        "source": "bsky:apnews.com",
+        "timestamp": "2026-12-31T05:30:14Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.613Z",
+      "candidate": {
+        "title": "Utah beats Miami 35-18 in the Fiesta Bowl to advance to the Sugar Bowl semifinal in the College Football Playoff.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n5wtdqqwum2j",
+        "source": "bsky:apnews.com",
+        "timestamp": "2026-12-31T04:19:13Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 25.73,
+          "lon": -80.29,
+          "place": "Miami",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.613Z",
+      "candidate": {
+        "title": "A 56-year-old man has shot and killed a 9-year-old Roma girl in southwestern Hungary.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n5wsc6jhlx2b",
+        "source": "bsky:apnews.com",
+        "timestamp": "2026-12-31T04:00:26Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched hungary-transition on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.614Z",
+      "candidate": {
+        "title": "Rio de Janeiro is experiencing a severe heat wave, causing power cuts across the city as it prepares for New Year's Eve celebrations.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n5wnawm4o22b",
+        "source": "bsky:apnews.com",
+        "timestamp": "2026-12-31T02:30:16Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": -22.91,
+          "lon": -43.17,
+          "place": "Rio de Janeiro",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched cdmx on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.614Z",
+      "candidate": {
+        "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027 https://aje.news/vjxbj5",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5xbecyhfc25",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-31T08:30:04.635Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 12.9,
+          "lon": 30.2,
+          "place": "Sudan",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched sudan-conflict on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.615Z",
+      "candidate": {
+        "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says https://aje.news/8xjpvl",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5x7opij2t2k",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-31T08:00:05.773Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 31,
+          "lon": 34.9,
+          "place": "Israel",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "low score (0.02)",
+      "confidence": 0.02375,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.615Z",
+      "candidate": {
+        "title": "Trump signs order banning money transfers to Somalia from or through US https://aje.news/y85qfz",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5x5z2yyr22u",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-31T07:30:06.056Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 5.2,
+          "lon": 46.2,
+          "place": "Somalia",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched horn-of-africa-drought on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.616Z",
+      "candidate": {
+        "title": "Snap agrees to pay up to $500m over teen safety and usage limits https://aje.news/39lazg",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5x4dhqkww24",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-31T07:00:07.262Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched us-cyclosporiasis-outbreak on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.616Z",
+      "candidate": {
+        "title": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats.",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5x2npkn4y2t",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-31T06:30:03.564Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.617Z",
+      "candidate": {
+        "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts https://aje.news/jd72l7",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5wyy4pl2f24",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-31T06:00:05.354Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched trump-presidencies on a single token — no substance (score 0.34)",
+      "confidence": 0.34041666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.617Z",
+      "candidate": {
+        "title": "Washington’s departure comes just three years after rejoining the UN agency in part to counter China’s influence.",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5wxchn6tw2n",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-31T05:30:05.027Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 35.9,
+          "lon": 104.2,
+          "place": "China",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched argentina on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.618Z",
+      "candidate": {
+        "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives https://aje.news/dds9yp",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5wvmtvu5f2h",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-31T05:00:06.026Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.618Z",
+      "candidate": {
+        "title": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5wtx66xia2s",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-31T04:30:04.802Z",
+        "matchedTracker": "lebanon",
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 33.9,
+          "lon": 35.9,
+          "place": "Lebanon",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.63)",
+      "confidence": 0.6333333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.619Z",
+      "candidate": {
+        "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule https://aje.news/hz6lqq",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n5wsbkoh3v2l",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2026-12-31T04:00:06.053Z",
+        "matchedTracker": "indonesia",
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": -2.5,
+          "lon": 118,
+          "place": "Indonesia",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.63)",
+      "confidence": 0.6333333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2026-12-31T08:53:06.619Z",
+      "candidate": {
+        "title": "NEW: Armenia picks French firm to design Trump-backed trade route    Read:  https://insiderpaper.com/armenia-picks-french-firm-to-design-trump-backed-trade-route/     Follow  @insiderpaper",
+        "url": "https://t.me/insiderpaper/46784",
+        "source": "tg:insiderpaper",
+        "timestamp": "2026-12-31T08:53:05.947Z",
+        "matchedTracker": null,
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 40.1,
+          "lon": 45,
+          "place": "Armenia",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched trump-presidencies on a single token — no substance (score 0.30)",
+      "confidence": 0.3045833333333333,
       "model": null,
       "scanType": "light"
     }
