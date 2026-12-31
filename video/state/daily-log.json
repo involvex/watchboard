@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-31",
+    "renderedAt": "2026-12-31T04:56:34.681Z",
+    "mode": "breaking",
+    "items": [
+      {
+        "slug": "drc-conflict",
+        "name": "DRC Conflict",
+        "icon": "⛏️",
+        "headline": "U.S. Imposes New Sanctions on Rwanda Over M23 Conflict in Congo",
+        "kpiLabel": "KILLED, EASTERN DRC SINCE JAN 2025",
+        "kpiValue": 7000,
+        "kpiPrefix": "",
+        "kpiSuffix": "+",
+        "sourceTier": 2,
+        "sourceLabel": "PM Judith Suminwa",
+        "thumbnailUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/18-08-2026-UNOCHA-DR-Congo-ebola-03.jpg/image1170x530cropped.jpg"
+      },
+      {
+        "slug": "hormuz-food-security-crisis",
+        "name": "Hormuz Crisis",
+        "icon": "🛢️",
+        "headline": "Iran Claims More Tankers Hit Sea Mines in Hormuz Despite U.S. Protection",
+        "kpiLabel": "BRENT CRUDE",
+        "kpiValue": 100,
+        "kpiPrefix": "~$",
+        "kpiSuffix": "bbl on Nov 6 (intraday $100.04-$100.75), down ~12% on the week from ~$118; fell 8.7% to $94.62 on Nov 4",
+        "sourceTier": 2,
+        "sourceLabel": "Invezz"
+      },
+      {
+        "slug": "russian-fuel-crisis",
+        "name": "Russia Fuel Crisis",
+        "icon": "⛽",
+        "headline": "Russia Extends Producer Diesel Export Ban to Jan 31, 2027, With Quota Carve-Out for US Deal",
+        "kpiLabel": "REGIONS WITH FUEL SHORTAGES",
+        "kpiValue": 78,
+        "kpiPrefix": "",
+        "kpiSuffix": "of 83",
+        "sourceTier": 2,
+        "sourceLabel": "Novaya Gazeta",
+        "thumbnailUrl": "https://storage.united24media.com/thumbs/1014x676/7/fc/c6f1268b225eb45ca8666fc1f4fdbfc7.jpg"
+      }
+    ],
+    "file": "video/output/watchboard-2026-12-31.mp4",
+    "fileSizeMb": 13.75,
+    "narratedFile": null,
+    "narratedSizeMb": null,
+    "runId": "52904627267"
+  },
+  {
     "date": "2026-12-30",
     "renderedAt": "2026-12-30T04:52:26.346Z",
     "mode": "breaking",
