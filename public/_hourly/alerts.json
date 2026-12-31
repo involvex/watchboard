@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2026-12-30T21:31:25.726Z",
+  "generated": "2026-12-31T01:56:42.300Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261231015642-news-google-com-rss-articles-CBMiigFBVV95cUxQWm5NVEdXa3VXSW9",
+      "timestamp": "2026-12-31T01:56:42.196Z",
+      "tracker": "north-korea",
+      "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWm5NVEdXa3VXSW91Nmd3VmFfRzlKVzdhZ3F5VFl1aTNNZWNGOTJSZFJ3V1VtOWVQVHpxREFjY2l0Q3BvdXk0S0JodXIzbVl4c2l1ZWNXQjJpYUVMQXF0ZVBKMTFFR29QLTBjNGtUc1RrdTFLVW4xVThUNzJaXzVzVjh2YjlzUVJKWWc?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light",
+      "geo": {
+        "lat": 40.3,
+        "lon": 127.5,
+        "place": "North Korea",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261230213125-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027450-orang",
       "timestamp": "2026-12-30T21:31:25.614Z",
@@ -244,26 +264,6 @@
         "lat": 33.9,
         "lon": 35.9,
         "place": "Lebanon",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261227230453-news-google-com-rss-articles-CBMinwFBVV95cUxNM1NFLWVSYVNZZTR",
-      "timestamp": "2026-12-27T23:04:53.898Z",
-      "tracker": "nato-airspace-incursions",
-      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions - AP News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
-      "source": "google-news-en",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
-      "scanType": "light",
-      "geo": {
-        "lat": 48.4,
-        "lon": 31.2,
-        "place": "Ukraine",
         "method": "gazetteer"
       }
     }
