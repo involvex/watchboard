@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2026-12-31T16:55:10.891Z",
+  "generated": "2026-12-31T22:26:34.285Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20261231222634-news-google-com-rss-articles-CBMi5gFBVV95cUxPZUJKTk9wczBDM2c",
+      "timestamp": "2026-12-31T22:26:34.121Z",
+      "tracker": "global-recession-risk",
+      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUJKTk9wczBDM2c2Q1hZWlF3VDBiOElaOVR0NEVwUGlkaGcyWVVpQzR2ZFVSUnVzeHJlMk5xNzFFUzdYTDcwTElFRENXNkVDa3RlT3M0aldZNGR6bGtkRHBnNjd0V05pWEt2YU9iMG1nYUFzV2RPR3VlRkIyNExEVHU5elVTZmR3cEZmdHY2NFZIcmdlQWFoWFV6YVlYazAwTUVIeE8tXzhGUGF2RTlTbWwwT2xjRzBrQWpJYWQzczJsNHAyUGo3RXFqLTZFeFNybDZsWUZlYXRzOXBLa0tWaVNZRWREZw?oc=5",
+      "source": "google-news-en",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "rss",
+      "scanType": "light",
+      "geo": {
+        "lat": 32.4,
+        "lon": 53.7,
+        "place": "Iran",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20261231015642-news-google-com-rss-articles-CBMiigFBVV95cUxQWm5NVEdXa3VXSW9",
       "timestamp": "2026-12-31T01:56:42.196Z",
