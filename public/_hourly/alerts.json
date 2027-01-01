@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2027-01-01T10:49:23.533Z",
+  "generated": "2027-01-01T18:40:06.070Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20270101184005-bsky-app-profile-aljazeera-com-post-3n62kxxxnrs25",
+      "timestamp": "2027-01-01T18:40:05.983Z",
+      "tracker": "cuba-crises",
+      "title": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n62kxxxnrs25",
+      "source": "bsky:aljazeera.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 21.5,
+        "lon": -77.8,
+        "place": "Cuba",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20270101104923-bsky-app-profile-apnews-com-post-3n5zhrimqsg27",
       "timestamp": "2027-01-01T10:49:23.438Z",
@@ -265,20 +285,6 @@
       "severity": "critical",
       "decision": "update",
       "feedOrigin": "rss",
-      "scanType": "light"
-    },
-    {
-      "id": "20261229114036-bsky-app-profile-apnews-com-post-3n5sjya5r7e2o",
-      "timestamp": "2026-12-29T11:40:36.522Z",
-      "tracker": "pope-leo-health-crisis",
-      "title": "There is a new four-legged member of Pope Leo XIV’s household. The Vatican confirmed that a fluffy, white chow chow puppy named Max was given to Leo as a gift from a donor before his November trip to South America.",
-      "url": "https://bsky.app/profile/apnews.com/post/3n5sjya5r7e2o",
-      "source": "bsky:apnews.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
       "scanType": "light"
     }
   ]
