@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastPruned": "2027-01-02T06:00:21.447Z",
+  "lastPruned": "2027-01-02T13:20:15.232Z",
   "entries": [
     {
       "timestamp": "2026-12-21T00:51:58.935Z",
@@ -72437,6 +72437,1555 @@
       },
       "decision": "discard",
       "reason": "matched iran-conflict on a single token — no substance (score 0.28)",
+      "confidence": 0.2833333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.138Z",
+      "candidate": {
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2027-01-02T13:20:13.138Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 32.07,
+          "lon": 34.78,
+          "place": "Israel",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.34)",
+      "confidence": 0.34041666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.141Z",
+      "candidate": {
+        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2027-01-02T13:20:13.138Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched united-states on a single token — no substance (score 0.34)",
+      "confidence": 0.34041666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.144Z",
+      "candidate": {
+        "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+        "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2027-01-02T13:20:13.138Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched canada-wildfires-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.146Z",
+      "candidate": {
+        "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2027-01-02T13:20:13.138Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 19.8,
+          "lon": 96.7,
+          "place": "Myanmar",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched bts on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.149Z",
+      "candidate": {
+        "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+        "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2027-01-02T13:20:13.138Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.02)",
+      "confidence": 0.02375,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.151Z",
+      "candidate": {
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2027-01-02T13:20:13.138Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched global-recession-risk on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.153Z",
+      "candidate": {
+        "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+        "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2027-01-02T13:20:13.138Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 12.9,
+          "lon": 30.2,
+          "place": "Sudan",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched bolivia-crisis-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.154Z",
+      "candidate": {
+        "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "timestamp": "2027-01-02T13:20:13.138Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched kenya-genz-protests on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.155Z",
+      "candidate": {
+        "title": "Iran retaliates across Middle East after US and Israel reignite war - CNN",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tckFwMFlZZkVtLVVycUxaemQ4cUw1bjBoeHFtSXBoZlotbjlOeW9ocU9NejI2V2ZwSDNMYTREeVdUVTF4bjBneEVDZXVBaUZFRlF3Qjctem5pSUkxZ2FESVBPU0tieTZyakdhOHBmSQ?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 32.07,
+          "lon": 34.78,
+          "place": "Israel",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.36)",
+      "confidence": 0.36416666666666664,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.157Z",
+      "candidate": {
+        "title": "Oil prices set to rise on renewed Iran strikes, analysts say - Politico",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGtMVDZ0b1FLLU9qaTFKaTE0NmFadWx1VDdIckNKaFd5VUU4MG91VWJzZVN4d0FUOHhZSnFnM0NoN1FmbzhGaHRRN25vTTRBNlRjOUF4aENvTHpKUW9DVkd2NnU1OFduVWZMbHh1dWFlaTVYVWplTlVOanVqY0xwREszODl4R1Q0dlpGS2FhNA?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched hormuz-food-security-crisis on a single token — no substance (score 0.34)",
+      "confidence": 0.34041666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.159Z",
+      "candidate": {
+        "title": "US restricts China's access to AI chips following Nvidia scandal - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 35.9,
+          "lon": 104.2,
+          "place": "China",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched digital-inclusion on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.162Z",
+      "candidate": {
+        "title": "Brendan Dassey commutation news: Wisconsin Governor Tony Evers commutes life sentence of Netflix's 'Making a Murderer' subject - ABC7 Chicago",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRldnNkF1RlNMSUVraF9mQUllY24tZE42dFg5ZVpKd1VlVjFTaGNmN21lZWM2QTBybnRDdWRmeEhmYlhRVmRDX0FheU45UG9fZF9kaS1hWGhCbFJfdnF2dGlGcmJrSTcwZVdLTEhnUUZqTl9FTzBuTVJvd29hTFdDSW1ucFlzekpDaVFucmVfTjlZNGIxMGNsR1Y4VGw1eU9EVGFRQ3pWNDFXbS05RnVNRW1UQVFTRGNyblVxS1pRaGV0NnRqeURXYUduZFowV3NsRlY2SXQ1c3lEcWtzY1BHQlJJdHBlYjY3c05FddIB8gFBVV95cUxOaHV3RFFDM253cnNvX3AtZU9NeXdtdkZmcXlQMmxIZnlNR25wMWJ4aWtkYmIyN0FNaElUVXRvd3RuVldNd21oOGxjb3BZem5aQTNNbDJhMEdjcTk3ZmoxNDN2VDljak9Ia2VsODBBUWg0T1pVMXV5WWt5NmxlcEh5TGMyS0RKV0VXbEg3cWpyVnhGaEVKaHRaMGVNUGFLZUtFaHFhb2xqWEZoVlZIYnNUbVBtbWl2cklTYnFiWHFSWk1jWFY1LUtSNjgzdnRPbGhEM1hiUGJqUjZrS2JIZWczUTZBSW5MT280TVc0ZjFPWE90Zw?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 41.8781,
+          "lon": -87.6298,
+          "place": "Chicago",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched pakistan-kp-emergency-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.163Z",
+      "candidate": {
+        "title": "New Year's storm batters California with flash floods, tornadoes and a mountain blizzard - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYVYzWTFrUDNYVnJIeFQwWjRZTVdCekFyUmE4czNCTGl4dDE5LUNMcDBCemtmNk9ib0dpQmtQaHZHN1p2VFFGSzljR3UtRU85ZjJjVFJzMmd2VDNkTm5rT1d4Q254d0J2S1BuQWF5WGFvRzBQMzRGckFfRng2SUI3Vg?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": "nepal-china-flash-floods",
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.63)",
+      "confidence": 0.6333333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.165Z",
+      "candidate": {
+        "title": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales - France 24",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQy1iNjB1NmdjdVBNSzgwTEtTQ1VHM2FiM3Q0dThpT2hzRjRLYWF5cUQyU291VHkyRjdNc1RjYTNGdktqVFUwRjJpbk14cWRwS3I4UDdTdk8xNTZXTXVhd00xVkJ5UkhWbjNOMW1WTDl0UFp4U1NjWVhlOThFbGMxVTdmeFZaZUhSTTlqUlBkWGpDU1RObWFoeDJjeExHdmZGNTFXRE5uTUVpVVFRb09XeXlCTEZoODRWbUhlN1FxQ2gtc1lvNVM2el8zZ0J1dw?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 46.2,
+          "lon": 2.2,
+          "place": "France",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched cancer-breakthroughs on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.166Z",
+      "candidate": {
+        "title": "US intelligence chiefs say Iran accelerating chemical weapons development - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 31.32,
+          "lon": 48.67,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.167Z",
+      "candidate": {
+        "title": "Reported levee failure causes life-threatening flooding in Victorville, Hesperia along Mojave River - ABC7 Los Angeles",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON1BMUGxsQnhTZFRlY29GSnVTTzJoQk5xa29jRldXUTdhdjFHUEF0WFhvVC1NX0ZzeHhQT2xqOGlwdEh2cUdISkJmNVo0VnRnREJfMHh2SXVXbExwc21rc0V4cURYdWhOR3RpaUhiQ0RzZ21JU25JbGRmNU1nNTBGMFB5RlhPdGVMclVOeGZ0ZWpCVGpZSlJKMjA3TTFtMHZPZFFIdGNseFFucUFlZExuWGhuQmxucEtGMUxrV19oTFU?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 34.05,
+          "lon": -118.24,
+          "place": "Angeles",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched ecuador-narco-conflict on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.167Z",
+      "candidate": {
+        "title": "1 killed in Dubai amid Iranian attack; IRGC says it targeted US Navy’s Fifth Fleet in Bahrain - The Times of Israel",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcWwwUFpCVnFLZW9VZkstc09pM1RONzNabUttRjMzLXgtWFk3XzMzRzlFQm51bk1QYmswZnhCRUJ2SEVCclcxbXB5YVY4UFoxYU40ZGxFeTk1UmhqNml2UTdCMmtWbzBXZFZxMU5KRE5HanA3UUxmdU4tUGRia3dOc2ltaDl1YTNXRUNqVE5kdlVrUmVKMl9LZjFqZGNmRDExSnkyckltdUlEVFdLM3V0VGdoc1dBcElqdUpVcEVFONIBxAFBVV95cUxPTlJoeEg3ekl0MC1Mam5yakZhU08tRFpUemJjQTJEZ3kzNnZDSHhPMzJ4d0UzQjI4RmJYa0UxOFlJRVlKMXpzenBjc0djc2Y4M1BLNFRuUkNNMXhtQnpJMGFLa3dNajc1LUMyXzZXSUFpUXZKU254c0xiX2MzYTR5bHVnVk52S2VoOW5laEhuSzZSU3EwREJRV1ZxWWw4enpJUml4ZnVmRFpzSGJLWndfcjB5S0VRVVVuR1poOFRHeEVaMXRM?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 26.07,
+          "lon": 50.58,
+          "place": "Bahrain",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.34)",
+      "confidence": 0.34041666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.168Z",
+      "candidate": {
+        "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 21.5,
+          "lon": -77.8,
+          "place": "Cuba",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched chernobyl-disaster on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.169Z",
+      "candidate": {
+        "title": "Israel says it targeted Iran’s supreme leader in the strikes on Saturday. US drops ‘Mother of All Bombs.’ - The Boston Globe",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdWN0dHl3Mm4tYVZKMDdiVkRoWURlanFxMVBXanBkZXR1dGZDS1ExMUlzSEJ5UWY3Z0NienlIUWZkd1NzZ0NmVnd2THVXVzBlYU90NldGZk1wb2k2UnZwX2tqemRKbGN6SVVESUxHVnZsM3Znd211OW9abkktZm40WEdkOVNpSE5YcXZmT3hUdkNhVV9uVDhndXoyNG1zbVdUN3ZkdnRSdjI?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 32.07,
+          "lon": 34.78,
+          "place": "Israel",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.34)",
+      "confidence": 0.34041666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.169Z",
+      "candidate": {
+        "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbC1VbXhONVFlejhLRWpPNzBicGlEUWdPSVdyQ2lKNE5XQWpfY1M5RGhYaDlZM0NBSjlPeWw3b2g2SUZ2RGp1NWJPVm1BazJoNkYzaVU4bllFWGhiQWlBMFFqUFI0cXpDeW15ckNXak5oeVY0U0xxRF9oVXY2R0NnWkNfWDU?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 48.4,
+          "lon": 31.2,
+          "place": "Ukraine",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched mexico on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.170Z",
+      "candidate": {
+        "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law - PBS",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeExrWXltcjc0c3liQUp2SmVDMHRMdUZ0SlZFUENMV2N4TUVlRUc0aUZsX3VHdDRKSWdkc3BwaVllMlF6al9uRmE2bUFnYmJtTFc0b3V2MngtRlhjZ2h2UXR4ZzdvWFFCd3FCeUlEaGJoRXN1d3I4ZThtaDZ6UllRbzZ3ODJlYi1rYW5idUV0c1BTNlRkWkFfRGFWekNRNTNFY1EtUXJPaG5PeWJ6bG1zbw?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 35.9,
+          "lon": 104.2,
+          "place": "China",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched hungary-transition on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.170Z",
+      "candidate": {
+        "title": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched hormuz-food-security-crisis on a single token — no substance (score 0.34)",
+      "confidence": 0.34041666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.171Z",
+      "candidate": {
+        "title": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor - Engadget",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXZ0Q2hRanAwOEVUY0ZPTFVMUUNDbUZtVTlYcXMxVUpjTVhxT2hxM21WSmdWbkR5SUxHVTB2RmV2aTQtV2g1cW8zM2FHY0NFVmlOUTlIVHlGUXRXc2Yxb0k2YnZnVS1ua3YzTGFBdnA1MTFjY3hhd29PVUtMTGdLVFhQTG1XamNrR1VycG90SGdCaGNicG9tWmJGUkhVRGpQeXk1U1RjMUlmOTNHOEE?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched cancer-breakthroughs on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.171Z",
+      "candidate": {
+        "title": "Horoscope for Saturday, January 02, 2027 - Chicago Sun-Times",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdmh0NlRBeVhOZktVYWZoaE5MWktJNTNzbHR4TzQxZk5GMlBHdjJVVFBkbjlNc0JaM2RoS2Y1TGNqNTgzaF85UDhSZUFsYjFXOVRJZHh4SzRLMHlSSFF0VEhfeUR2UDJySXI2NThHNjI2RlU5SzFpUU5qeTJHOUMxZ0lmWG9acURvUXBQdTYtS3J4ZGprMlRZ?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 41.8781,
+          "lon": -87.6298,
+          "place": "Chicago",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.172Z",
+      "candidate": {
+        "title": "Protester Splatters Red Paint on van Gogh’s ‘The Starry Night’ at MoMA - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd09oZGZISDZ0Mkd5YVFUaXpPOHpUYzlRM09xSnV0VHp1Nlh5eUVkU2tqSTEyOHBFSTBub1Rtd1dzelBtX2YwaWN2cTlDXzVXUnFFM3VWM19HMFNBUG9kY1Q5Z3RldE43ZklRaGd5dS1KOWQ0Mnl2MnVJV3VJQklNVV9B?oc=5",
+        "source": "google-news-en",
+        "timestamp": "2027-01-02T13:20:13.200Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 40.84,
+          "lon": -73.94,
+          "place": "New York",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched mexico on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.173Z",
+      "candidate": {
+        "title": "En la ONU, rotundo repudio al ataque de EU contra Cuba; concluye sesión sin resolución - La Jornada",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTzNVbXZPTUhEbEh0OW9qWWRyUzBkV3piaU1MOXdvNExfR1dNR25IVXRZTXdvbHRwWUdZa2pqVjExZVhUN1RVcTRKNWp2VUNRbm9QMkpVWTV6MVBEUzEyVi1QZG1VdUM1X2VDVnc1QTZyUk5vcUJoQk82aklhVEZuaU5KS013MW1GSHZrLWdzZGI5X0tkdmhFR3JHUzJCclJEMXBjWUxkZEhLV1g3dEpidWw0SU9mUTl1eWVWT3NzVEhRbHRNcm5lZG5Ca21sdDF6VloxaDVGM3J2YXNjZlRXVQ?oc=5",
+        "source": "google-news-mx",
+        "timestamp": "2027-01-02T13:20:13.278Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 21.5,
+          "lon": -77.8,
+          "place": "Cuba",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched cuba-crises on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.173Z",
+      "candidate": {
+        "title": "\"Hoy vuelas alto con tu esposa\": El Niño de la Luz reacciona al asesinato de Unicornio Negro, el Brujo Mayor d - MILENIO",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOckczcEc1LXAxdjMtVHdwdEp6eFhjMEpyTklsNFlUUHctOWE2M2dzT2ZkaTduNnkyRlFjWVk1ZGV4SW9IUUY2RUxzNXZXNlhVdEFJTGN5c1FONjhtcnhwMmM1SGxxSG44ZzRGM2w3Q0t0MTNCdnpkMjhVbjdzSWxjRUJYaldKaDVtakdHWlZXVVNUVmlfQWNfNldkbWNaT0t5Nzl2S3NyVGhqOVcyWWhwdjJSZ9IBswFBVV95cUxOSEJRbDcxOFpRTEd6RzhJOHdmZkVkb0hWWm4xX0xpWERuS3BFa25SYUIxbHZOdkhCMC10Z3EzNmJsdFlsR0o0OFhHUXJ6U21PMjNIZEVUbVBsVHFVMGp2ZE1obGNSeGROdDhTRjdxZGFhbFdvYTBlb01iYWxadWpxeW5UYXFHZ1RieDl6b1VNVWdRNmxFX2dkdGl6SUh6Z0pPd1RTLVdCZTdfeDdKRTFQQnhCSQ?oc=5",
+        "source": "google-news-mx",
+        "timestamp": "2027-01-02T13:20:13.278Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched bolivia-crisis-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.174Z",
+      "candidate": {
+        "title": "Cumple Pablo Lyle condena penal en Florida - Reforma",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT0JvWFVlclNUclI3aFE2THhIaGhWaDczWUZZeHF6VVEtX0NsR2FjNXhqamgxVE81YXFlelh0ZWMzWHk5di1PdUE3SEJneXBGYXlpODZNNWpzM09NTFRIOEVLcGhWVmhmWHBhbkFXRVVaN0NycENUUmZRMzRsWWNudk5R?oc=5",
+        "source": "google-news-mx",
+        "timestamp": "2027-01-02T13:20:13.278Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 27.77,
+          "lon": -81.69,
+          "place": "Florida",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.174Z",
+      "candidate": {
+        "title": "Pensión IMSS e ISSSTE: calendario de pagos de enero 2027 confirmado - El Informador",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPajd1VGdXQnNuQ1NXLU1KUUQwZFBKZ1h3QmhFTVhISWZSekJkVnNxbVAwSklHX2tYRFNYcG9uaEFUdjJJYWdUY0dER0dyZkJnbGpZSmtsNzRQanZrVTlJcDk1di1NVksxWHppdEVBUlB3R1diQ2NpR0ZocDY1b05TbG1QTmlWTDh0Y1VHYVBqUlRFOW9FVTBmYUo4b2JZdzdtQk9GbGRmbkF4MjhlQ0tDcXB2anNuYk5YaG1hc9IBwgFBVV95cUxNNkF5RHNsaHRLS2YtdDVFdGM0WFVld24xbDBGeFpkaGs5aERxRFIwdW1TUUpsWDNZTGZkd0plLV80ZWd6TURRczdfNkYxUVVVZDVER2s5MnlyQmVlcjRvTlZkeVU2NTBzSjgtZjBTREMxR1p0MVhVUldjTkI3by1SZ3NiTTIyMk9mRUJubUpSSzRjQ0twOUxPcG42NU1NaUZzZHQya29YY1NwbFBsTEhEeHFKeTJxcl9nVWMza1YtNmNIUQ?oc=5",
+        "source": "google-news-mx",
+        "timestamp": "2027-01-02T13:20:13.278Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.175Z",
+      "candidate": {
+        "title": "Los ataques de Trump contra Cuba demuestran que la guerra económica tiene sus límites - CNN en Español",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc2N2eGFaNGJXWHNFTmlqYmNVXzMtTmV0YUpiN3NuRi13Wl9fVlRtQTRZZUtSVEU5WDdyU2lOeHYySmNHYkJNSUh3MllEX3d2NFI1VVpzYUZ4U1ladGRnejRsd1RaT2d1TEpQSENySFd6ZnRuS0lNMzU4QkU1bnRIbTNEOFZnVV8wQ3NR?oc=5",
+        "source": "google-news-mx",
+        "timestamp": "2027-01-02T13:20:13.278Z",
+        "matchedTracker": null,
+        "feedOrigin": "rss",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 21.5,
+          "lon": -77.8,
+          "place": "Cuba",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched cuba-crises on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.175Z",
+      "candidate": {
+        "title": "LIVE: View of Tehran after US, Israel resume attacks on Iran youtube.com/live/TQkHn8k...",
+        "url": "https://bsky.app/profile/reuters.com/post/3n64ryvrbhk2w",
+        "source": "bsky:reuters.com",
+        "timestamp": "2027-01-02T13:11:14.287Z",
+        "matchedTracker": "iran",
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 35.69,
+          "lon": 51.39,
+          "place": "Tehran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.63)",
+      "confidence": 0.6333333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.177Z",
+      "candidate": {
+        "title": "🔊 'Has Iran used this time wisely?' Reuters Pentagon correspondent Phil Stewart questions whether Tehran has prepared for a counterattack against the US, Israel and their allies. Listen now on the Reuters World News podcast reut.rs/4h5uvBV",
+        "url": "https://bsky.app/profile/reuters.com/post/3n64qde63us2m",
+        "source": "bsky:reuters.com",
+        "timestamp": "2027-01-02T12:41:17.440Z",
+        "matchedTracker": "iran",
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 35.69,
+          "lon": 51.39,
+          "place": "Tehran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.63)",
+      "confidence": 0.6333333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.177Z",
+      "candidate": {
+        "title": "Middle East ports order vessels to leave after Iran threats reut.rs/4kfq9ci",
+        "url": "https://bsky.app/profile/reuters.com/post/3n64pggos7g2f",
+        "source": "bsky:reuters.com",
+        "timestamp": "2027-01-02T12:25:06Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 31.32,
+          "lon": 48.67,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.34)",
+      "confidence": 0.34041666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.178Z",
+      "candidate": {
+        "title": "South Africa sweat on Mulder fitness for decisive test against England reut.rs/4kiwH9Y",
+        "url": "https://bsky.app/profile/reuters.com/post/3n64nhtwyz72f",
+        "source": "bsky:reuters.com",
+        "timestamp": "2027-01-02T11:50:06Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": -30.6,
+          "lon": 22.9,
+          "place": "South Africa",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "low score (0.02)",
+      "confidence": 0.02375,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.179Z",
+      "candidate": {
+        "title": "The International Atomic Energy Agency said it had been informed by Iran that the Isfahan nuclear complex was 'subjected to aerial and missile attacks' reut.rs/49UsNiT",
+        "url": "https://bsky.app/profile/reuters.com/post/3n64ncre6mk2m",
+        "source": "bsky:reuters.com",
+        "timestamp": "2027-01-02T11:47:16.495Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched cuba-crises on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.179Z",
+      "candidate": {
+        "title": "Ipswich appoint Benitez as new manager reut.rs/4AWJ2Hl",
+        "url": "https://bsky.app/profile/reuters.com/post/3n64mvytilc2q",
+        "source": "bsky:reuters.com",
+        "timestamp": "2027-01-02T11:40:07Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched mexico on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.180Z",
+      "candidate": {
+        "title": "IAEA says Iran's Isfahan nuclear complex was hit in attacks reut.rs/4BhaAIs",
+        "url": "https://bsky.app/profile/reuters.com/post/3n64mmye6qu2g",
+        "source": "bsky:reuters.com",
+        "timestamp": "2027-01-02T11:35:05Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 32.65,
+          "lon": 51.66,
+          "place": "Isfahan",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.180Z",
+      "candidate": {
+        "title": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions reut.rs/4BjjRjg",
+        "url": "https://bsky.app/profile/reuters.com/post/3n64ljbu4tb2a",
+        "source": "bsky:reuters.com",
+        "timestamp": "2027-01-02T11:15:07Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched europe-climate-crisis-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.181Z",
+      "candidate": {
+        "title": "US rapper Kanye West's concert in Abu Dhabi will not take place, organisers say reut.rs/4knj2yx",
+        "url": "https://bsky.app/profile/reuters.com/post/3n64laewcby2f",
+        "source": "bsky:reuters.com",
+        "timestamp": "2027-01-02T11:10:08Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 24.45,
+          "lon": 54.37,
+          "place": "Abu Dhabi",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched israel-palestine on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.182Z",
+      "candidate": {
+        "title": "Air France halts Middle East flights following new Iran strikes reut.rs/4BdhzkZ",
+        "url": "https://bsky.app/profile/reuters.com/post/3n64jto32zl2o",
+        "source": "bsky:reuters.com",
+        "timestamp": "2027-01-02T10:45:08Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 31.32,
+          "lon": 48.67,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.34)",
+      "confidence": 0.34041666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.183Z",
+      "candidate": {
+        "title": "A fellow scam center worker warned him he was to be sold for $15,000. He thought it was a joke until he found on Telegram that was a fair price for a person like him. He could think of only one place to turn for help: ChatGPT.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n64rfam52726",
+        "source": "bsky:apnews.com",
+        "timestamp": "2027-01-02T13:00:14Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched russia-biolab-incident-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.184Z",
+      "candidate": {
+        "title": "The NHL Players' Association says it has filed a grievance over the Tampa Bay Lightning's decision to suspend superstar forward Nikita Kucherov without pay this week.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n64me3t5sf2o",
+        "source": "bsky:apnews.com",
+        "timestamp": "2027-01-02T11:30:07Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched cuba-crises on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.185Z",
+      "candidate": {
+        "title": "Israel is striking Iran’s Natanz uranium enrichment facility, military says.\nThe nuclear facility, located southeast of Tehran, had already been targeted by Israeli airstrikes in previous rounds of fighting with Iran.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n64m7jpxpg2k",
+        "source": "bsky:apnews.com",
+        "timestamp": "2027-01-02T11:27:33Z",
+        "matchedTracker": "iran",
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 35.69,
+          "lon": 51.39,
+          "place": "Tehran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.63)",
+      "confidence": 0.6333333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.186Z",
+      "candidate": {
+        "title": "New Year's gunfire has led to deaths and injuries across the nation, as multiple people, including children, were struck in random incidents or at gatherings ringing in 2027.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n64hdbgz262v",
+        "source": "bsky:apnews.com",
+        "timestamp": "2027-01-02T10:00:10Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched iran on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.187Z",
+      "candidate": {
+        "title": "BREAKING: Israeli military confirms it targeted Iran’s Supreme Leader Mojtaba Khamenei in overnight strikes. Follow for more live updates.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n64fdw5gee2s",
+        "source": "bsky:apnews.com",
+        "timestamp": "2027-01-02T09:24:44Z",
+        "matchedTracker": "iran",
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.63)",
+      "confidence": 0.6333333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.187Z",
+      "candidate": {
+        "title": "The U.S. embassy in Riyadh, Saudi Arabia is on fire after being struck in attack, officials say.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n64deuw6yz2h",
+        "source": "bsky:apnews.com",
+        "timestamp": "2027-01-02T08:49:29Z",
+        "matchedTracker": "mecca-defense-pact",
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 24.7136,
+          "lon": 46.6753,
+          "place": "Riyadh, Saudi Arabia",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.63)",
+      "confidence": 0.6333333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.188Z",
+      "candidate": {
+        "title": "Former U.S. Open champion Emma Raducanu made a successful return from a seven-month injury layoff to beat Diane Parry 7-5, 6-4 and help Britain defeat France at the United Cup mixed team tennis tournament.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n64ccc7lgb2h",
+        "source": "bsky:apnews.com",
+        "timestamp": "2027-01-02T08:30:09Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 54,
+          "lon": -2.5,
+          "place": "United Kingdom",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched europe-climate-crisis-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.189Z",
+      "candidate": {
+        "title": "Gunner Stockton ignited a fire in the huddle to lead Georgia to a 31-15 victory over BYU in the team's first CFP win in the 12-team era.",
+        "url": "https://bsky.app/profile/apnews.com/post/3n645bh3uos2j",
+        "source": "bsky:apnews.com",
+        "timestamp": "2027-01-02T07:00:12Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 42.3,
+          "lon": 43.4,
+          "place": "Georgia",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched sheinbaum-presidency on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.190Z",
+      "candidate": {
+        "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take? https://aje.news/ferkap",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n64reyetyq22",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2027-01-02T13:00:05.518Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 31.32,
+          "lon": 48.67,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.190Z",
+      "candidate": {
+        "title": "Photos: Iranians rally against new wave of US and Israeli strikes https://aje.news/my7e03",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n64ppjycif2n",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2027-01-02T12:30:12.146Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched lebanon-war-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.191Z",
+      "candidate": {
+        "title": "World reacts to renewed US-Israeli attacks on Iran https://aje.news/ct78rr",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n64nzptedd2t",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2027-01-02T12:00:06.357Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched september-11 on a single token — no substance (score 0.34)",
+      "confidence": 0.34041666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.192Z",
+      "candidate": {
+        "title": "Gulf and global airlines have delayed and cancelled flights to, from and within the region. ",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n64mdzpcds2h",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2027-01-02T11:30:04.809Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched iraq on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.192Z",
+      "candidate": {
+        "title": "Colombian air strike kills 31 drug traffickers in La Guajira region, President De la Espriella announces https://aje.news/laadao",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n64kofxr3e2u",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2027-01-02T11:00:05.719Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2
+      },
+      "decision": "discard",
+      "reason": "matched bolivia-crisis-2026 on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.193Z",
+      "candidate": {
+        "title": "President Aoun calls for national responsibility amid rising US-Israel confrontation with Iran.",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n64iyq75y42s",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2027-01-02T10:30:04.569Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 32.07,
+          "lon": 34.78,
+          "place": "Israel",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.34)",
+      "confidence": 0.34041666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.194Z",
+      "candidate": {
+        "title": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n64hd3wq6g2m",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2027-01-02T10:00:04.896Z",
+        "matchedTracker": "iran-conflict",
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 31.32,
+          "lon": 48.67,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.63)",
+      "confidence": 0.6333333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.195Z",
+      "candidate": {
+        "title": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n64fngir522j",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2027-01-02T09:30:03.938Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched cdmx on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.196Z",
+      "candidate": {
+        "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point? https://aje.news/g8i6ph",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n64dxtfewc2k",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2027-01-02T09:00:05.570Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 33.6,
+          "lon": 35.5,
+          "place": "Lebanon",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.196Z",
+      "candidate": {
+        "title": "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
+        "url": "https://bsky.app/profile/aljazeera.com/post/3n64cc6m7ln2t",
+        "source": "bsky:aljazeera.com",
+        "timestamp": "2027-01-02T08:30:05.438Z",
+        "matchedTracker": null,
+        "feedOrigin": "bluesky",
+        "sourceTier": 2,
+        "geo": {
+          "lat": 31.32,
+          "lon": 48.67,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.32)",
+      "confidence": 0.31666666666666665,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.197Z",
+      "candidate": {
+        "title": "BREAKING: Iran’s internet connectivity has plunged amid the U.S.-Israeli military strikes, NetBlocks reports.",
+        "url": "https://t.me/insiderpaper/46815",
+        "source": "tg:insiderpaper",
+        "timestamp": "2027-01-02T13:20:13.689Z",
+        "matchedTracker": "digital-inclusion",
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.57)",
+      "confidence": 0.5666666666666667,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.198Z",
+      "candidate": {
+        "title": "BREAKING: Israel military says it has launched a new wave of strikes against the ballistic missile arsenal and defense systems of Iran  Follow  @insiderpaper",
+        "url": "https://t.me/insiderpaper/46816",
+        "source": "tg:insiderpaper",
+        "timestamp": "2027-01-02T13:20:13.689Z",
+        "matchedTracker": null,
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 32.07,
+          "lon": 34.78,
+          "place": "Israel",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.30)",
+      "confidence": 0.3045833333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.199Z",
+      "candidate": {
+        "title": "BREAKING: Massive US-Israeli strikes have hit 27 of Iran s 31 provinces, as per Iranian Red Crescent  Follow  @insiderpaper",
+        "url": "https://t.me/insiderpaper/46817",
+        "source": "tg:insiderpaper",
+        "timestamp": "2027-01-02T13:20:13.689Z",
+        "matchedTracker": null,
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 31.32,
+          "lon": 48.67,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.28)",
+      "confidence": 0.2833333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.200Z",
+      "candidate": {
+        "title": "JUST IN - New York City Mayor Zohran Mamdani:  U.S. and Israeli strikes on Iran mark a catastrophic escalation of an illegal war of aggression.   Follow  @insiderpaper",
+        "url": "https://t.me/insiderpaper/46818",
+        "source": "tg:insiderpaper",
+        "timestamp": "2027-01-02T13:20:13.689Z",
+        "matchedTracker": null,
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched cdmx on a single token — no substance (score 0.28)",
+      "confidence": 0.2833333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.201Z",
+      "candidate": {
+        "title": "NEW: U.S President Donald Trump tells New York Times new US attacks may have hit Iran’s supreme leader   READ:  https://insiderpaper.com/trump-tells-nyt-new-us-attacks-may-have-hit-irans-supreme-leader/",
+        "url": "https://t.me/insiderpaper/46819",
+        "source": "tg:insiderpaper",
+        "timestamp": "2027-01-02T13:20:13.689Z",
+        "matchedTracker": null,
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched sheinbaum-presidency on a single token — no substance (score 0.30)",
+      "confidence": 0.3045833333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.202Z",
+      "candidate": {
+        "title": "NEW: U.S President Donald Trump tells New York Times new US attacks may have hit Iran’s supreme leader   READ: https://insiderpaper.com/trump-tells-nyt-new-us-attacks-may-have-hit-irans-supreme-leader/",
+        "url": "https://t.me/insiderpaper/46820",
+        "source": "tg:insiderpaper",
+        "timestamp": "2027-01-02T13:20:13.689Z",
+        "matchedTracker": null,
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched sheinbaum-presidency on a single token — no substance (score 0.30)",
+      "confidence": 0.3045833333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.204Z",
+      "candidate": {
+        "title": "BREAKING: Iran s Revolutionary Guards warned oil tankers on Saturday against berthing at terminals in the Gulf and Sea of Oman, saying that ports allowing ships to dock will be targeted — AFP  Follow  @insiderpaper",
+        "url": "https://t.me/insiderpaper/46821",
+        "source": "tg:insiderpaper",
+        "timestamp": "2027-01-02T13:20:13.689Z",
+        "matchedTracker": null,
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iraq on a single token — no substance (score 0.30)",
+      "confidence": 0.3045833333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.204Z",
+      "candidate": {
+        "title": "BREAKING - Iraq closes airspace for 24 hours: state media  Follow  @insiderpaper",
+        "url": "https://t.me/insiderpaper/46822",
+        "source": "tg:insiderpaper",
+        "timestamp": "2027-01-02T13:20:13.690Z",
+        "matchedTracker": null,
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 33.2,
+          "lon": 43.7,
+          "place": "Iraq",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched battery-revolution on a single token — no substance (score 0.28)",
+      "confidence": 0.2833333333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.205Z",
+      "candidate": {
+        "title": "BREAKING: US embassy in Baghdad hit by drones: Iraqi authorities",
+        "url": "https://t.me/insiderpaper/46823",
+        "source": "tg:insiderpaper",
+        "timestamp": "2027-01-02T13:20:13.690Z",
+        "matchedTracker": null,
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 33.33,
+          "lon": 44.4,
+          "place": "Baghdad",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.205Z",
+      "candidate": {
+        "title": "BREAKING: Israel s military says it targeted Iran s supreme leader Mojtaba Khamenei and determing whether he s dead  Follow  @insiderpaper",
+        "url": "https://t.me/insiderpaper/46824",
+        "source": "tg:insiderpaper",
+        "timestamp": "2027-01-02T13:20:13.690Z",
+        "matchedTracker": "iran",
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 32.4,
+          "lon": 53.7,
+          "place": "Iran",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "defer",
+      "reason": "deferred to next heavy scan (score 0.57)",
+      "confidence": 0.5666666666666667,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.206Z",
+      "candidate": {
+        "title": "JUST IN - Israel s Eisenkot says joint  massive and targeted  operation with U.S. aims to degrade Iran s nuclear and military capabilities.   @disclosetv",
+        "url": "https://t.me/disclosetv/22544",
+        "source": "tg:disclosetv",
+        "timestamp": "2027-01-02T13:20:13.897Z",
+        "matchedTracker": null,
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 32.07,
+          "lon": 34.78,
+          "place": "Israel",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched iran-conflict on a single token — no substance (score 0.30)",
+      "confidence": 0.3045833333333333,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.207Z",
+      "candidate": {
+        "title": "JUST IN - Explosions heard in Dubai: reports   @disclosetv",
+        "url": "https://t.me/disclosetv/22545",
+        "source": "tg:disclosetv",
+        "timestamp": "2027-01-02T13:20:13.897Z",
+        "matchedTracker": null,
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 25.2,
+          "lon": 55.27,
+          "place": "Dubai",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "low score (0.00)",
+      "confidence": 0,
+      "model": null,
+      "scanType": "light"
+    },
+    {
+      "timestamp": "2027-01-02T13:20:15.207Z",
+      "candidate": {
+        "title": "JUST IN - Jordan is responding to missiles in its airspace.   @disclosetv",
+        "url": "https://t.me/disclosetv/22546",
+        "source": "tg:disclosetv",
+        "timestamp": "2027-01-02T13:20:13.897Z",
+        "matchedTracker": null,
+        "feedOrigin": "telegram",
+        "sourceTier": 3,
+        "geo": {
+          "lat": 31.95,
+          "lon": 35.93,
+          "place": "Jordan",
+          "method": "gazetteer"
+        }
+      },
+      "decision": "discard",
+      "reason": "matched nato-airspace-incursions on a single token — no substance (score 0.28)",
       "confidence": 0.2833333333333333,
       "model": null,
       "scanType": "light"
