@@ -1,5 +1,56 @@
 [
   {
+    "date": "2027-01-02",
+    "renderedAt": "2027-01-02T04:47:11.545Z",
+    "mode": "breaking",
+    "items": [
+      {
+        "slug": "iran-conflict",
+        "name": "Iran Conflict",
+        "icon": "⚔️",
+        "headline": "Bahrain Accuses Iran of Attacking Its Territory to Settle Score With US; Saudi Arabia Joins Condemnation",
+        "kpiLabel": "DAYS OF CONFLICT",
+        "kpiValue": 210,
+        "kpiPrefix": "",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "Al Jazeera",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0ce611ecb4-1796007441.jpg?resize=1920%2C1440"
+      },
+      {
+        "slug": "ukraine-war",
+        "name": "Ukraine War",
+        "icon": "🇺🇦",
+        "headline": "Russia Hammers Kyiv in Daylight Strikes, Killing at Least Four at a Shopping Centre",
+        "kpiLabel": "RUSSIAN MILITARY CASUALTIES",
+        "kpiValue": 1.526,
+        "kpiPrefix": "~",
+        "kpiSuffix": "M+",
+        "sourceTier": 2,
+        "sourceLabel": "Ukrainian General Staff",
+        "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26337383357528-1796295972.jpg?resize=1920%2C1440"
+      },
+      {
+        "slug": "ice-history",
+        "name": "ICE",
+        "icon": "🛂",
+        "headline": "ICE Deportations and Arrests Hit Record High, CBS News Reports",
+        "kpiLabel": "ICE ARRESTS (JULY 2026)",
+        "kpiValue": 49571,
+        "kpiPrefix": "",
+        "kpiSuffix": "",
+        "sourceTier": 2,
+        "sourceLabel": "AP",
+        "thumbnailUrl": "https://www.aljazeera.com/video/newsfeed/2026/10/13/surveillance-video-shows-moment-ice-vehicle-strikes-man-in-houston?traffic_source=rss"
+      }
+    ],
+    "file": "video/output/watchboard-2027-01-02.mp4",
+    "fileSizeMb": 12.37,
+    "narratedFile": null,
+    "narratedSizeMb": null,
+    "runId": "53249893065"
+  },
+  {
     "date": "2027-01-01",
     "renderedAt": "2027-01-01T05:16:55.128Z",
     "mode": "breaking",
