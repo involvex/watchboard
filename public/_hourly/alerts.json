@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "generated": "2027-01-02T00:10:48.952Z",
+  "generated": "2027-01-02T06:00:21.508Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20270102060021-bsky-app-profile-apnews-com-post-3n63psglori2r",
+      "timestamp": "2027-01-02T06:00:21.418Z",
+      "tracker": "iran",
+      "title": "Iran’s Supreme Leader Ayatollah Mojtaba Khamenei became the country’s paramount ruler after an Israeli airstrike killed his father last year, and he hasn’t been seen in public since. Now, Israel has targeted Khamenei, four people familiar with the operation told The Associated Pr",
+      "url": "https://bsky.app/profile/apnews.com/post/3n63psglori2r",
+      "source": "bsky:apnews.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 32.4,
+        "lon": 53.7,
+        "place": "Iran",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20270102001048-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027449-orang",
       "timestamp": "2027-01-02T00:10:48.857Z",
@@ -230,54 +250,6 @@
         "place": "Yemen",
         "method": "gazetteer"
       }
-    },
-    {
-      "id": "20261230003347-t-me-insiderpaper-46764",
-      "timestamp": "2026-12-30T00:33:47.069Z",
-      "tracker": "artemis-2",
-      "title": "JUST IN - SpaceX seeks FCC approval to launch 605 Lunarlink satellites for high-speed connectivity on the Moon. Elon Musk says future lunar cities will need communications and GPS services.",
-      "url": "https://t.me/insiderpaper/46764",
-      "source": "tg:insiderpaper",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "telegram",
-      "scanType": "light"
-    },
-    {
-      "id": "20261230003347-bsky-app-profile-reuters-com-post-3n5tsys5vqp2o",
-      "timestamp": "2026-12-30T00:33:47.047Z",
-      "tracker": "saudi-arabia",
-      "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia reut.rs/4uvXlkv",
-      "url": "https://bsky.app/profile/reuters.com/post/3n5tsys5vqp2o",
-      "source": "bsky:reuters.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 23.9,
-        "lon": 45.1,
-        "place": "Saudi Arabia",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261230003347-news-google-com-rss-articles-CBMivgFBVV95cUxQS3RHelhQeFFQVDV",
-      "timestamp": "2026-12-30T00:33:47.030Z",
-      "tracker": "pope-leo-health-crisis",
-      "title": "Chowlelujah! Pope Leo welcomes a chow chow puppy, Max, to the Vatican - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3RHelhQeFFQVDVMN0hUT1phZXNwRVNCTVBwSkJyNXpqWUtKTkZaeXNnRmZMVHYxUkwxQUMzSXRJUEMyUlROM001OXBTVlVaZXJiQmNQemZlcjBQVi1GRWJHTERvbFUzR2szaVVBcGlpOU5zbTNHTDR4ZDRQcmdKV2ltdV9jWjVuQXNLbks3VDRVUXhScWg4RE9HYUhfVy1OU19HZ1VmRXRsZFdVWm5rUmtJNFdLOUstM3hVaU9n?oc=5",
-      "source": "google-news-en",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
-      "scanType": "light"
     }
   ]
 }
