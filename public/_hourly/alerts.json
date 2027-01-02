@@ -1,8 +1,102 @@
 {
   "version": 1,
-  "generated": "2027-01-01T18:40:06.070Z",
+  "generated": "2027-01-02T00:10:48.952Z",
   "windowHours": 72,
   "entries": [
+    {
+      "id": "20270102001048-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027449-orang",
+      "timestamp": "2027-01-02T00:10:48.857Z",
+      "tracker": "usa-latam-interventions",
+      "title": "GDACS Orange drought alert · Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador: Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027449#orange",
+      "source": "gdacs",
+      "sourceTier": 1,
+      "score": 1,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "gdacs",
+      "scanType": "light",
+      "geo": {
+        "lat": 14.402,
+        "lon": -88.561,
+        "place": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
+        "method": "georss"
+      }
+    },
+    {
+      "id": "20270102001048-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027450-orang",
+      "timestamp": "2027-01-02T00:10:48.857Z",
+      "tracker": "horn-of-africa-drought",
+      "title": "GDACS Orange drought alert · Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda: Drought is on going in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450#orange",
+      "source": "gdacs",
+      "sourceTier": 1,
+      "score": 1,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "gdacs",
+      "scanType": "light",
+      "geo": {
+        "lat": 8.351,
+        "lon": 31.169,
+        "place": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+        "method": "georss"
+      }
+    },
+    {
+      "id": "20270102001048-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
+      "timestamp": "2027-01-02T00:10:48.842Z",
+      "tracker": "spacex-history",
+      "title": "Russian state TV anchor Solovyov called for Russia to conduct orbital nuclear strikes on SpaceX satellites, after Musk shut down Russian Starlink terminals.\n\nSolovyov seemed unbothered by the potential collateral damage to Russian satellites: \"We'll switch to carrier pigeons!\"",
+      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mduaw6luts25",
+      "source": "bsky:osinttechnical.bsky.social",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 61.5,
+        "lon": 105.3,
+        "place": "Russia",
+        "method": "gazetteer"
+      }
+    },
+    {
+      "id": "20270102001048-bsky-app-profile-osinttechnical-bsky-social-post-3mexs3z5s2s",
+      "timestamp": "2027-01-02T00:10:48.839Z",
+      "tracker": "nato-airspace-incursions",
+      "title": "Footage of a Ukrainian Air Force F-16AM Fighting Falcon shooting down a Russian Shahed attack drone with an AIM-9L Sidewinder.",
+      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mexs3z5s2s2e",
+      "source": "bsky:osinttechnical.bsky.social",
+      "sourceTier": 3,
+      "score": 0.85,
+      "severity": "high",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light"
+    },
+    {
+      "id": "20270102001048-bsky-app-profile-aljazeera-com-post-3n6322nx3ws2k",
+      "timestamp": "2027-01-02T00:10:48.834Z",
+      "tracker": "sudan-conflict",
+      "title": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n6322nx3ws2k",
+      "source": "bsky:aljazeera.com",
+      "sourceTier": 2,
+      "score": 0.95,
+      "severity": "critical",
+      "decision": "update",
+      "feedOrigin": "bluesky",
+      "scanType": "light",
+      "geo": {
+        "lat": 15.55,
+        "lon": 32.53,
+        "place": "Khartoum",
+        "method": "gazetteer"
+      }
+    },
     {
       "id": "20270101184005-bsky-app-profile-aljazeera-com-post-3n62kxxxnrs25",
       "timestamp": "2027-01-01T18:40:05.983Z",
@@ -78,46 +172,6 @@
       }
     },
     {
-      "id": "20261230213125-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027450-orang",
-      "timestamp": "2026-12-30T21:31:25.614Z",
-      "tracker": "horn-of-africa-drought",
-      "title": "GDACS Orange drought alert · Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda: Drought is on going in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
-      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450#orange",
-      "source": "gdacs",
-      "sourceTier": 1,
-      "score": 1,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "gdacs",
-      "scanType": "light",
-      "geo": {
-        "lat": 8.351,
-        "lon": 31.169,
-        "place": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
-        "method": "georss"
-      }
-    },
-    {
-      "id": "20261230213125-www-gdacs-org-report-aspx-eventtype-DR-eventid-1027449-orang",
-      "timestamp": "2026-12-30T21:31:25.613Z",
-      "tracker": "usa-latam-interventions",
-      "title": "GDACS Orange drought alert · Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador: Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
-      "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027449#orange",
-      "source": "gdacs",
-      "sourceTier": 1,
-      "score": 1,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "gdacs",
-      "scanType": "light",
-      "geo": {
-        "lat": 14.402,
-        "lon": -88.561,
-        "place": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
-        "method": "georss"
-      }
-    },
-    {
       "id": "20261230213125-t-me-insiderpaper-46781",
       "timestamp": "2026-12-30T21:31:25.604Z",
       "tracker": "nato-airspace-incursions",
@@ -136,40 +190,6 @@
         "place": "Turkey",
         "method": "gazetteer"
       }
-    },
-    {
-      "id": "20261230213125-bsky-app-profile-osinttechnical-bsky-social-post-3mduaw6luts",
-      "timestamp": "2026-12-30T21:31:25.592Z",
-      "tracker": "spacex-history",
-      "title": "Russian state TV anchor Solovyov called for Russia to conduct orbital nuclear strikes on SpaceX satellites, after Musk shut down Russian Starlink terminals.\n\nSolovyov seemed unbothered by the potential collateral damage to Russian satellites: \"We'll switch to carrier pigeons!\"",
-      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mduaw6luts25",
-      "source": "bsky:osinttechnical.bsky.social",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light",
-      "geo": {
-        "lat": 61.5,
-        "lon": 105.3,
-        "place": "Russia",
-        "method": "gazetteer"
-      }
-    },
-    {
-      "id": "20261230213125-bsky-app-profile-osinttechnical-bsky-social-post-3mexs3z5s2s",
-      "timestamp": "2026-12-30T21:31:25.588Z",
-      "tracker": "nato-airspace-incursions",
-      "title": "Footage of a Ukrainian Air Force F-16AM Fighting Falcon shooting down a Russian Shahed attack drone with an AIM-9L Sidewinder.",
-      "url": "https://bsky.app/profile/osinttechnical.bsky.social/post/3mexs3z5s2s2e",
-      "source": "bsky:osinttechnical.bsky.social",
-      "sourceTier": 3,
-      "score": 0.85,
-      "severity": "high",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light"
     },
     {
       "id": "20261230213125-bsky-app-profile-apnews-com-post-3n5vi4oejuk2g",
@@ -251,34 +271,6 @@
       "tracker": "pope-leo-health-crisis",
       "title": "Chowlelujah! Pope Leo welcomes a chow chow puppy, Max, to the Vatican - NBC News",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3RHelhQeFFQVDVMN0hUT1phZXNwRVNCTVBwSkJyNXpqWUtKTkZaeXNnRmZMVHYxUkwxQUMzSXRJUEMyUlROM001OXBTVlVaZXJiQmNQemZlcjBQVi1GRWJHTERvbFUzR2szaVVBcGlpOU5zbTNHTDR4ZDRQcmdKV2ltdV9jWjVuQXNLbks3VDRVUXhScWg4RE9HYUhfVy1OU19HZ1VmRXRsZFdVWm5rUmtJNFdLOUstM3hVaU9n?oc=5",
-      "source": "google-news-en",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "rss",
-      "scanType": "light"
-    },
-    {
-      "id": "20261229190828-bsky-app-profile-theintercept-com-post-3n5sy3z7rei2w",
-      "timestamp": "2026-12-29T19:08:28.133Z",
-      "tracker": "israel-palestine",
-      "title": "Sanctions on Israeli settlements in the occupied West Bank have shown early signs of success. The Eisenkot government presents a new test.",
-      "url": "https://bsky.app/profile/theintercept.com/post/3n5sy3z7rei2w",
-      "source": "bsky:theintercept.com",
-      "sourceTier": 2,
-      "score": 0.95,
-      "severity": "critical",
-      "decision": "update",
-      "feedOrigin": "bluesky",
-      "scanType": "light"
-    },
-    {
-      "id": "20261229190828-news-google-com-rss-articles-CBMimAFBVV95cUxNbmJzZkZjM3JUemQ",
-      "timestamp": "2026-12-29T19:08:28.108Z",
-      "tracker": "pope-leo-health-crisis",
-      "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household - AP News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmJzZkZjM3JUemQ4YndwOXp1ZE5nanNScFdhcEVFdEcwMGFrWFktcEZwWXhWQUNoUzZFNjVIdUtTcXZGYmNvWktNTTBtbmxYbmt6YzdqR2ZTcnQtRzJFdDFtejFRdmQyeDFES01tcFBMcGZKMmp5Zk1fVW1EUVdfUGsyMHhZMWY3N2NvbkNfazJUdWtUeXNYOA?oc=5",
       "source": "google-news-en",
       "sourceTier": 2,
       "score": 0.95,
